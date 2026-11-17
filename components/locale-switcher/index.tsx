@@ -11,7 +11,7 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
 } from "@/components/ui/dropdown-menu";
-import { type Locale, locales } from "@/i18n/config";
+import { type Locale, localeNames, locales } from "@/i18n/config";
 import { usePathname, useRouter } from "@/i18n/navigation";
 import { cn } from "@/lib/utils";
 
@@ -48,14 +48,14 @@ const LocaleSwitcher = () => {
           <span className="sr-only">{t("localeSwitcher.label")}</span>
         </Button>
       </DropdownMenuTrigger>
-      <DropdownMenuContent align="end">
+      <DropdownMenuContent align="end" className="max-h-[70vh] overflow-y-auto">
         {locales.map((locale) => (
           <DropdownMenuItem
             key={locale}
             onSelect={() => onSelect(locale)}
             className={cn(locale === activeLocale && "bg-muted")}
           >
-            {t(`localeSwitcher.options.${locale}`)}
+            {localeNames[locale]}
           </DropdownMenuItem>
         ))}
       </DropdownMenuContent>

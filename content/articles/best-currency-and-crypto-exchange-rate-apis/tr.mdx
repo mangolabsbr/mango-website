@@ -1,0 +1,260 @@
+---
+title: "2026'nın en iyi döviz ve kripto kuru API'leri"
+description: "Dokuz döviz kuru API'sini istek başına fiyat, güncelleme hızı, kripto kapsamı ve ücretsiz planın gerçek sınırları açısından karşılaştırdık; her proje türüne bir öneriyle."
+date: "2026-11-03"
+thumbnail: "/articles/best-currency-and-crypto-exchange-rate-apis.jpg"
+---
+
+Er ya da geç hemen her ürünün bir para birimini diğerine çevirmesi gerekir. Yerel fiyatları gösteren bir ödeme sayfası, euro cinsinden bir fatura, bitcoin ile doları yan yana gösteren bir portföy ekranı. Ve bir döviz kuru API'si aramaya başladığınız anda, birbiriyle neredeyse hiç konuşmayan iki dünyayla karşılaşırsınız: kriptoyu sonradan akla gelmiş bir ayrıntı sayan forex API'leri ve itibari parayı bir karşıt para birimleri listesinden ibaret gören kripto API'leri.
+
+Bununla biz de, ikisine aynı giriş alanında ihtiyaç duyan döviz çevirici uygulamamız [Xchanger](/apps/xchanger)'ı geliştirirken karşılaştık. Ben de en sık karşıma çıkan API'leri tek tek inceledim, fiyat sayfalarını ve belgelerini okudum, her birine birkaç istek gönderdim. Geçen seferki açıklamanın aynısı: bunlardan biri bizim, [Xchanger API](/apps/xchanger-api); yani tarafsız değilim. Bilgileri doğrulanabilir, görüşleri de görüş olarak etiketli tutmaya çalıştım; kendi API'mizi sizin için eleyebilecek noktaları da listeledim.
+
+Aşağıdaki fiyatlar ve limitler Kasım 2026'da kontrol edildi. Değişebilirler; o yüzden karar vermeden önce sağlayıcının sayfasına bakın.
+
+## Nelere baktım
+
+Bunların hepsi USD'den EUR'ya bir sayı döndürür. Farklar, o sayının çevresindeki her şeyde:
+
+- **İtibari para, kripto ya da ikisi birden.** Kullanıcılarınız BTC tutuyor ve BRL ile ödeme alıyorsa ya ikisini de kapsayan tek bir API bulursunuz ya da iki API'yi birbirine yamar, iki ayrı anahtar, limit ve kesinti takımıyla uğraşırsınız.
+- **İstek başına fiyat.** Planlar aylık kota olarak satılıyor; dolayısıyla işe yarayan karşılaştırma etiket fiyatı değil, bir milyon isteğin kaça geldiği.
+- **Kurun ne kadar taze olduğu.** Günlük, saatlik, 10 dakikada bir, 60 saniyede bir. Bir seyahat uygulaması için saatlik yeterli. Bir ödeme akışı için muhtemelen değil.
+- **Ücretsiz planın gerçekte neye izin verdiği.** USD veya EUR'ya kilitlenmiş baz para birimi, ticari kullanım yasağı, atıf zorunluluğu. Bunlar kota rakamından daha önemli.
+- **Geçmiş veriler.** Grafiklere ya da eski faturalara ihtiyacınız varsa belirleyici olan, geçmiş veri ve zaman serisi uç noktalarıdır; bunlar da genellikle ücretli bir kademenin ardındadır.
+
+Neyse, işte liste.
+
+## Xchanger API
+
+![Xchanger API ana sayfası: “Real-time exchange-rate data, one API call away” başlığı, ücretsiz deneme ve belgeleri okuma düğmeleriyle](/articles/best-currency-and-crypto-exchange-rate-apis/xchanger-api.webp)
+
+Bu bizimki, ona göre okuyun. [Xchanger API](/apps/xchanger-api), Xchanger uygulamasına güç veren hizmetin başkalarının ürünlerine açılmış hâli. Fikir bilerek dar tutuldu: itibari para ve kripto kurları tek bir anahtarın ardında, dilediğiniz çift için, büyüdüğünüz için sizi cezalandırmayan bir fiyatla.
+
+Bir istek şöyle görünüyor:
+
+```bash
+curl "https://backend-ejsq.onrender.com/api/currency/exchange-rate?from=USD&to=EUR" \
+  -H "x-api-key: YOUR_API_KEY"
+```
+
+```json
+{
+  "data": {
+    "from": "USD",
+    "to": "EUR",
+    "rate": 0.92,
+    "updated": "2026-06-09T12:00:00.000Z"
+  }
+}
+```
+
+Buna karşılık gelen ve bir `amount` alan `/convert` uç noktası, ayrıca bir itibari para birimi ile bir kripto varlık arasında tek istekte çevirim yapan genel bir uç nokta daha var; böylece BTC'den BRL'ye çevirmek için iki istek ve sizin tarafınızda biraz aritmetik gerekmiyor.
+
+**Kimler için en uygun:** hem itibari paraya hem kriptoya ihtiyaç duyan, ücretsiz planda dilediği çifti isteyen ve saniyesi saniyesine tazelikten çok istek başına maliyeti önemseyen uygulamalar ve yan projeler.
+
+Artıları:
+
+- **İtibari para ve kripto tek API'de**: 172 itibari para birimi ve 514 kripto para; itibari paradan kriptoya dahil, aralarındaki her çift.
+- **Baz para birimi kilidi yok**: her istek, ücretsiz olan dahil her planda bir `from` ve bir `to` alır.
+- **Yüksek hacimde ucuz**: Pro, ayda bir milyon isteği $10'a veriyor. Sabit kotalı planlar arasında, istek başına buna yaklaşan başka bir şey burada yok.
+- **Her uç nokta ücretsiz planda**, kart gerekmeden; API anahtarları, istek günlükleri ve kullanım paneli dahil.
+- **Yalın JSON ve anlaşılır hatalar**: her yanıt bir `updated` zaman damgası taşır, hatalar da çıplak bir 400 yerine `UNKNOWN_ASSET` gibi bir kodla döner.
+
+Eksileri:
+
+- **Kurlar her 10 dakikada bir yenilenir**, her planda. 60 saniyelik güncellemelere ihtiyacınız varsa bugün bunu veren bir kademe yok.
+- **Henüz geçmiş veri ya da zaman serisi uç noktası yok.** Grafiklere veya geçmiş kurlara ihtiyacınız varsa aşağıya bakmaya devam edin.
+- **İstek başına tek çift.** “USD karşısındaki bütün kurları ver” diyen bir uç nokta yok; yani eksiksiz bir kur tablosu, para birimi başına bir istek demek.
+- **Yeni.** Daha bu yıl yayına girdi, resmî SDK'ları yok (herhangi bir HTTP istemcisi iş görür) ve çalışma süresi SLA'sı bulunmuyor.
+- **Değerli maden yok**, PAXG ve XAUT gibi altına dayalı token'lar dışında.
+
+**Fiyatlandırma:** Free, ayda 1.000 istekle ücretsiz; Pro aylık $10 (yıllık faturalandırmada yılda yaklaşık $100), ayda 1.000.000 istek; Enterprise talep üzerine. Fiyatlar birçok ülkede yerel para biriminde gösterilir ve ilk ödemede 30 günlük para iade garantisi vardır.
+
+## Open Exchange Rates
+
+![Open Exchange Rates ana sayfası: “Our currency data API powers the Internet's most dynamic startups, brands and organisations” başlığı, bir Shopify örneğiyle](/articles/best-currency-and-crypto-exchange-rate-apis/open-exchange-rates.webp)
+
+[Open Exchange Rates](https://openexchangerates.org/) 2011'den beri piyasada ve muhtemelen çoğu geliştiricinin zaten bildiği isim. Pek çok e-ticaret eklentisinin arkasında o var; belgeleri ve istemci kütüphaneleri de bu olgunluğu yansıtıyor.
+
+**Kimler için en uygun:** uzun süredir ayakta olan bir sağlayıcı isteyen ve taze bir güncelleme döngüsü için ödeme yapmaya razı, yerleşik ürünler.
+
+Artıları:
+
+- **Olgun ve yaygın biçimde entegre**, bol miktarda topluluk kütüphanesi ve örnekle.
+- **Değerli madenler dahil** (altın, gümüş, platin, paladyum).
+- **Net bir yükseltme yolu**: kademe yükseldikçe güncellemeler saatlikten 30 dakikada bire, oradan 5 dakikada bire iner; VIP kademesi alış/satış, OHLC ve bir SLA ekler.
+
+Eksileri:
+
+- **Ücretsiz plan yalnızca USD bazlı** ve kişisel, küçük ölçekli ya da açık kaynak kullanım için tasarlanmış. Ticari uygulamalardan ödeme yapması bekleniyor.
+- **Kripto neredeyse yalnızca Bitcoin'den ibaret.**
+- **Zaman serisi ve çevirim üst kademelerde** (aylık $47 ve $97).
+
+**Fiyatlandırma:** ücretsiz (ayda 1.000 istek, saatlik); Developer aylık $12 (10.000); Enterprise aylık $47 (100.000); Unlimited aylık $97; VIP talep üzerine.
+
+## Fixer
+
+![Fixer ana sayfası: “Foreign exchange rates and currency conversion JSON API” başlığı, örnek bir JSON yanıtıyla](/articles/best-currency-and-crypto-exchange-rate-apis/fixer.webp)
+
+[Fixer](https://fixer.io/), APILayer'ın API ailesinin bir parçası ve 1999'a uzanan kayıtlarıyla buradaki en uzun geçmiş veri setlerinden birine sahip. Sağlam, sıkıcı bir forex API'si; ki bu bir iltifat.
+
+**Kimler için en uygun:** derin geçmiş veriye ve hızlı güncellemelere ihtiyaç duyan, üst kademelere bütçesi olan finans ve muhasebe araçları.
+
+Artıları:
+
+- **Ocak 1999'a kadar uzanan geçmiş veri**; Avrupa Merkez Bankası dahil 15'ten fazla sağlayıcıdan derleniyor.
+- **60 saniyelik güncellemeler** Professional Plus ve Enterprise planlarında; ayrıca dalgalanma ve alış/satış uç noktaları.
+- **Her planda HTTPS**, ücretsiz olan dahil (eski incelemeler hâlâ aksini söylüyor).
+
+Eksileri:
+
+- **Ücretsiz plan çok küçük**: ayda 100 istek, ticari olmayan kullanım, baz para birimi değiştirme yok.
+- **Özellikler kademelere sıkı sıkıya bölünmüş**: çevirim Basic'ten, zaman serisi Professional'dan, dalgalanma Professional Plus'tan itibaren.
+- **Yüksek hacimde pahalı**: 500.000 istek ayda $99,99 tutuyor.
+
+**Fiyatlandırma:** ücretsiz (100 istek); Basic aylık $14,99 (10.000); Professional aylık $59,99 (100.000); Professional Plus aylık $99,99 (500.000); yıllık faturalandırmada biraz daha az.
+
+## ExchangeRate-API
+
+![ExchangeRate-API ana sayfası: “The Accurate and Reliable Exchange Rate API” başlığı, masasında dinlenen bir geliştirici illüstrasyonuyla](/articles/best-currency-and-crypto-exchange-rate-apis/exchangerate-api.webp)
+
+[ExchangeRate-API](https://www.exchangerate-api.com/) listenin cana yakın olanı. Basit fiyatlandırma, her planda dilediğiniz baz para birimi ve kaydolmadan hemen şimdi çağırabileceğiniz anahtarsız bir uç nokta.
+
+**Kimler için en uygun:** günlük veya saatlik kurların yettiği ve sadeliğin ağır bastığı küçük uygulamalar ve paneller.
+
+Artıları:
+
+- **Anahtarsız, açık bir uç nokta**; günlük kurlar sunar ve atfı gösterdiğiniz sürece ticari olarak kullanılabilir.
+- **Her planda dilediğiniz baz para birimi**; kota denetiminin de esnek olduğu belirtiliyor.
+- **Öngörülebilir fiyatlandırma**; yıllık faturalandırma aylık fiyatın on katı.
+
+Eksileri:
+
+- **Kripto yok, maden yok.** 165 itibari para birimi, o kadar.
+- **Ücretsiz plan günde bir kez güncellenir.** Saatlik güncelleme Pro'da, 5 dakikalık güncelleme Business'ta başlar.
+- **Geçmiş veri yalnızca ücretli planlarda**; para birimlerinin tam seti de ancak 2021'e kadar gidiyor.
+
+**Fiyatlandırma:** ücretsiz (ayda 1.500 istek, günlük); Pro aylık $10 (30.000, saatlik); Business aylık $30 (125.000, 5 dakikada bir).
+
+## currencyapi
+
+![currencyapi ana sayfası: “Currency API for live and historical exchange rates” başlığı, USD karşısındaki kurların canlı demosuyla](/articles/best-currency-and-crypto-exchange-rate-apis/currencyapi.webp)
+
+[currencyapi](https://currencyapi.com/), hoş bir dengeye sahip özellik setiyle Avusturya merkezli bir hizmet: 171 itibari para birimi, bir avuç kripto ve dört değerli madenin tamamı; üstelik ücretsiz planda bile 1999'dan itibaren günlük geçmiş veri.
+
+**Kimler için en uygun:** hızlı güncellemelere ve bir miktar geçmiş veriye orta seviye bir fiyatla ihtiyaç duyan ürünler.
+
+Artıları:
+
+- **60 saniyelik güncellemeler**, Medium planından itibaren.
+- **Her planda geçmiş veri**, ücretsiz olan dahil, 1999'a kadar.
+- **Dilediğiniz baz para birimi**, madenler dahil; ayrıca yeni dalgalanma ve ortalama uç noktaları.
+
+Eksileri:
+
+- **Ücretsiz plan ayda 300 istek**, günlük güncelleme, yalnızca kişisel kullanım.
+- **Kripto sınırlı**: 16 varlık.
+- **Çevirim ve aralık uç noktaları ücretli**; sırasıyla Small ve Medium planlarından itibaren.
+
+**Fiyatlandırma:** ücretsiz (ayda 300 istek); Small aylık $9,99 (15.000); Medium aylık $39,99 (600.000); Large aylık $79,99 (1.700.000), artı KDV.
+
+## CurrencyFreaks
+
+![CurrencyFreaks ana sayfası: “Free Currency API, Real-Time Exchange Rates and Currency Conversion for 1000+ Currencies” başlığı, örnek bir yanıtla](/articles/best-currency-and-crypto-exchange-rate-apis/currencyfreaks.webp)
+
+[CurrencyFreaks](https://currencyfreaks.com/), forex tarafında “itibari para ve kripto tek yerde” fikrine en çok yaklaşan seçenek. 166 itibari para birimi, 876 kripto para ve dört maden listeliyor; hâlâ ihtiyacınız varsa XML olarak da yanıt veriyor.
+
+**Kimler için en uygun:** forex tarzı bir API'den geniş kripto kapsamı isteyen ve ücretsiz planda günlük kurlarla idare edebilen projeler.
+
+Artıları:
+
+- **Buradaki forex API'leri arasında en geniş kripto listesi**, üstüne madenler.
+- **Derin geçmiş veri**; ücretli planlarda 1984'e uzanan gün sonu kurları.
+- **Saatlik veya günlük kısıtlama yok**, yalnızca aylık kota; ücretsiz planda da SSL var.
+
+Eksileri:
+
+- **Ücretsiz plan yalnızca USD bazlı** ve 24 saatte bir güncelleniyor.
+- **Geçmiş veri, çevirim ve diğer baz para birimleri ücretli.** Zaman serisi ve dalgalanma için $99,99'luk plan gerekiyor.
+- **60 saniyelik güncellemeler pahalı**; yine aynı en üst planda.
+
+**Fiyatlandırma:** ücretsiz (ayda 1.000 istek); Starter aylık $9,99 (15.000, saatlik); Growth aylık $49,99 (150.000, 10 dakikada bir); Professional aylık $99,99 (550.000, 60 saniyede bir).
+
+## Frankfurter
+
+![Frankfurter ana sayfası: “Exchange rate and currency data API” başlığı, en güncel kurlar için örnek bir yanıtla](/articles/best-currency-and-crypto-exchange-rate-apis/frankfurter.webp)
+
+[Frankfurter](https://frankfurter.dev/) ücretsiz ve açık kaynak; üstelik epey büyüdü. Avrupa Merkez Bankası'nın günlük kurlarının etrafında ince bir sarmalayıcı olarak başlamıştı; yeni v2 API'si ise 106 merkez bankasından ve resmî kaynaktan veri çekiyor ve 1948'e uzanan geçmiş veriyle 228 para birimini kapsıyor.
+
+**Kimler için en uygun:** açık kaynak projeler, şirket içi araçlar ve günlük resmî kurların tam da istenen şey olduğu her durum.
+
+Artıları:
+
+- **Ücretsiz, API anahtarı yok, kota yok**; yalnızca kötüye kullanım koruması var.
+- **Resmî kaynaklar**; örneğin özellikle AMB kurlarına ihtiyacınız varsa sağlayıcıya göre filtreleyebilirsiniz.
+- **Kendi sunucunuzda barındırılabilir**, Docker ile; başkasının sunucusuna bağımlı olmak istemiyorsanız.
+
+Eksileri:
+
+- **Yalnızca günlük güncelleme.** Faturalar için yeterli, canlı fiyatlar için değil.
+- **Neredeyse hiç kripto yok**: tek bir kaynaktan beş coin.
+- **Çevirim uç noktası yok, SLA yok, destek yok.** Kuru kendiniz çarparsınız; bir şey bozulursa da iş bir GitHub kaydına kalır.
+
+**Fiyatlandırma:** ücretsiz.
+
+## CoinGecko API
+
+![CoinGecko API sayfası: “Build, Analyze, and Scale with Crypto's Most Trusted Data API” başlığı, canlı bir API demosuyla](/articles/best-currency-and-crypto-exchange-rate-apis/coingecko.webp)
+
+Şimdi kripto tarafına geçelim. [CoinGecko](https://www.coingecko.com/en/api), kripto fiyatları denince akla ilk gelen yanıt; ücretsiz Demo planı da bu yıl daha cömert hâle geldi: ayda 10.000 istek, dakika başına limit ise 30'dan 100'e çıkarıldı.
+
+**Kimler için en uygun:** token'ların, borsaların ve zincir üstü verilerin en ücra köşelerine kadar ihtiyaç duyan, kripto odaklı ürünler.
+
+Artıları:
+
+- **Devasa kapsam**: on binlerce coin, 2.000+ borsa ve yüzlerce ağda zincir üstü token.
+- **Cömert bir ücretsiz plan**; hatta anahtarsız birkaç istek bile gönderebilirsiniz.
+- **Bolca ekstra**: ücretli planlarda WebSocket ve webhook'lar; ayrıca piyasa, borsa ve RWA uç noktaları.
+
+Eksileri:
+
+- **İtibari paradan itibari paraya çevirim yok.** İtibari para, kripto fiyatları için bir karşıt para birimi; USD'den EUR'ya geçmek, BTC kurları üzerinden kendiniz hesaplamak anlamına geliyor.
+- **Atıf zorunlu**, ücretli planlarda da; Demo planında ticari kullanım hakkı da açıkça tanınmıyor.
+- **Ücretsiz plan yalnızca 365 gün geriye gidiyor**; Basic'ten sonraki fiyat sıçraması da sert ($35'ten $129'a).
+
+**Fiyatlandırma:** Demo ücretsiz (ayda 10.000 istek); Basic aylık $35 (100.000); Analyst aylık $129 (500.000); Lite aylık $499; Pro aylık $999; yıllık faturalandırmada yaklaşık %20 daha az.
+
+## CoinMarketCap API
+
+![CoinMarketCap API sayfası: “The Ultimate Cryptocurrency API from the Industry Authority” başlığı, 16 yıllık geçmiş veri ve takip edilen 941+ borsayla](/articles/best-currency-and-crypto-exchange-rate-apis/coinmarketcap.webp)
+
+[CoinMarketCap](https://coinmarketcap.com/api/), CoinGecko'nun büyük rakibi ve ücretsiz tarafta ikisinin daha serbest olanı: ücretsiz Basic planında ticari kullanıma izin veriliyor ve fiyat sayfasında bir atıf zorunluluğu yer almıyor.
+
+**Kimler için en uygun:** gerçekten ürün çıkarabileceği bir ücretsiz kademe isteyen ticari kripto uygulamaları.
+
+Artıları:
+
+- **Ücretsiz planda ticari kullanım**, ayda 15.000 krediyle.
+- **İtibari paradan itibari paraya çevirim çalışıyor**: fiyat çevirim aracı her iki tarafta da 93 itibari para birimini ve 4 madeni kabul ediyor.
+- **Buradaki en ucuz ücretli kripto planı**: aylık $29'a Builder.
+
+Eksileri:
+
+- **Dakikada 50 istek ve istek başına tek çevirim para birimi**, ücretsiz planda.
+- **Yalnızca sunucu tarafı**: tarayıcıdan yapılan istekler CORS'a takılıyor.
+- **OHLCV geçmişi $79'luk Startup planında başlıyor.**
+
+**Fiyatlandırma:** Basic ücretsiz (ayda 15.000 kredi); Builder aylık $29 (150.000); Startup aylık $79 (450.000); Growth aylık $299; Professional aylık $699.
+
+## Peki hangisi?
+
+Farklı projeleri şuralara yönlendirirdim:
+
+- **Derin geçmiş veriye veya 60 saniyelik güncellemelere ihtiyacınız ve bir bütçeniz var.** Fixer ya da currencyapi. currencyapi daha ucuz ve ücretsiz planda geçmiş veri sunuyor; Fixer'ın ise geçmişi daha uzun.
+- **Tanınmış bir sağlayıcı ve yalnızca itibari para istiyorsunuz.** Open Exchange Rates. Ticari kullanıma geçer geçmez Developer planına ödeme yapın.
+- **Basit, günlük veya saatlik itibari para kurları istiyorsunuz.** ExchangeRate-API; ücretsiz ve açık kaynak olması destekten daha önemliyse Frankfurter.
+- **Kripto odaklısınız ve her token'a, her borsaya ihtiyacınız var.** CoinGecko; ücretsiz planda ticari kullanıma ihtiyacınız varsa CoinMarketCap.
+- **İtibari paraya ve kriptoya birlikte, dilediğiniz çiftle ve az paraya çok sayıda istekle ihtiyacınız var.** Xchanger API'yi tam da bunun için geliştirdik. Ücretsiz planla başlayın ve 10 dakikalık kurların sizin için yeterince taze olup olmadığına bakın.
+
+Bütün bunların ortak noktası: fiyatları karşılaştırmadan önce kurlarınızın gerçekte ne kadar taze olması gerektiğine karar verin. Bu fiyat sayfalarındaki maliyetin büyük kısmı güncelleme hızından geliyor; pek çok ürün de 60 saniyelik kurlara para ödeyip sonra onları bir saat boyunca önbellekte tutuyor.
+
+[Xchanger API](/apps/xchanger-api)'yi denerseniz ve ihtiyacınız olan bir geçmiş veri uç noktası ya da listelemediğimiz bir para birimi gibi bir eksik görürseniz [bize yazın](/contact). Sırada ne geliştireceğimizi belirleyen, tam da bu tür geri bildirimler.

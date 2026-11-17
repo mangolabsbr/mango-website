@@ -1,0 +1,447 @@
+{
+  "header": {
+    "home": "Ana Sayfa",
+    "apps": "Uygulamalar",
+    "articles": "Yazılar",
+    "contact": "İletişim",
+    "localeSwitcher": {
+      "label": "Dili değiştir"
+    }
+  },
+  "layout": {
+    "title": "Mango Labs",
+    "description": "Mango Labs, gündelik hayat için mobil uygulamalar ve dijital hizmetler geliştirir — Brezilya'da özenle hazırlanır."
+  },
+  "home": {
+    "hero": {
+      "badge": "Bağımsız uygulama stüdyosu",
+      "title": "Gündelik hayat için uygulamalar. İnsan elinden çıkma.",
+      "subtitle": "Mango Labs, gündelik ihtiyaçları sade ve güvenilir ürünlere dönüştüren mobil uygulamalar ve dijital hizmetler geliştirir — döviz çevirmeden rota planlamaya ve hesap bölüşmeye kadar.",
+      "ctaApps": "Uygulamalarımızı keşfedin",
+      "ctaContact": "Bize ulaşın"
+    },
+    "metrics": {
+      "title": "Rakamlar bizi anlatıyor",
+      "subtitle": "İnsanların her gün gerçekten kullandığı ürünler geliştiren bir stüdyo.",
+      "items": {
+        "downloads": "İndirme ve artmaya devam ediyor",
+        "rating": "Ortalama mağaza puanı",
+        "activeUsers": "Aylık aktif kullanıcı",
+        "apps": "Uygulama ve hizmet"
+      }
+    },
+    "showcase": {
+      "title": "Uygulamalarımız ve hizmetlerimiz",
+      "subtitle": "Tek bir işi gerçekten iyi yapan, odaklı araçlar.",
+      "viewAll": "Tüm uygulamaları görün"
+    },
+    "services": {
+      "title": "Nasıl çalışıyoruz",
+      "items": {
+        "craft": {
+          "title": "Özenli tasarım",
+          "description": "Gündelik işleri zahmetsiz kılan sade ve sezgisel arayüzler. Her ayrıntı üzerine düşünülür."
+        },
+        "speed": {
+          "title": "Hızlı teslim, her platformda",
+          "description": "Özenle işlenmiş ürünleri iOS, Android ve web'e kısa sürede ulaştıran çapraz platform geliştirme."
+        },
+        "trust": {
+          "title": "Gizli ve güvenilir",
+          "description": "Verilerinize saygı duyan ve ihtiyaç duyduğunuzda çalışmaya devam eden ürünler — sürpriz yok."
+        }
+      }
+    },
+    "techStack": {
+      "title": "Çalıştığımız teknolojiler"
+    },
+    "cta": {
+      "title": "Aklınızda bir proje mi var?",
+      "subtitle": "Mobil uygulamalardan uçtan uca web ürünlerine kadar geliştirme işleri için müsaitiz. Gelin, birlikte bir şeyler üretelim.",
+      "button": "Bize yazın"
+    }
+  },
+  "contact": {
+    "title": "Bize bir mesaj gönderin!",
+    "name": "Ad",
+    "email": "E-posta",
+    "message": "Mesaj",
+    "send": "Gönder",
+    "emailPlaceholder": "Size nereden dönüş yapalım?",
+    "messagePlaceholder": "Olabildiğince ayrıntılı yazın.",
+    "nameRequired": "Ad gerekli",
+    "emailRequired": "E-posta gerekli",
+    "emailInvalid": "Geçersiz biçim",
+    "messageRequired": "Mesaj içeriği gerekli",
+    "subtitle": "Bir sorunuz, bir projeniz ya da uygulamalarımızdan biri hakkında geri bildiriminiz mi var? Genellikle bir iş günü içinde yanıt veririz.",
+    "meta": {
+      "title": "İletişim",
+      "description": "Mango Labs ile iletişime geçin — sorular, projeler ve uygulama geri bildirimleri."
+    },
+    "success": "Mesajınız gönderildi! En kısa sürede size dönüş yapacağız.",
+    "error": "Bir şeyler ters gitti. Lütfen tekrar deneyin."
+  },
+  "articles": {
+    "meta": {
+      "title": "Yazılar",
+      "description": "Mango Labs ekibinden uygulama geliştirme, tasarım ve bağımsız yazılım üzerine yazılar."
+    },
+    "title": "Yazılar",
+    "empty": "Henüz yayımlanmış bir yazı yok — yakında tekrar uğrayın.",
+    "readMore": "Yazıyı oku",
+    "backToList": "Yazılara dön",
+    "pagination": {
+      "label": "Yazı sayfaları",
+      "previous": "Önceki",
+      "next": "Sonraki",
+      "pageOf": "Sayfa {page} / {total}",
+      "showing": "Toplam {total} yazıdan {shown} tanesi gösteriliyor"
+    }
+  },
+  "notFound": {
+    "title": "Sayfa bulunamadı",
+    "description": "Aradığınız sayfa mevcut değil ya da taşınmış.",
+    "backHome": "Ana sayfaya dön"
+  },
+  "footer": {
+    "tagline": "Gündelik hayat için uygulamalar, 🥭 ile hazırlandı.",
+    "copyright": "© {year} Mango Labs. Tüm hakları saklıdır.",
+    "sections": {
+      "apps": "Uygulamalar",
+      "company": "Şirket",
+      "latestArticles": "Son yazılar"
+    },
+    "articles": "Yazılar",
+    "contact": "İletişim"
+  },
+  "appsPage": {
+    "title": "Uygulamalarımız ve hizmetlerimiz",
+    "subtitle": "Bugüne kadar yayımladığımız her şey — gündelik hayat için mobil uygulamalar ve onlara güç veren geliştirici hizmetleri.",
+    "learnMore": "Daha fazla bilgi",
+    "meta": {
+      "title": "Uygulamalar",
+      "description": "Mango Labs uygulamalarını ve hizmetlerini keşfedin: Xchanger, SunRouter, Splitte, Menoodo ve Xchanger API."
+    }
+  },
+  "appDetail": {
+    "backToApps": "Tüm uygulamalar",
+    "aboutTitle": "Hakkında",
+    "featuresTitle": "Özellikler",
+    "legalTitle": "Yasal",
+    "privacyPolicy": "Gizlilik Politikası",
+    "termsOfUse": "Kullanım Koşulları",
+    "appStore": {
+      "top": "Hemen indirin",
+      "bottom": "App Store"
+    },
+    "playStore": {
+      "top": "Hemen edinin",
+      "bottom": "Google Play"
+    },
+    "visitWebsite": "Web sitesini ziyaret edin",
+    "platform": {
+      "ios": "iOS",
+      "android": "Android",
+      "web": "Web"
+    }
+  },
+  "catalog": {
+    "xchanger": {
+      "name": "Xchanger",
+      "tagline": "Anlık kurlarla döviz ve kripto çevirici.",
+      "description": "Xchanger; gezginler, yatırımcılar ve iş insanları için bir döviz çeviricidir. 100+ dünya para birimini ve 200+ kripto parayı anlık kurlarla, akıllı kur alarmlarıyla ve ayağınıza dolanmayan sade, odaklı bir arayüzle çevirin.",
+      "features": {
+        "0": {
+          "title": "100+ para birimi, 200+ kripto",
+          "description": "Dünyanın başlıca ve bölgesel para birimleri, ayrıca hızlı ve doğru çevirim için 200+ kripto para."
+        },
+        "1": {
+          "title": "Anlık kurlar",
+          "description": "Siz yazarken canlı kurlar; premium sürümde her 10 dakikada bir güncelleme."
+        },
+        "2": {
+          "title": "Kur alarmları",
+          "description": "Dilediğiniz döviz veya kripto çifti için alarm kurun, hedeflediğiniz kur yakalandığı anda bildirim alın."
+        },
+        "3": {
+          "title": "Sade, odaklı tasarım",
+          "description": "Para çevirmeyi anlık hissettiren, dikkat dağıtmayan şık bir düzen."
+        }
+      },
+      "meta": {
+        "title": "Xchanger — Döviz Çevirici",
+        "description": "100+ para birimini ve 200+ kripto parayı anlık kurlar ve alarmlarla çevirin. iOS ve Android için mevcut."
+      }
+    },
+    "sunrouter": {
+      "name": "SunRouter",
+      "tagline": "Çok duraklı günler için akıllı rota planlayıcı.",
+      "description": "SunRouter; kuryeler, saha ekipleri ve aynı günde birden çok durağa yetişmesi gereken herkes için bir rota planlayıcıdır. Rotalarınızı kolayca planlayın, optimize edin ve takip edin — her gün zamandan, yakıttan ve emekten tasarruf edin.",
+      "features": {
+        "0": {
+          "title": "Rota optimizasyonu",
+          "description": "En kısa ve en hızlı rotayı bulmak için 25'e kadar durağı otomatik olarak yeniden sıralayın."
+        },
+        "1": {
+          "title": "Farklı araç türleri",
+          "description": "Otomobil, motosiklet ve daha fazlası için özel yol tarifleri."
+        },
+        "2": {
+          "title": "Rota tercihleri",
+          "description": "Tercihinize göre ücretli yollardan, otoyollardan veya feribotlardan kaçının."
+        },
+        "3": {
+          "title": "Yerlerinizi kaydedin",
+          "description": "Sık kullandığınız adresleri kaydedin, rotalarınızı saniyeler içinde yeniden oluşturun."
+        }
+      },
+      "meta": {
+        "title": "SunRouter — Rota Planlayıcı",
+        "description": "25'e kadar duraklı rotaları planlayın ve optimize edin. iOS ve Android için mevcut."
+      }
+    },
+    "splitte": {
+      "name": "Splitte",
+      "tagline": "Her hesabı kalem kalem, adilce bölüşün.",
+      "description": "Splitte; arkadaşlarınızla, ailenizle veya iş arkadaşlarınızla hesap bölüşmenin en kolay yoludur. Kalemleri ekleyin, doğru kişilere atayın ve herkesin tam olarak ne kadar ödeyeceğini Splitte hesaplasın — vergi ve bahşiş dahil. Masada kafa karıştıran hesaplar da, fazladan ödemek de yok.",
+      "features": {
+        "0": {
+          "title": "Kalem kalem bölüşme",
+          "description": "Her kalemi sipariş eden kişilere atayın; herkes yalnızca kendi yediğinin içtiğinin parasını ödesin."
+        },
+        "1": {
+          "title": "Yapay zekâ ile fiş tarama",
+          "description": "Fişin fotoğrafını çekin, Splitte tüm kalemleri ve fiyatları otomatik olarak okusun."
+        },
+        "2": {
+          "title": "Anında hesap özeti",
+          "description": "Vergi ve bahşiş dahil, kimin ne kadar ödeyeceğini gösteren net bir döküm."
+        },
+        "3": {
+          "title": "Kayıtlı katılımcılar",
+          "description": "Sık buluştuğunuz gruplar elinizin altında olsun, bir sonraki hesabı saniyeler içinde bölüşün."
+        }
+      },
+      "meta": {
+        "title": "Splitte — Hesap Bölüşme",
+        "description": "Yapay zekâ ile fiş tarama ve anında özetlerle hesabı kalem kalem bölüşün. iOS ve Android için mevcut."
+      }
+    },
+    "menoodo": {
+      "name": "Menoodo",
+      "tagline": "Restoranların gururla paylaştığı dijital menüler.",
+      "description": "Menoodo, bir restoranın menüsünü misafirlerin QR kod okutarak ulaştığı hızlı, mobil öncelikli bir sayfaya dönüştürür — uygulama yüklemek gerekmez. İşletme sahipleri mevcut menülerini yapay zekâ ile içe aktarır, kendi renkleri ve yazı tipleriyle biçimlendirir, misafirlerinin konuştuğu dillere çevirir ve fiyatları ya da tükenen yemekleri saniyeler içinde günceller. Yorumlar ve menü istatistikleri ise yalnızca panele, gizli olarak düşer.",
+      "features": {
+        "0": {
+          "title": "Yapay zekâ ile içe aktarma",
+          "description": "Bir PDF, bir tablo ya da eski web sitenizi verin; yemekleri, fiyatları ve kategorileri yerli yerinde, düzenlenebilir bir menü alın."
+        },
+        "1": {
+          "title": "Misafirlerinizin konuştuğu her dil",
+          "description": "Otomatik çeviri, etkinleştirdiğiniz dillerde menünün taslağını hazırlar; yayımlanmadan önce her kelimeyi siz onaylarsınız."
+        },
+        "2": {
+          "title": "Masaya hazır QR kodlar",
+          "description": "Kendi renklerinizde, ortasında logonuz olan bir QR kod oluşturun ve baskı için dışa aktarın."
+        },
+        "3": {
+          "title": "Bizim değil, sizin markanız",
+          "description": "Hazır bir şablonla başlayın, ardından kendi renklerinizi, yazı tiplerinizi ve fotoğraflarınızı belirleyin — masadaki menü restoranınıza benzesin."
+        }
+      },
+      "meta": {
+        "title": "Menoodo — Restoranlar için Dijital Menüler",
+        "description": "Restoran menünüzü bir kez oluşturun ve QR kod olarak paylaşın — çok dilli, her zaman güncel ve kendi markanızla."
+      }
+    },
+    "sudoku": {
+      "name": "Sudoku",
+      "tagline": "Klasik Sudoku, yalın ve şık.",
+      "description": "Sudoku, klasik sayı bulmacasının sakin, temiz ve sade hâli. Dört seviyeden birini seçin, ızgarayı doldurun ve beyninizi her yerde çalıştırın — internet bağlantısı olmasa bile. Her bulmaca cihazınızda, tek bir çözümü olacak şekilde üretilir; notlar, ipuçları, akıllı vurgulama ve en iyi skorlar da hazır gelir. Hesap yok, kayıt yok, kalabalık yok: uygulamayı açın ve oynayın; açık veya koyu modda, 19 dilde.",
+      "features": {
+        "0": {
+          "title": "Sonsuz bulmaca",
+          "description": "Her oyunda cihazınızda yeni bir bulmaca üretilir ve her birinin yalnızca bir çözümü vardır."
+        },
+        "1": {
+          "title": "Dört zorluk seviyesi",
+          "description": "Kolay, Orta, Zor ve Uzman; her biri bir önceki seviyede oyun kazandıkça açılır."
+        },
+        "2": {
+          "title": "Notlar, ipuçları ve vurgulama",
+          "description": "Aday sayıları not alın, oyun başına üç ipucuna kadar yardım alın ve bir hücre seçtiğinizde eşleşen tüm sayıları görün."
+        },
+        "3": {
+          "title": "Tamamen çevrimdışı",
+          "description": "Devam eden oyununuz, en iyi skorlarınız ve ayarlarınız cihazınızda durur. Uçakta, yolda, Wi-Fi olmayan her yerde oynayın."
+        }
+      },
+      "meta": {
+        "title": "Sudoku — Çevrimdışı Klasik Sayı Bulmacası",
+        "description": "Dört seviye, notlar, ipuçları ve en iyi skorlarla sakin, temiz bir Sudoku. Tamamen çevrimdışı çalışır, 19 dilde. iOS ve Android için mevcut."
+      }
+    },
+    "mathdoku": {
+      "name": "Mathdoku",
+      "tagline": "Sudoku matematikle buluşuyor.",
+      "description": "Mathdoku, Sudoku'yu seven ama işin içine biraz da aritmetik katmak isteyenler için bir sayı mantığı bulmacasıdır. Her satırı ve sütunu 1'den N'ye kadar sayılarla, tekrar etmeden doldurun; sonra kafesleri tutturun: kalın çerçeveli her grubun içindeki sayılar toplanarak, çıkarılarak, çarpılarak veya bölünerek hedef sayıyı vermelidir. Özenle seçilmiş 336 bulmaca sizi 3×3'ten 9×9'a taşır ve her birinin sonuna mantık yürüterek ulaşılır — tahmin gerekmez. Reklam yok, hesap yok, tamamen çevrimdışı; açık veya koyu modda, 19 dilde.",
+      "features": {
+        "0": {
+          "title": "336 bulmaca, yedi ızgara boyutu",
+          "description": "3×3 ile başlayın, 9×9'a kadar ilerleyin. Her boyutta kolaydan zora sıralanmış 48 seviye var."
+        },
+        "1": {
+          "title": "Dört işlem, sırayla",
+          "description": "İlk seviyelerde yalnızca toplama vardır; ardından çıkarma, çarpma ve bölme devreye girer, böylece zorluk sizin temponuzda artar."
+        },
+        "2": {
+          "title": "Notlar, ipuçları ve geri alma",
+          "description": "Aday sayıları not alın, seviye başına üç ipucu kullanın, dilediğiniz gibi geri alın ve silin, hataları yapıldıkları anda kırmızı olarak görün."
+        },
+        "3": {
+          "title": "Reklamsız, tamamen çevrimdışı",
+          "description": "Hesap da internet de gerekmez. İlerlemeniz cihazınıza otomatik olarak kaydedilir, kaldığınız yerden devam edersiniz."
+        }
+      },
+      "meta": {
+        "title": "Mathdoku — Sudoku ile Matematiği Buluşturan Mantık Bulmacası",
+        "description": "3×3'ten 9×9'a özenle seçilmiş 336 kafes bulmacası; notlar, ipuçları ve en iyi skorlarla. Reklamsız, tamamen çevrimdışı, 19 dilde. iOS ve Android için mevcut."
+      }
+    },
+    "words-infinity": {
+      "name": "Words Infinity",
+      "tagline": "Hiç bitmeyen kelime tahmin oyunu.",
+      "description": "Words Infinity, hiç bitmeyen kelime tahmin oyunudur. Gizli kelimeyi altı denemede bulun ve yarını beklemek yerine yeni bir kelime ve temiz bir tahtayla doğrudan sonraki seviyeye geçin. Yeşil, harfin doğru yerde olduğunu; sarı, başka bir yere ait olduğunu; gri ise kelimede bulunmadığını gösterir. Seri, bir kelimeyi kaçırana kadar sürer — ne kadar ileri gidebilirsiniz? Üç zorluk seviyesinden birini seçin, giderek büyüyen puan çarpanının peşine düşün ve 13 dilde, tamamen çevrimdışı ve hesap açmadan oynayın.",
+      "features": {
+        "0": {
+          "title": "Sonsuz seviye",
+          "description": "Bir kelimeyi çözün, sıradaki sizi bekliyor olsun. Günlük sınır yok: doğru tahmin ettiğiniz sürece seri devam eder."
+        },
+        "1": {
+          "title": "Üç zorluk seviyesi, büyüyen çarpan",
+          "description": "Kolay (4 harf), Orta (5) ve Zor (6); her birinin kendi en iyi skoru var. Çarpan her seviyede büyür ve 3x değerine kadar çıkar."
+        },
+        "2": {
+          "title": "13 dil",
+          "description": "13 dilde gerçek sözlükler. Kelime dili uygulama dilinden farklı olabilir; böylece öğrendiğiniz bir dilde pratik yapabilirsiniz."
+        },
+        "3": {
+          "title": "Çevrimdışı, her yerde",
+          "description": "Hesap yok, kayıt yok. Seriniz, en iyi skorlarınız ve ayarlarınız cihazınıza kaydedilir. Skor tabloları isteğe bağlıdır."
+        }
+      },
+      "meta": {
+        "title": "Words Infinity — Sonsuz Kelime Tahmin Oyunu",
+        "description": "Kelimeyi altı denemede tahmin edin ve devam edin: sonsuz seviye, üç zorluk seviyesi ve 3x değerine kadar çıkan puan çarpanı. Çevrimdışı, 13 dilde. iOS ve Android için mevcut."
+      }
+    },
+    "word-search-infinity": {
+      "name": "Word Search Infinity",
+      "tagline": "Klasik kelime avı, artık sonsuz.",
+      "description": "Word Search Infinity, klasik kelime avının sakin, temiz ve sonsuz hâli. Her seviye, yepyeni bir harf ızgarasına bir temadan altı kelime gizler — yatay, dikey veya çapraz, düz ya da tersten. Hepsini bulun, sonraki seviye sizi bekliyor olsun. Süre yok, oyun sonu yok; yalnızca her seferinde cihazınızda üretilen yeni bir tahta var. 23 temadan kelimeler toplayın, kataloğunuzu tema tema doldurun ve bulduğunuz kelimeler maskelenmiş olarak geri döndükçe oyunun nasıl zorlaştığını görün. Tamamen çevrimdışı, hesapsız; açık veya koyu modda, 13 dilde.",
+      "features": {
+        "0": {
+          "title": "Sonsuz seviye",
+          "description": "Her tahta cihazınızda üretilir; sizi hep yeni bir ızgara bekler ve hiçbir seviye bir diğerine benzemez. Süre yok, oyun sonu yok."
+        },
+        "1": {
+          "title": "23 tema, her yön",
+          "description": "Hayvanlar, yiyecekler, uzay, diziler ve daha fazlası; kelimeler yatay, dikey, çapraz ve hatta tersten gizlenir."
+        },
+        "2": {
+          "title": "İpuçları ve kelime kataloğu",
+          "description": "Seviye başına üç ipucu, eksik bir kelimenin ilk harfini daire içine alır. Bulduğunuz her kelime temasına göre biriktirilir."
+        },
+        "3": {
+          "title": "Çevrimdışı, 13 dilde",
+          "description": "Hesap da internet de gerekmez. Kelime listeleri her dil için ayrı ayrı yazılmıştır ve seviyeniz otomatik olarak kaydedilir."
+        }
+      },
+      "meta": {
+        "title": "Word Search Infinity — Sonsuz Kelime Avı Bulmacası",
+        "description": "Sonsuz seviye, 23 tema, ipuçları ve tamamlanacak bir kelime kataloğuyla klasik kelime avı. Süre yok, tamamen çevrimdışı, 13 dilde. iOS ve Android için mevcut."
+      }
+    },
+    "sudoku-colors": {
+      "name": "Sudoku Colors",
+      "tagline": "Klasik Sudoku, renklerle çözülür.",
+      "description": "Sudoku Colors klasik bulmacayı korur, sayıların yerine renkleri koyar. Izgarayı, her satırda, sütunda ve 3×3'lük kutuda dokuz rengin her biri tam bir kez yer alacak şekilde doldurun — aynı kurallar, aynı mantık; ama siz çözdükçe tahta renkle dolar. Dört seviyeden birini seçin, gerektiğinde notları, geri almayı ve ipuçlarını kullanın ve yeni bir en iyi skorun peşine düşün. Oyununuz otomatik olarak kaydedilir, renk yardım modları paleti renk görme farklılıkları için ayırt edilebilir tutar ve hepsi açık veya koyu modda, 19 dilde sunulur.",
+      "features": {
+        "0": {
+          "title": "Sayılar yerine renkler",
+          "description": "Her satırda, sütunda ve 3×3'lük kutuda dokuz rengin her biri tam bir kez bulunur. Aynı Sudoku mantığı, yepyeni bir bakış."
+        },
+        "1": {
+          "title": "Dört zorluk seviyesi",
+          "description": "Kolay, Orta, Zor ve Uzman. Her bulmaca yeni üretilir ve yalnızca bir çözümü vardır."
+        },
+        "2": {
+          "title": "Notlar, geri alma ve ipuçları",
+          "description": "Aday renkleri işaretleyin, herhangi bir hamleyi geri alın veya silin ve takıldığınızda oyun başına üç ipucuna kadar yardım alın."
+        },
+        "3": {
+          "title": "Renk yardım modları",
+          "description": "Protanopi, döteranopi ve tritanopi için ayırt edilebilir kalacak şekilde seçilmiş paletler; her renkte isteğe bağlı semboller."
+        }
+      },
+      "meta": {
+        "title": "Sudoku Colors — Renkli Mantık Bulmacası",
+        "description": "Sayılar yerine renklerle klasik Sudoku. Dört seviye, notlar, ipuçları, en iyi skorlar ve renk yardım modları; 19 dilde. iOS ve Android için mevcut."
+      }
+    },
+    "proportion": {
+      "name": "Proportion",
+      "tagline": "Her orantı problemini saniyeler içinde çözün.",
+      "description": "Proportion, doğru ve ters orantı problemleri — yani klasik üçlü kural — için odaklı bir hesap makinesidir. Üç değeri yazın, dördüncüsü anında belirsin; reklam yok, kayıt yok, araya giren başka hiçbir şey yok. Bir tarifi ölçeklemek, birim çevirmek, indirim hesaplamak: sonuç her zaman tek dokunuşla panonuzda.",
+      "features": {
+        "0": {
+          "title": "Doğru orantı",
+          "description": "a : b = c : x değerlerini girin, eksik değer siz yazarken hesaplansın."
+        },
+        "1": {
+          "title": "Ters orantı",
+          "description": "Bir değer büyürken diğerinin küçüldüğü problemler için ters orantı moduna geçin."
+        },
+        "2": {
+          "title": "Tek dokunuşla kopyalama",
+          "description": "Sonuca dokunun, doğrudan panonuza kopyalansın."
+        },
+        "3": {
+          "title": "20 dil",
+          "description": "Proportion, İngilizce ve Portekizceden Japonca ve Arapçaya kadar telefonunuzun dilini kullanır."
+        }
+      },
+      "meta": {
+        "title": "Proportion — Orantı Hesaplayıcı",
+        "description": "Doğru ve ters orantılar için hızlı, reklamsız bir hesap makinesi. Android için mevcut."
+      }
+    },
+    "xchanger-api": {
+      "name": "Xchanger API",
+      "tagline": "Basit bir REST API ile anlık döviz ve kripto kurları.",
+      "description": "Xchanger API, Xchanger'a güç veren hizmettir ve artık kendi ürünleriniz için de kullanılabilir. Canlı döviz ve kripto para kurlarını basit, iyi belgelenmiş REST uç noktaları üzerinden alın — karmaşaya girmeden güvenilir veriye ihtiyaç duyan geliştiriciler için tasarlandı.",
+      "features": {
+        "0": {
+          "title": "Anlık kurlar",
+          "description": "İtibari paralar ve kripto için sürekli yenilenen canlı kurlar."
+        },
+        "1": {
+          "title": "Geniş kapsam",
+          "description": "100+ dünya para birimi ve 200+ kripto para tek bir API'de."
+        },
+        "2": {
+          "title": "Basit REST uç noktaları",
+          "description": "Dakikalar içinde entegre edebileceğiniz temiz JSON yanıtları ve öngörülebilir uç noktalar."
+        },
+        "3": {
+          "title": "Zahmetsiz erişim",
+          "description": "API anahtarları ve anlaşılır planlar — ücretsiz başlayın, büyüdükçe ölçeklendirin."
+        }
+      },
+      "meta": {
+        "title": "Xchanger API — Döviz Kuru API'si",
+        "description": "Basit bir REST API üzerinden anlık döviz ve kripto kurları."
+      }
+    }
+  }
+}

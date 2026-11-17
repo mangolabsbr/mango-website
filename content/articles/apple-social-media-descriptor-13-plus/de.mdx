@@ -1,0 +1,28 @@
+---
+title: "Apples neue Social-Media-Frage kann deine App auf 13+ heben"
+description: "Eine Antwort in App Store Connect entscheidet, ob deine App ein Social-Media-Label trägt und unter ein Zeitlimit der Eltern fällt. Pflicht ab September."
+date: "2026-07-26"
+thumbnail: "/articles/apple-social-media-descriptor-13-plus.png"
+---
+
+Am 9. Juli ist im Fragebogen zur Altersfreigabe in App Store Connect eine neue Frage aufgetaucht: Hat deine App Social-Media-Funktionen? Wer mit Ja antwortet, bekommt eine Altersfreigabe von mindestens 13+, einen Social-Media-Hinweis auf der Produktseite und einen Platz in einer Kindersicherung, die deine App für den Rest des Tages abschalten kann. Im Moment ist die Angabe freiwillig. [Laut Apple](https://developer.apple.com/news/?id=tlur8uvi) wird sie im September zur Pflicht.
+
+## Die Definition reicht weiter als deine Kategorie
+
+Apple formuliert es so: „die Möglichkeit, nutzergenerierte Inhalte über einen Social Feed oder eine ähnliche Entdeckungsfunktion weiterzuverbreiten, zu verstärken oder mit ihnen zu interagieren“. Das gilt unabhängig davon, welche Kategorie du in App Store Connect gewählt hast – auch eine App aus der Kategorie Dienstprogramme kann also am Ende ein Social-Media-Label tragen.
+
+Und das erfasst deutlich mehr als nur die offensichtlichen Fälle:
+
+- **Eine Rezepte-App** mit öffentlichen Kommentaren unter jedem Gericht.
+- **Eine Fitness-App** mit Bestenliste und Reaktions-Buttons.
+- **Ein Marktplatz**, der die Bewertung eines Käufers dem nächsten Kunden zeigt.
+
+Landen wirst du damit in den [Time Allowances](https://developer.apple.com/news/?id=0d2gpmml), einer Kindersicherung, die mit iOS 27, iPadOS 27 und macOS 27 kommt. Eltern bekommen einen altersabhängigen Ausgangswert für die tägliche Nutzungszeit in drei Töpfen: Unterhaltung, Spiele und Social Media. Die ersten beiden ergeben sich aus deiner App-Store-Kategorie. Der dritte ergibt sich aus dieser einen Antwort.
+
+## Der Ausweg kostet eine API
+
+Es gibt eine Ausnahme, aber umsonst ist sie nicht. Schalte die Social-Funktionen für alle unter 13 ab und implementiere die Declared Age Range API, damit du auch wirklich weißt, wer das ist. Sie liefert eine Altersspanne statt eines Geburtsdatums, dazu ein Signal, wie das Alter verifiziert wurde, und gibt deiner App keine rohen personenbezogenen Daten in die Hand. Wenn du das umsetzt, können jüngere Nutzer weiterhin eine niedrigere Altersfreigabe sehen.
+
+Die Einstufung fällt außerdem je nach Region noch strenger aus – Australien wertet Social-Funktionen als 16+, Südkorea als 15+, Brasilien als A16 –, das Label reicht also weiter als die Produktseite im US-Store.
+
+Weder [Xchanger](/apps/xchanger) noch [Sunrouter](/apps/sunrouter) hat einen Feed, unsere Antwort ist also ein schlichtes Nein. Wir tragen sie trotzdem schon jetzt ein. Ab September blockiert der Fragebogen Einreichungen, Updates und die Notarisierung für alternative Marktplätze, bis er ausgefüllt ist – und zehn Minuten heute sind besser als ein abgelehnter Build mitten in einem Hotfix.

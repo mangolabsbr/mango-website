@@ -1,0 +1,28 @@
+---
+title: "Apple : la question « réseaux sociaux » qui peut vous classer 13+"
+description: "Une seule réponse dans App Store Connect décide si votre appli affiche une mention Réseaux sociaux et tombe sous une limite de temps parentale. Obligatoire dès septembre."
+date: "2026-07-26"
+thumbnail: "/articles/apple-social-media-descriptor-13-plus.png"
+---
+
+Le 9 juillet, une nouvelle question est apparue dans le questionnaire de classification par âge d'App Store Connect : votre appli propose-t-elle des fonctionnalités de réseau social ? Répondez oui et vous obtenez une classification minimale 13+, une mention « Réseaux sociaux » sur votre fiche produit et une place dans un contrôle parental capable de couper votre appli pour la journée. Pour l'instant, c'est facultatif. [D'après Apple](https://developer.apple.com/news/?id=tlur8uvi), ce sera obligatoire en septembre.
+
+## La définition dépasse largement votre catégorie
+
+Apple parle de « la possibilité de rediffuser, d'amplifier du contenu généré par les utilisateurs ou d'interagir avec lui, via un fil social ou une méthode de découverte similaire ». Cela vaut quelle que soit la catégorie choisie dans App Store Connect : une appli classée Utilitaires peut donc se retrouver avec une étiquette Réseaux sociaux.
+
+Et cela ratisse bien plus large que les cas évidents :
+
+- **Une appli de recettes** avec des commentaires publics sous chaque plat.
+- **Une appli de fitness** avec un classement et des boutons de réaction.
+- **Une marketplace** qui montre l'avis d'un acheteur au client suivant.
+
+Le point de chute, c'est [Time Allowances](https://developer.apple.com/news/?id=0d2gpmml), un contrôle parental qui arrive avec iOS 27, iPadOS 27 et macOS 27. Les parents disposent d'un point de départ, adapté à l'âge, pour le temps quotidien dans trois familles : Divertissement, Jeux et Réseaux sociaux. Les deux premières découlent de votre catégorie sur l'App Store. La troisième découle de cette seule réponse.
+
+## La porte de sortie coûte une API
+
+Il existe une exemption, et elle n'est pas gratuite. Désactivez les fonctions sociales pour les moins de 13 ans, et intégrez l'API Declared Age Range pour savoir réellement de qui il s'agit. Elle renvoie une tranche d'âge plutôt qu'une date de naissance, accompagnée d'un signal indiquant comment l'âge a été vérifié, et elle ne transmet aucune donnée personnelle brute à votre appli. À cette condition, les plus jeunes peuvent continuer à voir une classification plus basse.
+
+La classification se cumule aussi selon les régions — l'Australie traduit les fonctionnalités sociales en 16+, la Corée du Sud en 15+, le Brésil en A16 — si bien que l'étiquette voyage bien au-delà de la fiche du store américain.
+
+Ni [Xchanger](/apps/xchanger) ni [Sunrouter](/apps/sunrouter) n'ont de fil d'actualité, donc notre réponse est un simple non. Nous la renseignons quand même dès maintenant. À partir de septembre, le questionnaire bloquera les soumissions, les mises à jour et la notarisation pour les marketplaces alternatives tant qu'il ne sera pas rempli, et dix minutes aujourd'hui valent mieux qu'un build rejeté en plein correctif d'urgence.

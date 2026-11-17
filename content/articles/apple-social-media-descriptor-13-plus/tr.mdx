@@ -1,0 +1,28 @@
+---
+title: "Apple'ın yeni sosyal medya sorusu uygulamanızı 13+ yapabilir"
+description: "App Store Connect'teki tek bir yanıt, uygulamanızın Sosyal Medya etiketi alıp ebeveyn süre sınırına girip girmeyeceğini belirliyor. Eylülden itibaren zorunlu."
+date: "2026-07-26"
+thumbnail: "/articles/apple-social-media-descriptor-13-plus.png"
+---
+
+9 Temmuz'da App Store Connect'in yaş derecelendirme anketine yeni bir soru eklendi: uygulamanızda sosyal medya özellikleri var mı? Evet derseniz en az 13+ derecelendirme, ürün sayfanızda bir Sosyal Medya tanımlayıcısı ve uygulamanızı günün geri kalanında kapatabilen bir ebeveyn denetiminde yer alırsınız. Şimdilik isteğe bağlı. [Apple'ın açıklamasına göre](https://developer.apple.com/news/?id=tlur8uvi) eylülde zorunlu hâle geliyor.
+
+## Tanım, kategorinizden daha geniş
+
+Apple'ın ifadesi şöyle: “kullanıcıların oluşturduğu içeriği bir sosyal akış veya benzer bir keşif yöntemi aracılığıyla yeniden dağıtma, öne çıkarma veya bu içerikle etkileşime girme olanağı.” Bu, App Store Connect'te hangi kategoriyi seçmiş olursanız olun geçerli; yani Utilities (Yardımcı Programlar) kategorisindeki bir uygulama da kendini Sosyal Medya etiketiyle bulabilir.
+
+Bu da akla ilk gelenlerden çok daha fazlasını kapsıyor:
+
+- Her yemeğin altında herkese açık yorumlar bulunan **bir yemek tarifi uygulaması**.
+- Skor tablosu ve tepki düğmeleri olan **bir fitness uygulaması**.
+- Bir alıcının yorumunu sıradaki müşteriye gösteren **bir pazar yeri**.
+
+Sizi götürdüğü yer ise [Time Allowances](https://developer.apple.com/news/?id=0d2gpmml): iOS 27, iPadOS 27 ve macOS 27 ile gelen bir ebeveyn denetimi. Ebeveynler günlük süre için üç grupta yaşa göre belirlenmiş bir başlangıç noktası alıyor: Eğlence, Oyunlar ve Sosyal Medya. İlk ikisi App Store kategorinizden geliyor. Üçüncüsü ise bu tek yanıttan.
+
+## Çıkış yolunun bedeli bir API
+
+Bir muafiyet var, ama bedava değil. Sosyal özellikleri 13 yaşın altındaki herkes için kapatmanız ve o kişilerin kim olduğunu gerçekten bilebilmek için Declared Age Range API'yi uygulamanız gerekiyor. Bu API doğum tarihi yerine bir yaş aralığı ve yaşın nasıl doğrulandığına dair bir sinyal döndürüyor; uygulamanıza ham kişisel veri vermiyor. Bunu yaparsanız daha küçük yaştaki kullanıcılar daha düşük bir derecelendirme görmeye devam edebiliyor.
+
+Derecelendirme bölgeden bölgeye de değişiyor — Avustralya sosyal özellikleri 16+, Güney Kore 15+, Brezilya A16 olarak yorumluyor — yani etiket ABD mağaza sayfasından çok daha uzağa gidiyor.
+
+Ne [Xchanger](/apps/xchanger)'da ne de [Sunrouter](/apps/sunrouter)'da bir akış var, dolayısıyla bizim yanıtımız düz bir hayır. Yine de şimdiden işaretliyoruz. Eylülden itibaren anket doldurulana kadar gönderimler, güncellemeler ve alternatif pazar yerleri için noter onayı engellenecek; bugün ayıracağınız on dakika, acil bir düzeltmenin ortasında reddedilen bir derlemeden iyidir.

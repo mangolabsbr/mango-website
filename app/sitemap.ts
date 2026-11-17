@@ -1,4 +1,5 @@
 import type { MetadataRoute } from "next";
+import { type Locale, legalLocales } from "@/i18n/config";
 import { getPathname } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 import { showcasedAppSlugs } from "@/lib/apps";
@@ -18,7 +19,12 @@ const legalAppSlugs = [
   "xchanger",
 ];
 
-type Entry = { href: string; lastModified?: string };
+type Entry = {
+  href: string;
+  lastModified?: string;
+  /** Locales the page is translated into — defaults to all of them. */
+  locales?: readonly Locale[];
+};
 
 const entries: Entry[] = [
   { href: "/" },
@@ -31,20 +37,20 @@ const entries: Entry[] = [
   })),
   ...showcasedAppSlugs.map((slug) => ({ href: `/apps/${slug}` })),
   ...legalAppSlugs.flatMap((slug) => [
-    { href: `/apps/${slug}/privacy` },
-    { href: `/apps/${slug}/terms` },
+    { href: `/apps/${slug}/privacy`, locales: legalLocales },
+    { href: `/apps/${slug}/terms`, locales: legalLocales },
   ]),
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  return entries.map(({ href, lastModified }) => ({
+  return entries.map(({ href, lastModified, locales = routing.locales }) => ({
     url:
       SITE_URL +
       getPathname({ locale: routing.defaultLocale, href: href as "/" }),
     ...(lastModified && { lastModified }),
     alternates: {
       languages: Object.fromEntries(
-        routing.locales.map((locale) => [
+        locales.map((locale) => [
           locale,
           SITE_URL + getPathname({ locale, href: href as "/" }),
         ]),

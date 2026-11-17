@@ -1,0 +1,28 @@
+---
+title: "Google Play ha messo la tua scheda negli store rivali, di default"
+description: "Il 22 luglio le nostre schede Play statunitensi hanno iniziato a comparire negli store Android di terze parti. Nessuno ha aderito: ecco cosa è cambiato e cosa abbiamo deciso."
+date: "2026-07-25"
+thumbnail: "/articles/google-play-catalog-access-opt-in-by-default.png"
+---
+
+Il 22 luglio le nostre schede di Google Play per gli Stati Uniti sono diventate disponibili per gli store di app Android di terze parti. Non ci eravamo iscritti a niente del genere. Non l'ha fatto nessuno — l'avviso era arrivato circa un mese prima e, se non hai fatto nulla, eri dentro per impostazione predefinita.
+
+Tutto nasce dall'ordinanza del tribunale statunitense nella causa Epic contro Google. [La pagina di assistenza di Google](https://support.google.com/googleplay/android-developer/answer/17187609?hl=en) spiega nel dettaglio cosa viene trasmesso: nome, icona, descrizione, screenshot e video della tua app, consegnati agli store statunitensi di terze parti aderenti perché possano elencarla accanto al proprio catalogo.
+
+## L'installazione resta di Google
+
+La parte che mi ha sorpreso è quanto poco dell'infrastruttura si sposti davvero. Uno store rivale può mostrare la tua scheda, ma non può distribuire la tua app — il download si completa comunque attraverso Google Play, «alle stesse condizioni di qualsiasi altro download effettuato direttamente tramite lo store Google Play».
+
+Quindi la concorrenza è sullo spazio a scaffale, non sul magazzino. Per un piccolo studio, in pratica significa:
+
+- **Nessuna nuova commissione.** La commissione di servizio di Google è quella che paghi già, addebitata come sempre.
+- **Nessuna nuova build.** Niente APK separato, niente seconda chiave di firma, nulla da aggiungere alla pipeline di rilascio.
+- **Visibilità gratuita.** Più posti in cui la tua app può comparire, a zero lavoro di sviluppo.
+
+## Il problema è il contesto, non il codice
+
+C'è una frase di Google che vale la pena leggere due volte: gli store di terze parti «non sono soggetti alle norme sui contenuti e alle altre norme di Google Play, e possono avere norme proprie sui contenuti e di altro tipo». Ottieni lo scaffale in più, ma non hai voce in capitolo su cosa ti finisce accanto.
+
+È una scelta di brand, non tecnica — e non è un semplice interruttore. Play Console offre tre impostazioni: pubblicare su tutti gli store aderenti, rinunciare a tutti, oppure gestire gli store uno per uno. Per [Xchanger](/apps/xchanger) e [Sunrouter](/apps/sunrouter) restiamo dentro. Un convertitore di valute e un pianificatore di percorsi non sono il genere di cosa che soffre per dei vicini strani, e una distribuzione gratuita senza costi aggiuntivi è difficile da contestare. Se pubblicassimo qualcosa con restrizioni di età o riservato alle aziende, sceglierei invece l'opzione store per store.
+
+Comunque la pensi, vai a dare un'occhiata — Settings → Catalog Settings in Play Console. La scelta è stata fatta al posto tuo il 22, e puoi cambiarla in qualsiasi momento.

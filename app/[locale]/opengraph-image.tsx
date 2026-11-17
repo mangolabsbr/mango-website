@@ -8,6 +8,13 @@ export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 export const alt = "Mango Labs";
 
+/**
+ * Satori (behind `ImageResponse`) has no complex-script shaping, so Devanagari
+ * comes out with misplaced vowel signs and broken conjuncts. These locales
+ * get the default-locale description instead.
+ */
+const UNSHAPEABLE_LOCALES: string[] = ["hi"];
+
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }));
 }
@@ -18,7 +25,12 @@ type Props = {
 
 export default async function OpengraphImage({ params }: Props) {
   const { locale } = await params;
-  const t = await getTranslations({ locale, namespace: "layout" });
+  const t = await getTranslations({
+    locale: UNSHAPEABLE_LOCALES.includes(locale)
+      ? routing.defaultLocale
+      : locale,
+    namespace: "layout",
+  });
 
   const logo = await readFile(
     join(process.cwd(), "public/logo-transparent.png"),

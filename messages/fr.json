@@ -1,0 +1,447 @@
+{
+  "header": {
+    "home": "Accueil",
+    "apps": "Applications",
+    "articles": "Articles",
+    "contact": "Contact",
+    "localeSwitcher": {
+      "label": "Changer de langue"
+    }
+  },
+  "layout": {
+    "title": "Mango Labs",
+    "description": "Mango Labs conçoit des applications mobiles et des services numériques pour le quotidien — créés avec soin au Brésil."
+  },
+  "home": {
+    "hero": {
+      "badge": "Studio d'applications indépendant",
+      "title": "Des applis pour le quotidien. Faites par des humains.",
+      "subtitle": "Mango Labs conçoit des applications mobiles et des services numériques qui transforment les besoins de tous les jours en produits simples et fiables — de la conversion de devises à la planification d'itinéraires, en passant par le partage de l'addition.",
+      "ctaApps": "Découvrir nos applis",
+      "ctaContact": "Nous contacter"
+    },
+    "metrics": {
+      "title": "Nos chiffres parlent d'eux-mêmes",
+      "subtitle": "Un studio dont les produits sont vraiment utilisés, tous les jours.",
+      "items": {
+        "downloads": "Téléchargements, et ça continue",
+        "rating": "Note moyenne sur les stores",
+        "activeUsers": "Utilisateurs actifs par mois",
+        "apps": "Applis et services"
+      }
+    },
+    "showcase": {
+      "title": "Nos applis et services",
+      "subtitle": "Des outils ciblés qui font une seule chose, et la font vraiment bien.",
+      "viewAll": "Voir toutes les applis"
+    },
+    "services": {
+      "title": "Notre façon de travailler",
+      "items": {
+        "craft": {
+          "title": "Un design soigné",
+          "description": "Des interfaces claires et intuitives qui rendent les tâches du quotidien naturelles. Chaque détail compte."
+        },
+        "speed": {
+          "title": "Livrer vite, partout",
+          "description": "Un développement multiplateforme pour sortir rapidement des produits aboutis sur iOS, Android et le web."
+        },
+        "trust": {
+          "title": "Confidentiel et fiable",
+          "description": "Des produits pensés pour respecter vos données et fonctionner quand vous en avez besoin — sans mauvaise surprise."
+        }
+      }
+    },
+    "techStack": {
+      "title": "Les technologies avec lesquelles nous travaillons"
+    },
+    "cta": {
+      "title": "Un projet en tête ?",
+      "subtitle": "Nous sommes disponibles pour des missions de développement — des applications mobiles aux produits web full-stack. Construisons quelque chose ensemble.",
+      "button": "Contactez-nous"
+    }
+  },
+  "contact": {
+    "title": "Écrivez-nous !",
+    "name": "Nom",
+    "email": "E-mail",
+    "message": "Message",
+    "send": "Envoyer",
+    "emailPlaceholder": "Où pouvons-nous vous répondre ?",
+    "messagePlaceholder": "Donnez-nous un maximum de détails.",
+    "nameRequired": "Nom requis",
+    "emailRequired": "E-mail requis",
+    "emailInvalid": "Format invalide",
+    "messageRequired": "Message requis",
+    "subtitle": "Une question, un projet ou un retour sur l'une de nos applis ? Nous répondons généralement sous un jour ouvré.",
+    "meta": {
+      "title": "Contact",
+      "description": "Contactez Mango Labs — questions, projets et retours sur nos applis."
+    },
+    "success": "Message envoyé ! Nous vous répondrons très vite.",
+    "error": "Une erreur s'est produite. Veuillez réessayer."
+  },
+  "articles": {
+    "meta": {
+      "title": "Articles",
+      "description": "Les articles de l'équipe Mango Labs sur la création d'applis, le design et le logiciel indépendant."
+    },
+    "title": "Articles",
+    "empty": "Aucun article publié pour le moment — revenez bientôt.",
+    "readMore": "Lire l'article",
+    "backToList": "Retour aux articles",
+    "pagination": {
+      "label": "Pagination des articles",
+      "previous": "Précédent",
+      "next": "Suivant",
+      "pageOf": "Page {page} sur {total}",
+      "showing": "{shown} articles affichés sur {total}"
+    }
+  },
+  "notFound": {
+    "title": "Page introuvable",
+    "description": "La page que vous cherchez n'existe pas ou a été déplacée.",
+    "backHome": "Retour à l'accueil"
+  },
+  "footer": {
+    "tagline": "Des applis pour le quotidien, faites avec 🥭.",
+    "copyright": "© {year} Mango Labs. Tous droits réservés.",
+    "sections": {
+      "apps": "Applications",
+      "company": "Entreprise",
+      "latestArticles": "Derniers articles"
+    },
+    "articles": "Articles",
+    "contact": "Contact"
+  },
+  "appsPage": {
+    "title": "Nos applis et services",
+    "subtitle": "Tout ce que nous avons lancé jusqu'ici — des applications mobiles pour le quotidien et les services pour développeurs qui les font tourner.",
+    "learnMore": "En savoir plus",
+    "meta": {
+      "title": "Applications",
+      "description": "Découvrez les applis et services de Mango Labs : Xchanger, SunRouter, Splitte, Menoodo et Xchanger API."
+    }
+  },
+  "appDetail": {
+    "backToApps": "Toutes les applis",
+    "aboutTitle": "À propos",
+    "featuresTitle": "Fonctionnalités",
+    "legalTitle": "Mentions légales",
+    "privacyPolicy": "Politique de confidentialité",
+    "termsOfUse": "Conditions d'utilisation",
+    "appStore": {
+      "top": "Télécharger dans l'",
+      "bottom": "App Store"
+    },
+    "playStore": {
+      "top": "Disponible sur",
+      "bottom": "Google Play"
+    },
+    "visitWebsite": "Visiter le site",
+    "platform": {
+      "ios": "iOS",
+      "android": "Android",
+      "web": "Web"
+    }
+  },
+  "catalog": {
+    "xchanger": {
+      "name": "Xchanger",
+      "tagline": "Convertisseur de devises et de cryptos avec des taux en temps réel.",
+      "description": "Xchanger est un convertisseur de devises pour les voyageurs, les traders et les professionnels. Convertissez plus de 100 devises du monde entier et plus de 200 cryptomonnaies avec des taux de change en temps réel, des alertes de taux intelligentes et une interface épurée qui sait se faire oublier.",
+      "features": {
+        "0": {
+          "title": "Plus de 100 devises, plus de 200 cryptos",
+          "description": "Les grandes devises et les monnaies régionales du monde entier, plus de 200 cryptomonnaies en prime, pour des conversions rapides et précises."
+        },
+        "1": {
+          "title": "Taux en temps réel",
+          "description": "Des taux de change en direct pendant la saisie, avec des mises à jour toutes les 10 minutes en version premium."
+        },
+        "2": {
+          "title": "Alertes de taux",
+          "description": "Créez des alertes pour n'importe quelle paire de devises ou de cryptos et soyez averti dès que votre taux cible est atteint."
+        },
+        "3": {
+          "title": "Un design simple et épuré",
+          "description": "Une interface élégante et sans distraction, pour des conversions qui paraissent instantanées."
+        }
+      },
+      "meta": {
+        "title": "Xchanger — Convertisseur de devises",
+        "description": "Convertissez plus de 100 devises et plus de 200 cryptos avec des taux en temps réel et des alertes. Disponible sur iOS et Android."
+      }
+    },
+    "sunrouter": {
+      "name": "SunRouter",
+      "tagline": "Le planificateur d'itinéraires malin pour les journées à plusieurs arrêts.",
+      "description": "SunRouter est un planificateur d'itinéraires pour les livreurs, les équipes de terrain et tous ceux qui enchaînent les arrêts. Planifiez, optimisez et suivez vos tournées en toute simplicité — et économisez du temps, du carburant et de l'énergie jour après jour.",
+      "features": {
+        "0": {
+          "title": "Optimisation d'itinéraire",
+          "description": "Réorganisez automatiquement jusqu'à 25 arrêts pour trouver le trajet le plus court et le plus rapide."
+        },
+        "1": {
+          "title": "Plusieurs types de véhicules",
+          "description": "Des indications adaptées aux voitures, aux motos et plus encore."
+        },
+        "2": {
+          "title": "Éléments à éviter",
+          "description": "Évitez les péages, les autoroutes ou les ferries selon vos préférences."
+        },
+        "3": {
+          "title": "Enregistrez vos lieux",
+          "description": "Mettez vos adresses fréquentes en favoris et recréez vos itinéraires en quelques secondes."
+        }
+      },
+      "meta": {
+        "title": "SunRouter — Planificateur d'itinéraires",
+        "description": "Planifiez et optimisez vos itinéraires à plusieurs arrêts, jusqu'à 25 étapes. Disponible sur iOS et Android."
+      }
+    },
+    "splitte": {
+      "name": "Splitte",
+      "tagline": "Partagez n'importe quelle addition équitablement, article par article.",
+      "description": "Splitte est le moyen le plus simple de partager une addition entre amis, en famille ou entre collègues. Ajoutez les articles, attribuez-les aux bonnes personnes et laissez Splitte calculer exactement ce que chacun doit — taxes et pourboire compris. Fini les calculs gênants, fini de payer pour les autres.",
+      "features": {
+        "0": {
+          "title": "Partage article par article",
+          "description": "Attribuez chaque article à ceux qui l'ont commandé : chacun ne paie que ce qu'il a consommé."
+        },
+        "1": {
+          "title": "Scan de ticket par IA",
+          "description": "Prenez n'importe quel ticket en photo et Splitte lit automatiquement tous les articles et les prix."
+        },
+        "2": {
+          "title": "Récapitulatif instantané",
+          "description": "Un détail clair de ce que doit chaque personne, taxes et pourboire inclus."
+        },
+        "3": {
+          "title": "Participants enregistrés",
+          "description": "Gardez vos groupes habituels sous la main et partagez la prochaine addition en quelques secondes."
+        }
+      },
+      "meta": {
+        "title": "Splitte — Partage d'addition",
+        "description": "Partagez l'addition article par article, avec scan de ticket par IA et récapitulatif instantané. Disponible sur iOS et Android."
+      }
+    },
+    "menoodo": {
+      "name": "Menoodo",
+      "tagline": "Des menus numériques que les restaurants sont fiers de partager.",
+      "description": "Menoodo transforme la carte d'un restaurant en une page rapide, pensée pour le mobile, que les clients ouvrent en scannant un QR code — sans appli à installer. Les restaurateurs importent leur carte existante grâce à l'IA, la personnalisent avec leurs couleurs et leurs polices, la traduisent dans les langues de leurs clients et mettent à jour un prix ou un plat épuisé en quelques secondes. Les avis et les statistiques du menu arrivent dans le tableau de bord, en privé.",
+      "features": {
+        "0": {
+          "title": "Import par IA",
+          "description": "Fournissez un PDF, un tableur ou votre ancien site web et récupérez un menu modifiable — plats, prix et catégories déjà en place."
+        },
+        "1": {
+          "title": "Toutes les langues de vos clients",
+          "description": "La traduction automatique prépare le menu dans les langues que vous activez, et vous validez chaque mot avant publication."
+        },
+        "2": {
+          "title": "Des QR codes prêts pour la table",
+          "description": "Générez un QR code à vos couleurs, avec votre logo au centre, et exportez-le pour l'impression."
+        },
+        "3": {
+          "title": "Votre marque, pas la nôtre",
+          "description": "Partez d'un modèle, puis choisissez vos couleurs, vos polices et vos photos — le menu posé sur la table ressemble à votre restaurant."
+        }
+      },
+      "meta": {
+        "title": "Menoodo — Menus numériques pour restaurants",
+        "description": "Créez le menu de votre restaurant une seule fois et partagez-le par QR code — multilingue, toujours à jour, à l'image de votre marque."
+      }
+    },
+    "sudoku": {
+      "name": "Sudoku",
+      "tagline": "Le Sudoku classique, en toute simplicité.",
+      "description": "Sudoku, c'est le grand classique des jeux de chiffres, en version calme, épurée et simple. Choisissez l'un des quatre niveaux, remplissez la grille et entraînez votre cerveau où que vous soyez — même sans connexion Internet. Chaque grille est générée sur votre appareil avec une solution unique, et les notes, les indices, la mise en surbrillance intelligente et les meilleurs scores sont tous inclus. Pas de compte, pas d'inscription, rien de superflu : ouvrez l'appli et jouez, en mode clair ou sombre et en 19 langues.",
+      "features": {
+        "0": {
+          "title": "Des grilles à l'infini",
+          "description": "Une nouvelle grille est générée sur votre appareil à chaque partie, et chacune a une seule et unique solution."
+        },
+        "1": {
+          "title": "Quatre niveaux de difficulté",
+          "description": "Facile, Moyen, Difficile et Expert, chacun se débloquant en gagnant des parties au niveau précédent."
+        },
+        "2": {
+          "title": "Notes, indices et surbrillance",
+          "description": "Notez les candidats au crayon, obtenez jusqu'à trois indices par partie et voyez tous les chiffres identiques dès que vous sélectionnez une case."
+        },
+        "3": {
+          "title": "100 % hors ligne",
+          "description": "Votre partie en cours, vos meilleurs scores et vos réglages restent sur votre appareil. Jouez en avion, dans les transports et partout où il n'y a pas de Wi-Fi."
+        }
+      },
+      "meta": {
+        "title": "Sudoku — Le jeu de chiffres classique, hors ligne",
+        "description": "Un Sudoku calme et épuré avec quatre niveaux, notes, indices et meilleurs scores. 100 % hors ligne, en 19 langues. Disponible sur iOS et Android."
+      }
+    },
+    "mathdoku": {
+      "name": "Mathdoku",
+      "tagline": "Quand le Sudoku rencontre les maths.",
+      "description": "Mathdoku est un jeu de logique et de chiffres pour ceux qui aiment le Sudoku mais veulent y ajouter un peu de calcul. Remplissez chaque ligne et chaque colonne avec les nombres de 1 à N, sans répétition, puis faites tomber les cages juste : les nombres de chaque groupe délimité par un trait épais doivent, par addition, soustraction, multiplication ou division, donner le résultat demandé. 336 grilles triées sur le volet vous mènent du 3×3 au 9×9, et chacune se résout par la logique de bout en bout — sans jamais deviner. Sans pub, sans compte, 100 % hors ligne, en mode clair ou sombre et en 19 langues.",
+      "features": {
+        "0": {
+          "title": "336 grilles, sept tailles",
+          "description": "Commencez en 3×3 et progressez jusqu'au 9×9. Chaque taille compte 48 niveaux classés du plus facile au plus difficile."
+        },
+        "1": {
+          "title": "Quatre opérations, une à la fois",
+          "description": "Les premiers niveaux n'utilisent que l'addition, puis la soustraction, la multiplication et la division s'invitent : la difficulté monte à votre rythme."
+        },
+        "2": {
+          "title": "Notes, indices et annulation",
+          "description": "Notez les candidats au crayon, obtenez trois indices par niveau, annulez et effacez librement, et voyez vos erreurs en rouge à l'instant où elles se produisent."
+        },
+        "3": {
+          "title": "Sans pub, 100 % hors ligne",
+          "description": "Ni compte ni connexion Internet nécessaires. Votre progression est enregistrée automatiquement sur votre appareil : vous reprenez là où vous vous étiez arrêté."
+        }
+      },
+      "meta": {
+        "title": "Mathdoku — Le jeu de logique entre Sudoku et maths",
+        "description": "336 grilles à cages triées sur le volet, du 3×3 au 9×9, avec notes, indices et meilleurs scores. Sans pub, 100 % hors ligne, en 19 langues. Disponible sur iOS et Android."
+      }
+    },
+    "words-infinity": {
+      "name": "Words Infinity",
+      "tagline": "Le jeu de mots à deviner qui ne s'arrête jamais.",
+      "description": "Words Infinity est le jeu de mots à deviner qui ne s'arrête jamais. Trouvez le mot caché en six essais et, au lieu d'attendre le lendemain, passez directement au niveau suivant avec un nouveau mot et une grille vierge. Vert : la lettre est bien placée ; jaune : elle est ailleurs dans le mot ; gris : elle n'y figure pas. La série continue jusqu'à votre premier échec — jusqu'où irez-vous ? Choisissez parmi trois difficultés, faites grimper votre multiplicateur de score et jouez en 13 langues, 100 % hors ligne et sans compte.",
+      "features": {
+        "0": {
+          "title": "Des niveaux à l'infini",
+          "description": "Trouvez un mot et le suivant vous attend déjà. Aucune limite quotidienne : une série dure tant que vous devinez juste."
+        },
+        "1": {
+          "title": "Trois difficultés, un multiplicateur qui grimpe",
+          "description": "Facile (4 lettres), Moyen (5) et Difficile (6), chacun avec son propre meilleur score. Le multiplicateur augmente à chaque niveau, jusqu'à 3x."
+        },
+        "2": {
+          "title": "13 langues",
+          "description": "De vrais dictionnaires dans 13 langues. La langue des mots peut être différente de celle de l'appli, idéal pour pratiquer celle que vous apprenez."
+        },
+        "3": {
+          "title": "Jouez hors ligne, partout",
+          "description": "Ni compte ni inscription. Votre série, vos meilleurs scores et vos réglages sont enregistrés sur votre appareil. Les classements sont facultatifs."
+        }
+      },
+      "meta": {
+        "title": "Words Infinity — Le jeu de mots à deviner sans fin",
+        "description": "Devinez le mot en six essais et continuez : niveaux infinis, trois difficultés et un multiplicateur de score jusqu'à 3x. Hors ligne, en 13 langues. Disponible sur iOS et Android."
+      }
+    },
+    "word-search-infinity": {
+      "name": "Word Search Infinity",
+      "tagline": "Les mots mêlés classiques, à l'infini.",
+      "description": "Word Search Infinity, ce sont les mots mêlés classiques en version calme, épurée et sans fin. Chaque niveau cache six mots d'un même thème dans une nouvelle grille de lettres — à l'horizontale, à la verticale ou en diagonale, à l'endroit ou à l'envers. Trouvez-les tous et le niveau suivant vous attend déjà. Pas de chrono, pas de game over : juste une nouvelle grille à chaque fois, générée sur votre appareil. Découvrez des mots dans 23 thèmes, complétez votre catalogue thème après thème et voyez le jeu se corser à mesure que les mots déjà trouvés reviennent masqués. 100 % hors ligne, sans compte, en mode clair ou sombre et en 13 langues.",
+      "features": {
+        "0": {
+          "title": "Des niveaux à l'infini",
+          "description": "Chaque grille est générée sur votre appareil : il y en a toujours une nouvelle qui vous attend, et aucun niveau ne ressemble à un autre. Pas de chrono, pas de game over."
+        },
+        "1": {
+          "title": "23 thèmes, dans tous les sens",
+          "description": "Animaux, cuisine, espace, séries télé et bien d'autres, avec des mots cachés à l'horizontale, à la verticale, en diagonale et même à l'envers."
+        },
+        "2": {
+          "title": "Des indices et un catalogue de mots",
+          "description": "Trois indices par niveau entourent la première lettre d'un mot manquant. Chaque mot trouvé est rangé par thème dans votre collection."
+        },
+        "3": {
+          "title": "Hors ligne, en 13 langues",
+          "description": "Ni compte ni connexion Internet nécessaires. Des listes de mots écrites pour chaque langue, et votre niveau est enregistré automatiquement."
+        }
+      },
+      "meta": {
+        "title": "Word Search Infinity — Mots mêlés sans fin",
+        "description": "Les mots mêlés classiques avec des niveaux infinis, 23 thèmes, des indices et un catalogue de mots à compléter. Sans chrono, 100 % hors ligne, en 13 langues. Disponible sur iOS et Android."
+      }
+    },
+    "sudoku-colors": {
+      "name": "Sudoku Colors",
+      "tagline": "Le Sudoku classique, résolu en couleurs.",
+      "description": "Sudoku Colors garde le jeu classique et remplace les chiffres par des couleurs. Remplissez la grille pour que chaque ligne, chaque colonne et chaque carré 3×3 contienne une seule fois chacune des neuf couleurs — mêmes règles, même logique, mais la grille se colore au fil de votre résolution. Choisissez l'un des quatre niveaux, utilisez les notes, l'annulation et les indices quand il le faut, et visez un nouveau meilleur score. Votre partie est enregistrée automatiquement, les modes d'assistance des couleurs gardent la palette lisible en cas de trouble de la vision des couleurs, le tout en mode clair ou sombre et en 19 langues.",
+      "features": {
+        "0": {
+          "title": "Des couleurs à la place des chiffres",
+          "description": "Chaque ligne, chaque colonne et chaque carré 3×3 contient une seule fois chacune des neuf couleurs. La logique du Sudoku, sous un nouveau jour."
+        },
+        "1": {
+          "title": "Quatre niveaux de difficulté",
+          "description": "Facile, Moyen, Difficile et Expert. Chaque grille est générée à la volée et n'a qu'une seule solution."
+        },
+        "2": {
+          "title": "Notes, annulation et indices",
+          "description": "Notez les couleurs candidates, annulez ou effacez n'importe quel coup, et obtenez jusqu'à trois indices par partie quand vous êtes bloqué."
+        },
+        "3": {
+          "title": "Modes d'assistance des couleurs",
+          "description": "Des palettes choisies pour rester distinctes en cas de protanopie, de deutéranopie ou de tritanopie, avec des symboles facultatifs sur chaque couleur."
+        }
+      },
+      "meta": {
+        "title": "Sudoku Colors — Jeu de logique en couleurs",
+        "description": "Le Sudoku classique avec des couleurs à la place des chiffres. Quatre niveaux, notes, indices, meilleurs scores et modes d'assistance des couleurs, en 19 langues. Disponible sur iOS et Android."
+      }
+    },
+    "proportion": {
+      "name": "Proportion",
+      "tagline": "Résolvez n'importe quelle règle de trois en quelques secondes.",
+      "description": "Proportion est une calculatrice dédiée aux problèmes de proportionnalité directe et inverse — la fameuse règle de trois. Saisissez trois valeurs et la quatrième apparaît instantanément, sans pub, sans inscription et sans rien pour vous gêner. Adapter une recette, convertir des unités, calculer une remise : le résultat se copie toujours en un geste.",
+      "features": {
+        "0": {
+          "title": "Proportionnalité directe",
+          "description": "Saisissez a : b = c : x et la valeur manquante se calcule pendant la saisie."
+        },
+        "1": {
+          "title": "Proportionnalité inverse",
+          "description": "Passez en mode inverse pour les problèmes où une valeur augmente quand l'autre diminue."
+        },
+        "2": {
+          "title": "Copie en un geste",
+          "description": "Touchez le résultat pour l'envoyer directement dans votre presse-papiers."
+        },
+        "3": {
+          "title": "20 langues",
+          "description": "Proportion s'adapte à la langue de votre téléphone, de l'anglais et du portugais au japonais et à l'arabe."
+        }
+      },
+      "meta": {
+        "title": "Proportion — Calculatrice de règle de trois",
+        "description": "Une calculatrice rapide et sans pub pour les proportions directes et inverses. Disponible sur Android."
+      }
+    },
+    "xchanger-api": {
+      "name": "Xchanger API",
+      "tagline": "Des taux de devises et de cryptos en temps réel via une API REST toute simple.",
+      "description": "Xchanger API est le service qui fait tourner Xchanger, désormais disponible pour vos propres produits. Obtenez les taux de change des devises et des cryptomonnaies en direct grâce à des endpoints REST simples et bien documentés — conçus pour les développeurs qui ont besoin de données fiables, sans complexité.",
+      "features": {
+        "0": {
+          "title": "Taux en temps réel",
+          "description": "Des taux de change en direct pour les monnaies fiat et les cryptos, actualisés en continu."
+        },
+        "1": {
+          "title": "Une large couverture",
+          "description": "Plus de 100 devises du monde entier et plus de 200 cryptomonnaies dans une seule API."
+        },
+        "2": {
+          "title": "Des endpoints REST simples",
+          "description": "Des réponses JSON propres et des endpoints prévisibles, à intégrer en quelques minutes."
+        },
+        "3": {
+          "title": "Un accès sans détour",
+          "description": "Des clés d'API et des offres claires — commencez gratuitement et évoluez à votre rythme."
+        }
+      },
+      "meta": {
+        "title": "Xchanger API — API de taux de change",
+        "description": "Des taux de change de devises et de cryptos en temps réel via une API REST toute simple."
+      }
+    }
+  }
+}

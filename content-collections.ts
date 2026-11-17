@@ -21,8 +21,8 @@ async function thumbnailBlurDataUrl(thumbnail: string): Promise<string> {
 
 /**
  * Articles live in `content/articles/<slug>/<locale>.mdx` — one file per
- * locale, mirroring how `messages/{en,es,pt}.json` keeps every user-facing
- * string in all three languages.
+ * locale, mirroring how `messages/<locale>.json` keeps every user-facing
+ * string in every supported language.
  */
 const articles = defineCollection({
   name: "articles",

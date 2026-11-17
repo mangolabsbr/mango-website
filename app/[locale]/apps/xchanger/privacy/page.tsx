@@ -1,6 +1,6 @@
 import { getTranslations, setRequestLocale } from "next-intl/server";
 import { appsArticleRichTags } from "@/app/[locale]/apps/article-rich-tags";
-import type { Locale } from "@/i18n/config";
+import { type Locale, legalLocale } from "@/i18n/config";
 import { legalMetadata } from "@/lib/seo";
 
 export async function generateMetadata({
@@ -20,11 +20,14 @@ export default async function XchangerPrivacyPage({
   const { locale } = await params;
   setRequestLocale(locale);
 
-  const t = await getTranslations("apps.xchanger.privacy");
+  const t = await getTranslations({
+    locale: legalLocale(locale),
+    namespace: "apps.xchanger.privacy",
+  });
 
   return (
     <main className="page-layout pt-20 pb-20">
-      <article className="max-w-4xl mx-auto">
+      <article className="max-w-4xl mx-auto" lang={legalLocale(locale)}>
         <div className="prose prose-lg max-w-none text-black space-y-6">
           {t.rich("content", appsArticleRichTags)}
         </div>

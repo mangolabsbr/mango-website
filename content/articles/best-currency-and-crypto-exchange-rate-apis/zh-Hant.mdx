@@ -1,0 +1,260 @@
+---
+title: "2026 年最佳貨幣與加密貨幣匯率 API"
+description: "比較九款匯率 API 的每次請求成本、更新速度、加密貨幣涵蓋範圍，以及免費方案實際上能讓你做什麼，並為各類專案推薦合適的選擇。"
+date: "2026-11-03"
+thumbnail: "/articles/best-currency-and-crypto-exchange-rate-apis.jpg"
+---
+
+幾乎每個產品遲早都得把一種貨幣換成另一種。顯示當地價格的結帳頁、以歐元計價的發票、把比特幣和美元混在一起的投資組合畫面。而當你開始找匯率 API 的那一刻，就會發現兩個幾乎互不往來的世界：把加密貨幣當成附屬品的外匯 API，以及把法定貨幣當成一串報價貨幣的加密貨幣 API。
+
+我們自己在開發匯率換算 App [Xchanger](/apps/xchanger) 時就碰上了這個問題，因為它需要在同一個輸入欄位裡同時處理兩者。所以我把最常被提到的幾款 API 都看過一輪，讀了它們的價格頁面和文件，也各打了幾次請求。和上次一樣先聲明：其中一款是我們自己的 [Xchanger API](/apps/xchanger-api)，所以我並不中立。我盡量讓事實可以查證、讓意見標明是意見，也列出了可能讓你把我們自家 API 排除在外的理由。
+
+以下的價格與限制是在 2026 年 11 月查證的。它們會變動，所以下決定之前請先看過廠商的頁面。
+
+## 我看的是哪些地方
+
+每一款都能回傳美元兌歐元的一個數字。差別在於這個數字周邊的一切：
+
+- **法定貨幣、加密貨幣，還是兩者都要。** 如果你的使用者持有 BTC、領的卻是 BRL，你要嘛找到一款兩邊都涵蓋的 API，要嘛就得把兩款黏在一起，然後應付兩組金鑰、兩套限制和兩種當機狀況。
+- **每次請求的價格。** 方案是以每月配額販售的，所以有意義的比較是一百萬次呼叫要多少錢，而不是標價。
+- **匯率有多新。** 每日、每小時、每 10 分鐘、每 60 秒。旅遊 App 每小時更新就夠了，付款流程恐怕不行。
+- **免費方案實際上允許什麼。** 基準貨幣鎖定為 USD 或 EUR、不得商業使用、必須標示來源。這些比配額數字更重要。
+- **歷史資料。** 如果你需要圖表或過去的發票，歷史與時間序列端點就是決定性因素，而它們通常要付費方案才有。
+
+總之，以下就是這九款。
+
+## Xchanger API
+
+![Xchanger API 首頁，標語是「Real-time exchange-rate data, one API call away」，附有免費試用和閱讀文件的按鈕](/articles/best-currency-and-crypto-exchange-rate-apis/xchanger-api.webp)
+
+這款是我們自己的，請帶著這個前提來讀。[Xchanger API](/apps/xchanger-api) 是 Xchanger App 背後的服務，現在開放給其他人的產品使用。它的構想刻意做得很窄：一把金鑰就能取得法定貨幣與加密貨幣匯率，任何貨幣組合都行，而且價格不會因為你成長而懲罰你。
+
+一次呼叫長這樣：
+
+```bash
+curl "https://backend-ejsq.onrender.com/api/currency/exchange-rate?from=USD&to=EUR" \
+  -H "x-api-key: YOUR_API_KEY"
+```
+
+```json
+{
+  "data": {
+    "from": "USD",
+    "to": "EUR",
+    "rate": 0.92,
+    "updated": "2026-06-09T12:00:00.000Z"
+  }
+}
+```
+
+另外還有對應的 `/convert` 端點，可以帶入 `amount`，以及一個通用端點，能在單次呼叫中完成法定貨幣與加密資產之間的換算，所以 BTC 換 BRL 不需要你發兩次請求再自己做算術。
+
+**最適合：** 同時需要法定貨幣與加密貨幣、希望免費方案就能查任何貨幣組合，而且比起秒級的即時性更在意每次呼叫成本的 App 和 side project。
+
+優點：
+
+- **一個 API 涵蓋法定貨幣與加密貨幣**：172 種法定貨幣與 514 種加密貨幣，彼此之間任意配對，包含法定貨幣兌加密貨幣。
+- **不鎖定基準貨幣**：每次呼叫都帶 `from` 和 `to`，所有方案都一樣，免費方案也不例外。
+- **量大時很便宜**：Pro 方案每月一百萬次請求只要 $10。在固定配額的方案當中，這裡沒有其他選項的單次成本能相提並論。
+- **免費方案就能使用所有端點**，不需要信用卡，還附 API 金鑰、請求記錄和用量儀表板。
+- **單純的 JSON 與清楚的錯誤訊息**：每個回應都帶有 `updated` 時間戳記，錯誤則會回傳像 `UNKNOWN_ASSET` 這樣的代碼，而不是光禿禿的 400。
+
+缺點：
+
+- **匯率每 10 分鐘更新一次**，所有方案都一樣。如果你需要 60 秒更新，目前沒有任何方案能提供。
+- **還沒有歷史或時間序列端點。** 如果你需要圖表或過去的匯率，請往下看。
+- **每次呼叫只能查一組。** 沒有「給我所有兌 USD 的匯率」這種端點，所以一張完整的匯率表就代表每種貨幣各發一次請求。
+- **它還很新。** 今年才剛推出，沒有官方 SDK（任何 HTTP 用戶端都能用），也沒有正常運作時間的 SLA。
+- **不支援貴金屬**，只有 PAXG 和 XAUT 這類以黃金擔保的代幣。
+
+**價格：** Free 方案每月 1,000 次請求；Pro 方案每月 $10（年繳約每年 $100），每月 1,000,000 次請求；Enterprise 方案需洽詢。部分國家會以當地貨幣顯示價格，首次付款享有 30 天退款保證。
+
+## Open Exchange Rates
+
+![Open Exchange Rates 首頁，標語是「Our currency data API powers the Internet's most dynamic startups, brands and organisations」，附有 Shopify 的範例](/articles/best-currency-and-crypto-exchange-rate-apis/open-exchange-rates.webp)
+
+[Open Exchange Rates](https://openexchangerates.org/) 從 2011 年就存在了，大概是多數開發者早就聽過的名字。許多電商外掛的背後都是它，文件和用戶端函式庫也看得出這份成熟。
+
+**最適合：** 想找一家經營多年的廠商，也願意為較快的更新頻率付費的成熟產品。
+
+優點：
+
+- **成熟且整合廣泛**，有大量社群函式庫與範例。
+- **包含貴金屬**（黃金、白銀、鉑金、鈀金）。
+- **升級路徑清楚**：隨著方案往上，更新頻率從每小時、每 30 分鐘到每 5 分鐘，VIP 方案還多了買賣報價、OHLC 與 SLA。
+
+缺點：
+
+- **免費方案只能以 USD 為基準貨幣**，而且是供個人、小規模或開源用途使用。商業 App 則會被要求付費。
+- **加密貨幣基本上只有比特幣。**
+- **時間序列與換算功能只在較高階的方案**（每月 $47 和 $97）。
+
+**價格：** 免費（每月 1,000 次請求，每小時更新）；Developer 每月 $12（10,000 次）；Enterprise 每月 $47（100,000 次）；Unlimited 每月 $97；VIP 需洽詢。
+
+## Fixer
+
+![Fixer 首頁，標語是「Foreign exchange rates and currency conversion JSON API」，附有 JSON 回應範例](/articles/best-currency-and-crypto-exchange-rate-apis/fixer.webp)
+
+[Fixer](https://fixer.io/) 是 APILayer 旗下 API 家族的一員，擁有這裡數一數二長的歷史紀錄，可以回溯到 1999 年。它是一款扎實、無聊的外匯 API，而這是一句稱讚。
+
+**最適合：** 需要深厚歷史資料與快速更新，也有預算負擔高階方案的財務與會計工具。
+
+優點：
+
+- **歷史資料回溯至 1999 年 1 月**，資料來自包含歐洲中央銀行在內的超過 15 個來源。
+- **60 秒更新**，適用於 Professional Plus 與 Enterprise 方案，另有波動與買賣報價端點。
+- **所有方案都支援 HTTPS**，免費方案也包含在內（一些較舊的評測仍然寫著不支援）。
+
+缺點：
+
+- **免費方案非常小**：每月 100 次呼叫、不得商業使用、不能切換基準貨幣。
+- **功能分級分得很硬**：換算要 Basic 以上，時間序列要 Professional 以上，波動要 Professional Plus 以上。
+- **量大時很貴**：500,000 次呼叫每月要 $99.99。
+
+**價格：** 免費（100 次呼叫）；Basic 每月 $14.99（10,000 次）；Professional 每月 $59.99（100,000 次）；Professional Plus 每月 $99.99（500,000 次），年繳會便宜一些。
+
+## ExchangeRate-API
+
+![ExchangeRate-API 首頁，標語是「The Accurate and Reliable Exchange Rate API」，附有一位開發者在書桌前放鬆的插圖](/articles/best-currency-and-crypto-exchange-rate-apis/exchangerate-api.webp)
+
+[ExchangeRate-API](https://www.exchangerate-api.com/) 是最親切的那一款。價格簡單、所有方案都能使用任何基準貨幣，還有一個不需要金鑰的端點，不用註冊現在就能呼叫。
+
+**最適合：** 每日或每小時匯率就夠用、簡單至上的小型 App 與儀表板。
+
+優點：
+
+- **不需要金鑰的開放端點**，提供每日匯率，只要標示來源就能商業使用。
+- **所有方案都能使用任何基準貨幣**，而且據稱配額管制執行得相當寬鬆。
+- **價格好預測**，年繳是月費的十倍。
+
+缺點：
+
+- **沒有加密貨幣，也沒有貴金屬。** 165 種法定貨幣，就這樣。
+- **免費方案一天只更新一次。** 每小時更新要 Pro 起，每 5 分鐘更新要 Business。
+- **歷史資料僅限付費方案**，而且完整的貨幣清單只能回溯到 2021 年。
+
+**價格：** 免費（每月 1,500 次請求，每日更新）；Pro 每月 $10（30,000 次，每小時更新）；Business 每月 $30（125,000 次，每 5 分鐘更新）。
+
+## currencyapi
+
+![currencyapi 首頁，標語是「Currency API for live and historical exchange rates」，附有兌 USD 匯率的即時示範](/articles/best-currency-and-crypto-exchange-rate-apis/currencyapi.webp)
+
+[currencyapi](https://currencyapi.com/) 是一項來自奧地利的服務，功能組合相當均衡：171 種法定貨幣、少數幾種加密貨幣，加上四種貴金屬全包，連免費方案都有回溯至 1999 年的每日歷史資料。
+
+**最適合：** 需要快速更新和一些歷史資料、預算落在中價位的產品。
+
+優點：
+
+- **60 秒更新**，Medium 方案以上即可使用。
+- **所有方案都有歷史資料**，免費方案也包含在內，可回溯至 1999 年。
+- **任何基準貨幣皆可**，貴金屬也行，另有新推出的波動與平均值端點。
+
+缺點：
+
+- **免費方案每月 300 次請求**，每日更新，僅限私人用途。
+- **加密貨幣有限**，只有 16 種資產。
+- **換算與區間端點需付費**，分別要 Small 與 Medium 以上。
+
+**價格：** 免費（每月 300 次請求）；Small 每月 $9.99（15,000 次）；Medium 每月 $39.99（600,000 次）；Large 每月 $79.99（1,700,000 次），另加增值稅。
+
+## CurrencyFreaks
+
+![CurrencyFreaks 首頁，標語是「Free Currency API, Real-Time Exchange Rates and Currency Conversion for 1000+ Currencies」，附有回應範例](/articles/best-currency-and-crypto-exchange-rate-apis/currencyfreaks.webp)
+
+[CurrencyFreaks](https://currencyfreaks.com/) 是外匯這一側最接近「法定貨幣與加密貨幣一站搞定」的選項。它列出 166 種法定貨幣、876 種加密貨幣和四種貴金屬，如果你還用得到，它也能以 XML 回應。
+
+**最適合：** 想從外匯風格的 API 取得廣泛的加密貨幣涵蓋範圍，也能接受免費方案只有每日匯率的專案。
+
+優點：
+
+- **這裡的外匯 API 當中加密貨幣清單最廣的一款**，外加貴金屬。
+- **深厚的歷史資料**，付費方案的每日收盤匯率可回溯至 1984 年。
+- **沒有每小時或每日的流量限制**，只有每月配額，免費方案也有 SSL。
+
+缺點：
+
+- **免費方案只能以 USD 為基準貨幣**，而且每 24 小時才更新一次。
+- **歷史資料、換算與其他基準貨幣都要付費。** 時間序列與波動功能需要 $99.99 的方案。
+- **60 秒更新很貴**，同樣只在那個最高階方案。
+
+**價格：** 免費（每月 1,000 次呼叫）；Starter 每月 $9.99（15,000 次，每小時更新）；Growth 每月 $49.99（150,000 次，每 10 分鐘更新）；Professional 每月 $99.99（550,000 次，每 60 秒更新）。
+
+## Frankfurter
+
+![Frankfurter 首頁，標語是「Exchange rate and currency data API」，附有最新匯率的回應範例](/articles/best-currency-and-crypto-exchange-rate-apis/frankfurter.webp)
+
+[Frankfurter](https://frankfurter.dev/) 免費且開源，而且成長了不少。它一開始只是歐洲中央銀行每日匯率外面薄薄的一層包裝；新的 v2 API 則從 106 家中央銀行與官方來源取得資料，涵蓋 228 種貨幣，歷史資料回溯至 1948 年。
+
+**最適合：** 開源專案、內部工具，以及任何剛好就是需要每日官方匯率的情境。
+
+優點：
+
+- **免費、不需要 API 金鑰、沒有配額**，只有防濫用機制。
+- **官方來源**，而且如果你需要的是，比方說，指定 ECB 的匯率，也可以依提供者篩選。
+- **可以自行架設**，用 Docker 就行，如果你不想依賴別人的伺服器的話。
+
+缺點：
+
+- **只有每日更新。** 開發票沒問題，即時報價就不行了。
+- **幾乎沒有加密貨幣**：只有五種幣，而且來自單一來源。
+- **沒有換算端點、沒有 SLA、沒有客服支援。** 匯率要自己乘，壞了的話，就是開一個 GitHub issue。
+
+**價格：** 免費。
+
+## CoinGecko API
+
+![CoinGecko API 頁面，標語是「Build, Analyze, and Scale with Crypto's Most Trusted Data API」，附有即時 API 示範](/articles/best-currency-and-crypto-exchange-rate-apis/coingecko.webp)
+
+接著來到加密貨幣這一側。[CoinGecko](https://www.coingecko.com/en/api) 是查加密貨幣價格的預設答案，它的免費 Demo 方案今年變得更大方了，每月 10,000 次呼叫，每分鐘上限也從 30 次提高到 100 次。
+
+**最適合：** 以加密貨幣為核心、需要長尾代幣、交易所與鏈上資料的產品。
+
+優點：
+
+- **涵蓋範圍極廣**：數萬種幣、2,000 多家交易所，以及橫跨數百個網路的鏈上代幣。
+- **大方的免費方案**，甚至不用金鑰也能打幾次呼叫。
+- **附加功能很多**：付費方案有 WebSocket 與 webhook，另有市場、交易所與 RWA 端點。
+
+缺點：
+
+- **沒有法定貨幣兌法定貨幣。** 法定貨幣只是加密貨幣價格的報價貨幣；USD 換 EUR 得自己透過 BTC 匯率繞一圈。
+- **必須標示來源**，付費方案也一樣，而且 Demo 方案並未明確授權商業使用。
+- **免費方案只能回溯 365 天**，而且 Basic 之後的價格跳得很兇（從 $35 到 $129）。
+
+**價格：** Demo 免費（每月 10,000 次呼叫）；Basic 每月 $35（100,000 次）；Analyst 每月 $129（500,000 次）；Lite 每月 $499；Pro 每月 $999，年繳約可省 20%。
+
+## CoinMarketCap API
+
+![CoinMarketCap API 頁面，標語是「The Ultimate Cryptocurrency API from the Industry Authority」，並標示 16 年的歷史資料與追蹤 941 家以上的交易所](/articles/best-currency-and-crypto-exchange-rate-apis/coinmarketcap.webp)
+
+[CoinMarketCap](https://coinmarketcap.com/api/) 是 CoinGecko 的頭號對手，而在免費這一塊，它是兩者之中比較寬鬆的：免費的 Basic 方案允許商業使用，價格頁面上也沒有標示來源的要求。
+
+**最適合：** 想要一個真的能拿來上線的免費方案的商業加密貨幣 App。
+
+優點：
+
+- **免費方案就能商業使用**，每月有 15,000 點額度。
+- **法定貨幣兌法定貨幣的換算可以用**：它的價格換算工具兩邊都接受 93 種法定貨幣和 4 種貴金屬。
+- **這裡最便宜的付費加密貨幣方案**：Builder 每月 $29。
+
+缺點：
+
+- **每分鐘 50 次呼叫，而且每次呼叫只能換算成一種貨幣**，這是免費方案的限制。
+- **僅限伺服器端**：從瀏覽器呼叫會因為 CORS 而失敗。
+- **OHLCV 歷史資料要從 $79 的 Startup 方案起才有。**
+
+**價格：** Basic 免費（每月 15,000 點額度）；Builder 每月 $29（150,000 點）；Startup 每月 $79（450,000 點）；Growth 每月 $299；Professional 每月 $699。
+
+## 所以該選哪一款？
+
+不同的專案，我會這樣建議：
+
+- **你需要深厚的歷史資料或 60 秒更新，而且有預算。** Fixer 或 currencyapi。currencyapi 比較便宜，免費方案就有歷史資料；Fixer 的資歷則比較久。
+- **你想要一家知名廠商，而且只需要法定貨幣。** Open Exchange Rates。一旦開始商業使用，就付費升級到 Developer。
+- **你想要簡單的每日或每小時法定貨幣匯率。** ExchangeRate-API；如果免費與開源比客服支援更重要，那就選 Frankfurter。
+- **你以加密貨幣為核心，需要每一種代幣和交易所。** CoinGecko；如果你需要在免費方案上商業使用，那就選 CoinMarketCap。
+- **你需要法定貨幣和加密貨幣一起、任意配對，還要用很少的錢打很多請求。** 這正是我們打造 Xchanger API 的原因。先從免費方案開始，看看 10 分鐘更新一次的匯率對你來說夠不夠新。
+
+貫穿這一切的重點是：先決定你的匯率到底需要多新，再來比價。這些價格頁面上的成本大部分花在更新速度上，而不少產品付錢買了 60 秒更新的匯率，結果拿回去快取一個小時。
+
+如果你試用了 [Xchanger API](/apps/xchanger-api)，發現少了什麼，例如你需要的歷史端點，或是我們沒有列出的貨幣，請[告訴我們](/contact)。正是這類回饋，決定了我們接下來要做什麼。

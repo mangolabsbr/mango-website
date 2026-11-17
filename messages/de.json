@@ -1,0 +1,447 @@
+{
+  "header": {
+    "home": "Startseite",
+    "apps": "Apps",
+    "articles": "Artikel",
+    "contact": "Kontakt",
+    "localeSwitcher": {
+      "label": "Sprache ändern"
+    }
+  },
+  "layout": {
+    "title": "Mango Labs",
+    "description": "Mango Labs entwickelt mobile Apps und digitale Dienste für den Alltag – mit Sorgfalt gemacht in Brasilien."
+  },
+  "home": {
+    "hero": {
+      "badge": "Unabhängiges App-Studio",
+      "title": "Apps für den Alltag. Von Menschen gemacht.",
+      "subtitle": "Mango Labs entwickelt mobile Apps und digitale Dienste, die aus alltäglichen Aufgaben einfache, zuverlässige Produkte machen – vom Währungsrechner über die Routenplanung bis zum Aufteilen von Rechnungen.",
+      "ctaApps": "Unsere Apps entdecken",
+      "ctaContact": "Kontakt aufnehmen"
+    },
+    "metrics": {
+      "title": "Unsere Zahlen sprechen für sich",
+      "subtitle": "Ein Studio mit Produkten, die Menschen wirklich nutzen – jeden Tag.",
+      "items": {
+        "downloads": "Downloads – Tendenz steigend",
+        "rating": "Durchschnittliche Store-Bewertung",
+        "activeUsers": "Monatlich aktive Nutzer",
+        "apps": "Apps & Dienste"
+      }
+    },
+    "showcase": {
+      "title": "Unsere Apps & Dienste",
+      "subtitle": "Fokussierte Tools, die eine Sache richtig gut machen.",
+      "viewAll": "Alle Apps ansehen"
+    },
+    "services": {
+      "title": "So arbeiten wir",
+      "items": {
+        "craft": {
+          "title": "Design mit Sorgfalt",
+          "description": "Klare, intuitive Oberflächen, mit denen alltägliche Aufgaben ganz leicht von der Hand gehen. Jedes Detail ist durchdacht."
+        },
+        "speed": {
+          "title": "Schnell ausgeliefert, überall",
+          "description": "Plattformübergreifende Entwicklung, die ausgereifte Produkte schnell auf iOS, Android und ins Web bringt."
+        },
+        "trust": {
+          "title": "Privat & zuverlässig",
+          "description": "Produkte, die deine Daten respektieren und funktionieren, wenn du sie brauchst – ohne Überraschungen."
+        }
+      }
+    },
+    "techStack": {
+      "title": "Technologien, mit denen wir arbeiten"
+    },
+    "cta": {
+      "title": "Du hast ein Projekt im Kopf?",
+      "subtitle": "Wir übernehmen Entwicklungsaufträge – von mobilen Apps bis zu Full-Stack-Webprodukten. Lass uns gemeinsam etwas bauen.",
+      "button": "Schreib uns"
+    }
+  },
+  "contact": {
+    "title": "Schreib uns eine Nachricht!",
+    "name": "Name",
+    "email": "E-Mail",
+    "message": "Nachricht",
+    "send": "Senden",
+    "emailPlaceholder": "Wie können wir dich erreichen?",
+    "messagePlaceholder": "Beschreib dein Anliegen so genau wie möglich.",
+    "nameRequired": "Bitte gib deinen Namen an",
+    "emailRequired": "Bitte gib deine E-Mail-Adresse an",
+    "emailInvalid": "Ungültiges Format",
+    "messageRequired": "Bitte gib eine Nachricht ein",
+    "subtitle": "Du hast eine Frage, ein Projekt oder Feedback zu einer unserer Apps? Wir antworten in der Regel innerhalb eines Werktags.",
+    "meta": {
+      "title": "Kontakt",
+      "description": "Nimm Kontakt mit Mango Labs auf – für Fragen, Projekte und Feedback zu unseren Apps."
+    },
+    "success": "Nachricht gesendet! Wir melden uns bald bei dir.",
+    "error": "Etwas ist schiefgelaufen. Bitte versuch es noch einmal."
+  },
+  "articles": {
+    "meta": {
+      "title": "Artikel",
+      "description": "Artikel vom Mango-Labs-Team über App-Entwicklung, Design und unabhängige Software."
+    },
+    "title": "Artikel",
+    "empty": "Noch keine Artikel veröffentlicht – schau bald wieder vorbei.",
+    "readMore": "Artikel lesen",
+    "backToList": "Zurück zu den Artikeln",
+    "pagination": {
+      "label": "Seitennavigation der Artikel",
+      "previous": "Zurück",
+      "next": "Weiter",
+      "pageOf": "Seite {page} von {total}",
+      "showing": "{shown} von {total} Artikeln"
+    }
+  },
+  "notFound": {
+    "title": "Seite nicht gefunden",
+    "description": "Die gesuchte Seite existiert nicht oder wurde verschoben.",
+    "backHome": "Zurück zur Startseite"
+  },
+  "footer": {
+    "tagline": "Apps für den Alltag, gemacht mit 🥭.",
+    "copyright": "© {year} Mango Labs. Alle Rechte vorbehalten.",
+    "sections": {
+      "apps": "Apps",
+      "company": "Unternehmen",
+      "latestArticles": "Neueste Artikel"
+    },
+    "articles": "Artikel",
+    "contact": "Kontakt"
+  },
+  "appsPage": {
+    "title": "Unsere Apps & Dienste",
+    "subtitle": "Alles, was wir bisher veröffentlicht haben – mobile Apps für den Alltag und die Entwickler-Dienste, die dahinterstecken.",
+    "learnMore": "Mehr erfahren",
+    "meta": {
+      "title": "Apps",
+      "description": "Entdecke die Apps und Dienste von Mango Labs: Xchanger, SunRouter, Splitte, Menoodo und die Xchanger API."
+    }
+  },
+  "appDetail": {
+    "backToApps": "Alle Apps",
+    "aboutTitle": "Über die App",
+    "featuresTitle": "Features",
+    "legalTitle": "Rechtliches",
+    "privacyPolicy": "Datenschutzerklärung",
+    "termsOfUse": "Nutzungsbedingungen",
+    "appStore": {
+      "top": "Laden im",
+      "bottom": "App Store"
+    },
+    "playStore": {
+      "top": "Jetzt bei",
+      "bottom": "Google Play"
+    },
+    "visitWebsite": "Website besuchen",
+    "platform": {
+      "ios": "iOS",
+      "android": "Android",
+      "web": "Web"
+    }
+  },
+  "catalog": {
+    "xchanger": {
+      "name": "Xchanger",
+      "tagline": "Währungs- & Krypto-Rechner mit Echtzeitkursen.",
+      "description": "Xchanger ist ein Währungsrechner für Reisende, Trader und Geschäftsleute. Rechne 100+ Währungen aus aller Welt und 200+ Kryptowährungen mit Wechselkursen in Echtzeit um – mit smarten Kursalarmen und einer klaren, fokussierten Oberfläche, die dir nicht im Weg steht.",
+      "features": {
+        "0": {
+          "title": "100+ Währungen, 200+ Kryptos",
+          "description": "Wichtige und regionale Währungen aus aller Welt plus 200+ Kryptowährungen – schnell und genau umgerechnet."
+        },
+        "1": {
+          "title": "Echtzeitkurse",
+          "description": "Aktuelle Wechselkurse schon beim Tippen, mit Premium-Updates alle 10 Minuten."
+        },
+        "2": {
+          "title": "Kursalarme",
+          "description": "Leg Alarme für beliebige Währungs- oder Krypto-Paare an und lass dich benachrichtigen, sobald dein Zielkurs erreicht ist."
+        },
+        "3": {
+          "title": "Schlichtes, fokussiertes Design",
+          "description": "Ein schönes Layout ohne Ablenkung, mit dem sich das Umrechnen von Geld sofort erledigt anfühlt."
+        }
+      },
+      "meta": {
+        "title": "Xchanger – Währungsrechner",
+        "description": "Rechne 100+ Währungen und 200+ Kryptos mit Echtzeitkursen und Kursalarmen um. Für iOS und Android erhältlich."
+      }
+    },
+    "sunrouter": {
+      "name": "SunRouter",
+      "tagline": "Der smarte Routenplaner für Tage mit vielen Stopps.",
+      "description": "SunRouter ist ein Routenplaner für Lieferfahrer, Außendienstler und alle, die viele Stopps unter einen Hut bringen müssen. Plane, optimiere und fahre deine Routen ganz entspannt – und spare jeden Tag Zeit, Sprit und Nerven.",
+      "features": {
+        "0": {
+          "title": "Routenoptimierung",
+          "description": "Sortiert bis zu 25 Stopps automatisch neu und findet die kürzeste, schnellste Route."
+        },
+        "1": {
+          "title": "Mehrere Fahrzeugtypen",
+          "description": "Passende Wegbeschreibungen für Autos, Motorräder und mehr."
+        },
+        "2": {
+          "title": "Strecken vermeiden",
+          "description": "Umgehe Mautstraßen, Autobahnen oder Fähren – ganz nach deinen Vorlieben."
+        },
+        "3": {
+          "title": "Orte speichern",
+          "description": "Speichere häufig genutzte Adressen und stelle Routen in Sekunden neu zusammen."
+        }
+      },
+      "meta": {
+        "title": "SunRouter – Routenplaner",
+        "description": "Plane und optimiere Routen mit bis zu 25 Stopps. Für iOS und Android erhältlich."
+      }
+    },
+    "splitte": {
+      "name": "Splitte",
+      "tagline": "Jede Rechnung fair teilen – Posten für Posten.",
+      "description": "Splitte ist der einfachste Weg, Rechnungen mit Freunden, Familie oder Kollegen zu teilen. Füge Posten hinzu, ordne sie den richtigen Personen zu und lass Splitte genau ausrechnen, wer wie viel schuldet – inklusive Steuern und Trinkgeld. Kein peinliches Rechnen mehr, niemand zahlt drauf.",
+      "features": {
+        "0": {
+          "title": "Posten für Posten teilen",
+          "description": "Ordne jeden Posten den Personen zu, die ihn bestellt haben – so zahlt jeder nur, was er hatte."
+        },
+        "1": {
+          "title": "Belege scannen mit KI",
+          "description": "Mach ein Foto von einem beliebigen Beleg und Splitte erkennt alle Posten und Preise automatisch."
+        },
+        "2": {
+          "title": "Sofortige Abrechnung",
+          "description": "Eine klare Übersicht, wer wie viel schuldet – Steuern und Trinkgeld schon eingerechnet."
+        },
+        "3": {
+          "title": "Gespeicherte Teilnehmer",
+          "description": "Halte deine häufigsten Gruppen griffbereit und teile die nächste Rechnung in Sekunden."
+        }
+      },
+      "meta": {
+        "title": "Splitte – Rechnungen teilen",
+        "description": "Teile Rechnungen Posten für Posten – mit KI-Belegscan und sofortiger Abrechnung. Für iOS und Android erhältlich."
+      }
+    },
+    "menoodo": {
+      "name": "Menoodo",
+      "tagline": "Digitale Speisekarten, die Restaurants gerne zeigen.",
+      "description": "Menoodo macht aus der Speisekarte eines Restaurants eine schnelle, für das Smartphone gemachte Seite, die Gäste per QR-Code öffnen – ganz ohne App. Inhaber importieren ihre bestehende Karte per KI, gestalten sie mit eigenen Farben und Schriften, übersetzen sie in die Sprachen ihrer Gäste und ändern Preise oder ausverkaufte Gerichte in Sekunden. Bewertungen und Statistiken zur Speisekarte landen im Dashboard – und nur dort.",
+      "features": {
+        "0": {
+          "title": "Import per KI",
+          "description": "Gib ein PDF, eine Tabelle oder deine alte Website ab und bekomm eine bearbeitbare Speisekarte zurück – Gerichte, Preise und Kategorien schon an Ort und Stelle."
+        },
+        "1": {
+          "title": "Jede Sprache, die deine Gäste sprechen",
+          "description": "Die automatische Übersetzung erstellt Entwürfe in den Sprachen, die du aktivierst – und du gibst jedes Wort frei, bevor es live geht."
+        },
+        "2": {
+          "title": "QR-Codes, fertig für den Tisch",
+          "description": "Erstelle einen QR-Code in deinen Farben, mit deinem Logo in der Mitte, und exportiere ihn für den Druck."
+        },
+        "3": {
+          "title": "Deine Marke, nicht unsere",
+          "description": "Starte mit einer Vorlage und lege dann eigene Farben, Schriften und Fotos fest – die Karte auf dem Tisch sieht aus wie dein Restaurant."
+        }
+      },
+      "meta": {
+        "title": "Menoodo – Digitale Speisekarten für Restaurants",
+        "description": "Erstelle deine Speisekarte einmal und teile sie als QR-Code – mehrsprachig, immer aktuell, im Look deiner eigenen Marke."
+      }
+    },
+    "sudoku": {
+      "name": "Sudoku",
+      "tagline": "Klassisches Sudoku, wunderbar einfach.",
+      "description": "Sudoku ist das klassische Zahlenrätsel – ruhig, aufgeräumt und einfach. Wähle eine von vier Stufen, fülle das Gitter und trainiere dein Gehirn überall, auch ohne Internetverbindung. Jedes Rätsel wird auf deinem Gerät erzeugt und hat genau eine Lösung; Notizen, Tipps, smarte Hervorhebung und Bestwerte sind schon eingebaut. Kein Konto, keine Anmeldung, kein Ballast: einfach App öffnen und spielen – im hellen oder dunklen Modus und in 19 Sprachen.",
+      "features": {
+        "0": {
+          "title": "Endlos viele Rätsel",
+          "description": "Bei jedem Spiel wird auf deinem Gerät ein neues Rätsel erzeugt, und jedes hat genau eine Lösung."
+        },
+        "1": {
+          "title": "Vier Schwierigkeitsstufen",
+          "description": "Leicht, Mittel, Schwer und Experte – jede Stufe schaltest du frei, indem du Spiele auf der vorherigen gewinnst."
+        },
+        "2": {
+          "title": "Notizen, Tipps und Hervorhebung",
+          "description": "Notiere Kandidaten, hol dir bis zu drei Tipps pro Spiel und sieh alle gleichen Zahlen, sobald du ein Feld auswählst."
+        },
+        "3": {
+          "title": "Komplett offline",
+          "description": "Dein laufendes Spiel, deine Bestwerte und Einstellungen bleiben auf deinem Gerät. Spiel im Flugzeug, in der Bahn und überall, wo es kein WLAN gibt."
+        }
+      },
+      "meta": {
+        "title": "Sudoku – Klassisches Zahlenrätsel, auch offline",
+        "description": "Ein ruhiges, aufgeräumtes Sudoku mit vier Stufen, Notizen, Tipps und Bestwerten. Komplett offline spielbar, in 19 Sprachen. Für iOS und Android erhältlich."
+      }
+    },
+    "mathdoku": {
+      "name": "Mathdoku",
+      "tagline": "Sudoku trifft Mathe.",
+      "description": "Mathdoku ist ein Zahlen-Logikrätsel für alle, die Sudoku mögen, aber gern noch ein bisschen rechnen. Fülle jede Zeile und Spalte mit den Zahlen 1 bis N, ohne Wiederholungen, und bring dann die Käfige zum Aufgehen: Die Zahlen in jeder dick umrandeten Gruppe müssen addiert, subtrahiert, multipliziert oder dividiert den Zielwert ergeben. 336 handverlesene Rätsel führen dich von 3×3 bis 9×9, und jedes lässt sich rein logisch lösen – ganz ohne Raten. Keine Werbung, kein Konto, komplett offline, im hellen oder dunklen Modus und in 19 Sprachen.",
+      "features": {
+        "0": {
+          "title": "336 Rätsel, sieben Gittergrößen",
+          "description": "Fang mit 3×3 an und arbeite dich bis 9×9 hoch. Jede Größe hat 48 Level, sortiert von leicht bis schwer."
+        },
+        "1": {
+          "title": "Vier Rechenarten, eine nach der anderen",
+          "description": "Die ersten Level kommen nur mit Addition aus, dann kommen Subtraktion, Multiplikation und Division dazu – die Schwierigkeit steigt in deinem Tempo."
+        },
+        "2": {
+          "title": "Notizen, Tipps und Rückgängig",
+          "description": "Notiere Kandidaten, hol dir drei Tipps pro Level, mach Züge rückgängig oder lösche sie nach Belieben und sieh Fehler sofort in Rot."
+        },
+        "3": {
+          "title": "Keine Werbung, komplett offline",
+          "description": "Kein Konto und kein Internet nötig. Dein Fortschritt wird automatisch auf deinem Gerät gespeichert, sodass du jederzeit dort weitermachen kannst, wo du aufgehört hast."
+        }
+      },
+      "meta": {
+        "title": "Mathdoku – Logikrätsel: Sudoku trifft Mathe",
+        "description": "336 handverlesene Käfig-Rätsel von 3×3 bis 9×9 mit Notizen, Tipps und Bestwerten. Keine Werbung, komplett offline, in 19 Sprachen. Für iOS und Android erhältlich."
+      }
+    },
+    "words-infinity": {
+      "name": "Words Infinity",
+      "tagline": "Das Worträtsel, das nie endet.",
+      "description": "Words Infinity ist das Worträtsel, das nie endet. Finde das versteckte Wort in sechs Versuchen – und statt bis morgen zu warten, geht es direkt ins nächste Level, mit neuem Wort und leerem Spielfeld. Grün heißt, der Buchstabe steht an der richtigen Stelle, Gelb heißt, er gehört woandershin, Grau heißt, er kommt im Wort nicht vor. Die Serie läuft, bis du ein Wort nicht errätst – wie weit kommst du? Wähle aus drei Schwierigkeitsstufen, jage einen wachsenden Punkte-Multiplikator und spiele in 13 Sprachen, komplett offline und ohne Konto.",
+      "features": {
+        "0": {
+          "title": "Endlose Level",
+          "description": "Löse ein Wort und das nächste wartet schon. Kein Tageslimit: Eine Serie dauert so lange, wie du richtig rätst."
+        },
+        "1": {
+          "title": "Drei Stufen, wachsender Multiplikator",
+          "description": "Leicht (4 Buchstaben), Mittel (5) und Schwer (6), jede mit eigenem Bestwert. Der Multiplikator wächst mit jedem Level, bis auf 3x."
+        },
+        "2": {
+          "title": "13 Sprachen",
+          "description": "Echte Wörterbücher in 13 Sprachen. Die Sprache der Wörter kann sich von der App-Sprache unterscheiden – so übst du eine Sprache, die du gerade lernst."
+        },
+        "3": {
+          "title": "Offline spielen, überall",
+          "description": "Kein Konto und keine Anmeldung. Deine Serie, deine Bestwerte und Einstellungen werden auf deinem Gerät gespeichert. Bestenlisten sind optional."
+        }
+      },
+      "meta": {
+        "title": "Words Infinity – Endloses Worträtsel",
+        "description": "Errate das Wort in sechs Versuchen und spiel einfach weiter: endlose Level, drei Schwierigkeitsstufen und ein Punkte-Multiplikator bis 3x. Offline, in 13 Sprachen. Für iOS und Android erhältlich."
+      }
+    },
+    "word-search-infinity": {
+      "name": "Word Search Infinity",
+      "tagline": "Das klassische Wortsuchrätsel, jetzt endlos.",
+      "description": "Word Search Infinity ist das klassische Wortsuchrätsel – ruhig, aufgeräumt und endlos. Jedes Level versteckt sechs Wörter zu einem Thema in einem frischen Buchstabengitter – waagerecht, senkrecht oder diagonal, vorwärts oder rückwärts. Finde sie alle und das nächste Level wartet schon. Es gibt keinen Timer und kein Game Over, nur jedes Mal ein neues Gitter, erzeugt auf deinem Gerät. Sammle Wörter aus 23 Themen, fülle deinen Katalog Thema für Thema und erlebe, wie das Spiel kniffliger wird, wenn bereits gefundene Wörter verdeckt wiederkommen. Komplett offline, ohne Konto, im hellen oder dunklen Modus und in 13 Sprachen.",
+      "features": {
+        "0": {
+          "title": "Endlose Level",
+          "description": "Jedes Gitter wird auf deinem Gerät erzeugt – es wartet also immer ein neues, und kein Level gleicht dem anderen. Kein Timer, kein Game Over."
+        },
+        "1": {
+          "title": "23 Themen, alle Richtungen",
+          "description": "Tiere, Essen, Weltraum, Fernsehserien und mehr – mit Wörtern, die waagerecht, senkrecht, diagonal und sogar rückwärts versteckt sind."
+        },
+        "2": {
+          "title": "Tipps und ein Wortkatalog",
+          "description": "Drei Tipps pro Level kreisen den ersten Buchstaben eines fehlenden Wortes ein. Jedes gefundene Wort wird nach Thema gesammelt."
+        },
+        "3": {
+          "title": "Offline, in 13 Sprachen",
+          "description": "Kein Konto und kein Internet nötig. Die Wortlisten wurden für jede Sprache eigens geschrieben, und dein Level wird automatisch gespeichert."
+        }
+      },
+      "meta": {
+        "title": "Word Search Infinity – Endloses Wortsuchrätsel",
+        "description": "Das klassische Wortsuchrätsel mit endlosen Leveln, 23 Themen, Tipps und einem Wortkatalog zum Vervollständigen. Kein Timer, komplett offline, in 13 Sprachen. Für iOS und Android erhältlich."
+      }
+    },
+    "sudoku-colors": {
+      "name": "Sudoku Colors",
+      "tagline": "Klassisches Sudoku, in Farbe gelöst.",
+      "description": "Sudoku Colors behält das klassische Rätsel bei und tauscht die Zahlen gegen Farben. Fülle das Gitter so, dass jede Zeile, jede Spalte und jeder 3×3-Block jede der neun Farben genau einmal enthält – gleiche Regeln, gleiche Logik, nur füllt sich das Spielfeld beim Lösen mit Farbe. Wähle eine von vier Stufen, nutze Notizen, Rückgängig und Tipps, wenn du sie brauchst, und jage einen neuen Bestwert. Dein Spiel wird automatisch gespeichert, Farbhilfe-Modi halten die Palette auch bei Farbsehschwächen unterscheidbar, und das alles gibt es im hellen oder dunklen Modus und in 19 Sprachen.",
+      "features": {
+        "0": {
+          "title": "Farben statt Zahlen",
+          "description": "Jede Zeile, jede Spalte und jeder 3×3-Block enthält jede der neun Farben genau einmal. Dieselbe Sudoku-Logik, ganz neu gesehen."
+        },
+        "1": {
+          "title": "Vier Schwierigkeitsstufen",
+          "description": "Leicht, Mittel, Schwer und Experte. Jedes Rätsel wird neu erzeugt und hat genau eine Lösung."
+        },
+        "2": {
+          "title": "Notizen, Rückgängig und Tipps",
+          "description": "Markiere Kandidatenfarben, mach jeden Zug rückgängig oder lösche ihn, und hol dir bis zu drei Tipps pro Spiel, wenn du nicht weiterkommst."
+        },
+        "3": {
+          "title": "Farbhilfe-Modi",
+          "description": "Paletten, die bei Protanopie, Deuteranopie und Tritanopie unterscheidbar bleiben – auf Wunsch mit Symbolen auf jeder Farbe."
+        }
+      },
+      "meta": {
+        "title": "Sudoku Colors – Logikrätsel mit Farben",
+        "description": "Klassisches Sudoku mit Farben statt Zahlen. Vier Stufen, Notizen, Tipps, Bestwerte und Farbhilfe-Modi, in 19 Sprachen. Für iOS und Android erhältlich."
+      }
+    },
+    "proportion": {
+      "name": "Proportion",
+      "tagline": "Jeden Dreisatz in Sekunden lösen.",
+      "description": "Proportion ist ein fokussierter Rechner für direkte und umgekehrte Proportionalität – den klassischen Dreisatz. Gib drei Werte ein und der vierte erscheint sofort, ohne Werbung, ohne Anmeldung und ohne irgendetwas, das im Weg steht. Ein Rezept umrechnen, Einheiten umwandeln, einen Rabatt ausrechnen: Das Ergebnis ist immer nur einen Fingertipp von deiner Zwischenablage entfernt.",
+      "features": {
+        "0": {
+          "title": "Direkte Proportionalität",
+          "description": "Gib a : b = c : x ein und der fehlende Wert wird schon beim Tippen berechnet."
+        },
+        "1": {
+          "title": "Umgekehrte Proportionalität",
+          "description": "Wechsle in den umgekehrten Modus für Aufgaben, bei denen ein Wert wächst, während der andere schrumpft."
+        },
+        "2": {
+          "title": "Mit einem Tipp kopieren",
+          "description": "Tippe auf das Ergebnis und es landet direkt in deiner Zwischenablage."
+        },
+        "3": {
+          "title": "20 Sprachen",
+          "description": "Proportion richtet sich nach der Sprache deines Smartphones – von Englisch und Portugiesisch bis Japanisch und Arabisch."
+        }
+      },
+      "meta": {
+        "title": "Proportion – Dreisatz-Rechner",
+        "description": "Ein schneller, werbefreier Rechner für direkte und umgekehrte Proportionalität. Für Android erhältlich."
+      }
+    },
+    "xchanger-api": {
+      "name": "Xchanger API",
+      "tagline": "Währungs- & Kryptokurse in Echtzeit über eine einfache REST-API.",
+      "description": "Die Xchanger API ist der Dienst hinter Xchanger – jetzt auch für deine eigenen Produkte. Hol dir aktuelle Wechselkurse für Währungen und Kryptowährungen über einfache, gut dokumentierte REST-Endpunkte – gemacht für Entwickler, die verlässliche Daten ohne Komplexität brauchen.",
+      "features": {
+        "0": {
+          "title": "Echtzeitkurse",
+          "description": "Aktuelle Wechselkurse für Fiat und Krypto, laufend aktualisiert."
+        },
+        "1": {
+          "title": "Breite Abdeckung",
+          "description": "100+ Währungen aus aller Welt und 200+ Kryptowährungen in einer einzigen API."
+        },
+        "2": {
+          "title": "Einfache REST-Endpunkte",
+          "description": "Saubere JSON-Antworten und vorhersehbare Endpunkte, die du in Minuten integrierst."
+        },
+        "3": {
+          "title": "Unkomplizierter Zugang",
+          "description": "API-Keys und klare Tarife – starte kostenlos und skaliere, wenn du wächst."
+        }
+      },
+      "meta": {
+        "title": "Xchanger API – Wechselkurs-API",
+        "description": "Währungs- und Kryptokurse in Echtzeit über eine einfache REST-API."
+      }
+    }
+  }
+}

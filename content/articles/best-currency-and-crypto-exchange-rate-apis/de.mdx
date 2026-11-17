@@ -1,0 +1,260 @@
+---
+title: "Die besten Wechselkurs-APIs für Währungen und Krypto 2026"
+description: "Neun Wechselkurs-APIs im Vergleich: Preis pro Anfrage, Update-Tempo, Krypto-Abdeckung und was der Gratis-Tarif wirklich erlaubt – mit einer Empfehlung je Projekt."
+date: "2026-11-03"
+thumbnail: "/articles/best-currency-and-crypto-exchange-rate-apis.jpg"
+---
+
+Früher oder später muss fast jedes Produkt eine Währung in eine andere umrechnen. Ein Checkout, der lokale Preise anzeigt, eine Rechnung in Euro, eine Portfolio-Ansicht, die Bitcoin und Dollar mischt. Und sobald du dich nach einer Wechselkurs-API umsiehst, stößt du auf zwei Welten, die kaum miteinander reden: Forex-APIs, die Krypto als Nebensache behandeln, und Krypto-APIs, für die Fiat nur eine Liste von Kurswährungen ist.
+
+Wir sind selbst darauf gestoßen, als wir [Xchanger](/apps/xchanger) gebaut haben, unsere Währungsrechner-App, die beides im selben Eingabefeld braucht. Also bin ich die APIs durchgegangen, die am häufigsten genannt werden, habe ihre Preisseiten und Dokumentationen gelesen und bei jeder ein paar Anfragen abgesetzt. Derselbe Hinweis wie beim letzten Mal: Eine davon ist unsere, die [Xchanger API](/apps/xchanger-api), neutral bin ich also nicht. Ich habe versucht, die Fakten überprüfbar zu halten und Meinungen als solche zu kennzeichnen, und ich habe aufgelistet, was unsere eigene API für dich ausschließen könnte.
+
+Preise und Limits wurden im November 2026 geprüft. Sie ändern sich, also schau auf der Seite des Anbieters nach, bevor du dich festlegst.
+
+## Worauf ich geachtet habe
+
+Jede dieser APIs liefert eine Zahl für USD in EUR. Die Unterschiede liegen in allem, was um diese Zahl herum passiert:
+
+- **Fiat, Krypto oder beides.** Wenn deine Nutzer BTC halten und in BRL bezahlt werden, findest du entweder eine API, die beides abdeckt, oder du klebst zwei zusammen und kümmerst dich um zwei Sätze von Keys, Limits und Ausfällen.
+- **Preis pro Anfrage.** Tarife werden als Monatskontingente verkauft – der sinnvolle Vergleich ist also, was eine Million Anfragen kostet, nicht der Listenpreis.
+- **Wie aktuell der Kurs ist.** Täglich, stündlich, alle 10 Minuten, alle 60 Sekunden. Einer Reise-App reicht stündlich. Einem Zahlungsablauf vermutlich nicht.
+- **Was der Gratis-Tarif wirklich erlaubt.** Basiswährung auf USD oder EUR festgelegt, keine kommerzielle Nutzung, Quellenangabe Pflicht. Das wiegt schwerer als die Höhe des Kontingents.
+- **Historie.** Wenn du Charts oder alte Rechnungen brauchst, sind Endpunkte für historische Daten und Zeitreihen das entscheidende Kriterium – und die liegen meist hinter einem bezahlten Tarif.
+
+Wie auch immer, hier sind sie.
+
+## Xchanger API
+
+![Die Startseite der Xchanger API, Real-time exchange-rate data, one API call away, mit Buttons zum kostenlosen Ausprobieren und zur Dokumentation](/articles/best-currency-and-crypto-exchange-rate-apis/xchanger-api.webp)
+
+Die hier ist unsere, also lies entsprechend. Die [Xchanger API](/apps/xchanger-api) ist der Dienst hinter der Xchanger-App, geöffnet für die Produkte anderer. Die Idee ist bewusst eng gefasst: Fiat- und Krypto-Kurse hinter einem einzigen Key, jedes beliebige Paar, zu einem Preis, der dich nicht fürs Wachsen bestraft.
+
+Eine Anfrage sieht so aus:
+
+```bash
+curl "https://backend-ejsq.onrender.com/api/currency/exchange-rate?from=USD&to=EUR" \
+  -H "x-api-key: YOUR_API_KEY"
+```
+
+```json
+{
+  "data": {
+    "from": "USD",
+    "to": "EUR",
+    "rate": 0.92,
+    "updated": "2026-06-09T12:00:00.000Z"
+  }
+}
+```
+
+Dazu gibt es einen passenden `/convert`-Endpunkt, der einen `amount` entgegennimmt, und einen allgemeinen, der in einem einzigen Aufruf zwischen einer Fiat-Währung und einem Krypto-Asset umrechnet – BTC in BRL braucht also keine zwei Anfragen plus etwas Rechnerei auf deiner Seite.
+
+**Am besten für:** Apps und Nebenprojekte, die Fiat und Krypto brauchen, im Gratis-Tarif jedes Paar wollen und denen die Kosten pro Anfrage wichtiger sind als sekundengenaue Aktualität.
+
+Vorteile:
+
+- **Fiat und Krypto in einer API**: 172 Fiat-Währungen und 514 Kryptowährungen und jedes Paar dazwischen, auch Fiat zu Krypto.
+- **Keine feste Basiswährung**: Jede Anfrage nimmt ein `from` und ein `to`, in jedem Tarif, auch im kostenlosen.
+- **Günstig bei hohem Volumen**: Pro gibt dir eine Million Anfragen im Monat für 10 $. Unter den Tarifen mit festem Kontingent kommt hier pro Anfrage nichts auch nur in die Nähe.
+- **Jeder Endpunkt im Gratis-Tarif**, ohne Kreditkarte, inklusive API-Keys, Request-Logs und Nutzungs-Dashboard.
+- **Schlichtes JSON und klare Fehler**: Jede Antwort enthält einen `updated`-Zeitstempel, und Fehler kommen mit einem Code wie `UNKNOWN_ASSET` zurück statt mit einem nackten 400.
+
+Nachteile:
+
+- **Kurse werden alle 10 Minuten aktualisiert**, in jedem Tarif. Wenn du 60-Sekunden-Updates brauchst, gibt es heute keinen Tarif, der dir das bietet.
+- **Noch keine Endpunkte für historische Daten oder Zeitreihen.** Wenn du Charts oder vergangene Kurse brauchst, schau weiter unten.
+- **Ein Paar pro Anfrage.** Es gibt keinen Endpunkt nach dem Motto „gib mir alle Kurse gegenüber USD“ – eine vollständige Kurstabelle bedeutet also eine Anfrage pro Währung.
+- **Sie ist neu.** Sie ist erst dieses Jahr gestartet, es gibt keine offiziellen SDKs (jeder HTTP-Client funktioniert) und kein Uptime-SLA.
+- **Keine Edelmetalle**, abgesehen von goldgedeckten Token wie PAXG und XAUT.
+
+**Preise:** kostenlos mit 1.000 Anfragen/Monat; Pro 10 $/Monat (etwa 100 $/Jahr bei jährlicher Abrechnung) mit 1.000.000 Anfragen/Monat; Enterprise auf Anfrage. In mehreren Ländern werden die Preise in der Landeswährung angezeigt, und für die erste Zahlung gilt eine 30-tägige Geld-zurück-Garantie.
+
+## Open Exchange Rates
+
+![Die Startseite von Open Exchange Rates, Our currency data API powers the Internet's most dynamic startups, brands and organisations, mit einem Shopify-Beispiel](/articles/best-currency-and-crypto-exchange-rate-apis/open-exchange-rates.webp)
+
+[Open Exchange Rates](https://openexchangerates.org/) gibt es seit 2011 und ist vermutlich der Name, den die meisten Entwickler schon kennen. Der Dienst steckt hinter vielen E-Commerce-Plugins, und Dokumentation und Client-Bibliotheken lassen diese Reife erkennen.
+
+**Am besten für:** etablierte Produkte, die einen langjährigen Anbieter wollen und bereit sind, für kurze Update-Intervalle zu zahlen.
+
+Vorteile:
+
+- **Ausgereift und weit verbreitet**, mit vielen Community-Bibliotheken und Beispielen.
+- **Edelmetalle inklusive** (Gold, Silber, Platin, Palladium).
+- **Ein klarer Upgrade-Pfad**: Die Updates gehen von stündlich über alle 30 Minuten bis alle 5 Minuten, je höher du gehst, und der VIP-Tarif ergänzt Bid/Ask, OHLC und ein SLA.
+
+Nachteile:
+
+- **Der Gratis-Tarif kennt nur USD als Basis** und ist für private, kleine oder Open-Source-Projekte gedacht. Kommerzielle Apps werden zur Kasse gebeten.
+- **Krypto heißt im Grunde nur Bitcoin.**
+- **Zeitreihen und Convert gibt es erst in den oberen Tarifen** (47 $ und 97 $ im Monat).
+
+**Preise:** kostenlos (1.000 Anfragen/Monat, stündlich); Developer 12 $/Monat (10.000); Enterprise 47 $/Monat (100.000); Unlimited 97 $/Monat; VIP auf Anfrage.
+
+## Fixer
+
+![Die Startseite von Fixer, Foreign exchange rates and currency conversion JSON API, mit einer JSON-Beispielantwort](/articles/best-currency-and-crypto-exchange-rate-apis/fixer.webp)
+
+[Fixer](https://fixer.io/) gehört zur API-Familie von APILayer und hat eine der längsten Historien in diesem Vergleich, zurück bis 1999. Eine solide, langweilige Forex-API – und das ist als Kompliment gemeint.
+
+**Am besten für:** Finanz- und Buchhaltungstools, die eine tiefe Historie und schnelle Updates brauchen und das Budget für die oberen Tarife haben.
+
+Vorteile:
+
+- **Historie zurück bis Januar 1999**, aus mehr als 15 Quellen, darunter die Europäische Zentralbank.
+- **60-Sekunden-Updates** in Professional Plus und Enterprise, dazu Endpunkte für Kursschwankungen und Bid/Ask.
+- **HTTPS in jedem Tarif**, auch im kostenlosen (ältere Testberichte behaupten noch das Gegenteil).
+
+Nachteile:
+
+- **Der Gratis-Tarif ist winzig**: 100 Anfragen im Monat, nicht kommerziell, kein Wechsel der Basiswährung.
+- **Features sind streng gestaffelt**: Convert ab Basic, Zeitreihen ab Professional, Kursschwankungen ab Professional Plus.
+- **Teuer bei hohem Volumen**: 500.000 Anfragen kosten 99,99 $ im Monat.
+
+**Preise:** kostenlos (100 Anfragen); Basic 14,99 $/Monat (10.000); Professional 59,99 $/Monat (100.000); Professional Plus 99,99 $/Monat (500.000), etwas weniger bei jährlicher Abrechnung.
+
+## ExchangeRate-API
+
+![Die Startseite von ExchangeRate-API, The Accurate and Reliable Exchange Rate API, mit der Illustration eines Entwicklers, der entspannt am Schreibtisch sitzt](/articles/best-currency-and-crypto-exchange-rate-apis/exchangerate-api.webp)
+
+[ExchangeRate-API](https://www.exchangerate-api.com/) ist die freundliche unter den APIs. Einfache Preise, jede Basiswährung in jedem Tarif und ein Endpunkt ohne Key, den du sofort und ohne Registrierung aufrufen kannst.
+
+**Am besten für:** kleine Apps und Dashboards, denen tägliche oder stündliche Kurse reichen und bei denen Einfachheit gewinnt.
+
+Vorteile:
+
+- **Ein offener Endpunkt ohne Key** mit täglichen Kursen, auch kommerziell nutzbar, solange du die Quellenangabe anzeigst.
+- **Jede Basiswährung in jedem Tarif**, und die Kontingente werden laut Anbieter großzügig gehandhabt.
+- **Planbare Preise**, die jährliche Abrechnung kostet das Zehnfache des Monatspreises.
+
+Nachteile:
+
+- **Kein Krypto, keine Metalle.** 165 Fiat-Währungen und das war's.
+- **Der Gratis-Tarif aktualisiert einmal am Tag.** Stündlich gibt es ab Pro, alle 5 Minuten ab Business.
+- **Historie nur gegen Bezahlung**, und der vollständige Währungssatz reicht nur bis 2021 zurück.
+
+**Preise:** kostenlos (1.500 Anfragen/Monat, täglich); Pro 10 $/Monat (30.000, stündlich); Business 30 $/Monat (125.000, alle 5 Minuten).
+
+## currencyapi
+
+![Die Startseite von currencyapi, Currency API for live and historical exchange rates, mit einer Live-Demo der Kurse gegenüber USD](/articles/best-currency-and-crypto-exchange-rate-apis/currencyapi.webp)
+
+[currencyapi](https://currencyapi.com/) ist ein österreichischer Dienst mit einem schön ausgewogenen Funktionsumfang: 171 Fiat-Währungen, eine Handvoll Kryptos und alle vier Edelmetalle, mit täglicher Historie seit 1999 sogar im Gratis-Tarif.
+
+**Am besten für:** Produkte, die schnelle Updates und etwas Historie zu einem mittleren Preis brauchen.
+
+Vorteile:
+
+- **60-Sekunden-Updates** ab dem Medium-Tarif.
+- **Historische Daten in jedem Tarif**, auch im kostenlosen, zurück bis 1999.
+- **Jede Basiswährung**, Metalle eingeschlossen, und neue Endpunkte für Kursschwankungen und Durchschnittswerte.
+
+Nachteile:
+
+- **Der Gratis-Tarif umfasst 300 Anfragen im Monat**, tägliche Updates, nur für private Nutzung.
+- **Krypto ist begrenzt** auf 16 Assets.
+- **Convert- und Range-Endpunkte kosten Geld**, ab Small beziehungsweise Medium.
+
+**Preise:** kostenlos (300 Anfragen/Monat); Small 9,99 $/Monat (15.000); Medium 39,99 $/Monat (600.000); Large 79,99 $/Monat (1.700.000), zuzüglich MwSt.
+
+## CurrencyFreaks
+
+![Die Startseite von CurrencyFreaks, Free Currency API, Real-Time Exchange Rates and Currency Conversion for 1000+ Currencies, mit einer Beispielantwort](/articles/best-currency-and-crypto-exchange-rate-apis/currencyfreaks.webp)
+
+[CurrencyFreaks](https://currencyfreaks.com/) kommt auf der Forex-Seite dem Versprechen „Fiat und Krypto an einem Ort“ am nächsten. Der Dienst führt 166 Fiat-Währungen, 876 Kryptowährungen und vier Metalle und antwortet auch in XML, falls du das noch brauchst.
+
+**Am besten für:** Projekte, die eine breite Krypto-Abdeckung von einer API im Forex-Stil wollen und im Gratis-Tarif mit täglichen Kursen leben können.
+
+Vorteile:
+
+- **Die längste Krypto-Liste unter den Forex-APIs** in diesem Vergleich, plus Metalle.
+- **Tiefe Historie**, mit Tagesschlusskursen zurück bis 1984 in den bezahlten Tarifen.
+- **Keine stündliche oder tägliche Drosselung**, nur das Monatskontingent, und SSL im Gratis-Tarif.
+
+Nachteile:
+
+- **Der Gratis-Tarif kennt nur USD als Basis** und aktualisiert alle 24 Stunden.
+- **Historische Daten, Umrechnung und andere Basiswährungen kosten Geld.** Zeitreihen und Kursschwankungen brauchen den Tarif für 99,99 $.
+- **60-Sekunden-Updates sind teuer**, in genau diesem Top-Tarif.
+
+**Preise:** kostenlos (1.000 Anfragen/Monat); Starter 9,99 $/Monat (15.000, stündlich); Growth 49,99 $/Monat (150.000, alle 10 Minuten); Professional 99,99 $/Monat (550.000, alle 60 Sekunden).
+
+## Frankfurter
+
+![Die Startseite von Frankfurter, Exchange rate and currency data API, mit einer Beispielantwort für die aktuellen Kurse](/articles/best-currency-and-crypto-exchange-rate-apis/frankfurter.webp)
+
+[Frankfurter](https://frankfurter.dev/) ist kostenlos und Open Source und hat ordentlich zugelegt. Angefangen hat es als dünner Wrapper um die Tageskurse der Europäischen Zentralbank; die neue v2-API bezieht Daten von 106 Zentralbanken und offiziellen Quellen und deckt 228 Währungen ab, mit Historie zurück bis 1948.
+
+**Am besten für:** Open-Source-Projekte, interne Tools und alles, wofür offizielle Tageskurse genau das Richtige sind.
+
+Vorteile:
+
+- **Kostenlos, kein API-Key, keine Kontingente**, nur ein Schutz gegen Missbrauch.
+- **Offizielle Quellen**, und du kannst nach Anbieter filtern, wenn du zum Beispiel gezielt EZB-Kurse brauchst.
+- **Selbst hostbar** mit Docker, falls du lieber nicht vom Server anderer abhängen willst.
+
+Nachteile:
+
+- **Nur tägliche Updates.** Für Rechnungen in Ordnung, für Live-Preise nicht.
+- **Fast kein Krypto**: fünf Coins, aus einer einzigen Quelle.
+- **Kein Convert-Endpunkt, kein SLA, kein Support.** Du multiplizierst den Kurs selbst, und wenn etwas kaputtgeht, ist es ein GitHub-Issue.
+
+**Preise:** kostenlos.
+
+## CoinGecko API
+
+![Die Seite der CoinGecko API, Build, Analyze, and Scale with Crypto's Most Trusted Data API, mit einer Live-API-Demo](/articles/best-currency-and-crypto-exchange-rate-apis/coingecko.webp)
+
+Weiter zur Krypto-Seite. [CoinGecko](https://www.coingecko.com/en/api) ist die Standardantwort für Krypto-Preise, und der kostenlose Demo-Tarif ist dieses Jahr großzügiger geworden: 10.000 Anfragen im Monat, und das Limit pro Minute wurde von 30 auf 100 angehoben.
+
+**Am besten für:** Produkte mit Krypto-Fokus, die den Long Tail an Token, Börsen und Onchain-Daten brauchen.
+
+Vorteile:
+
+- **Riesige Abdeckung**: Zehntausende Coins, 2.000+ Börsen und Onchain-Token über Hunderte Netzwerke hinweg.
+- **Ein großzügiger Gratis-Tarif**, und ein paar Anfragen gehen sogar ganz ohne Key.
+- **Jede Menge Extras**: WebSocket und Webhooks in den bezahlten Tarifen, dazu Endpunkte für Märkte, Börsen und RWA.
+
+Nachteile:
+
+- **Kein Fiat-zu-Fiat.** Fiat ist eine Kurswährung für Krypto-Preise; für USD in EUR musst du selbst den Umweg über BTC-Kurse gehen.
+- **Quellenangabe ist Pflicht**, auch in den bezahlten Tarifen, und im Demo-Tarif ist die kommerzielle Nutzung nicht eindeutig erlaubt.
+- **Der Gratis-Tarif reicht nur 365 Tage zurück**, und der Preissprung nach Basic ist happig (von 35 $ auf 129 $).
+
+**Preise:** Demo kostenlos (10.000 Anfragen/Monat); Basic 35 $/Monat (100.000); Analyst 129 $/Monat (500.000); Lite 499 $/Monat; Pro 999 $/Monat, etwa 20 % weniger bei jährlicher Abrechnung.
+
+## CoinMarketCap API
+
+![Die Seite der CoinMarketCap API, The Ultimate Cryptocurrency API from the Industry Authority, mit 16 Jahren historischer Daten und 941+ erfassten Börsen](/articles/best-currency-and-crypto-exchange-rate-apis/coinmarketcap.webp)
+
+[CoinMarketCap](https://coinmarketcap.com/api/) ist der große Rivale von CoinGecko und im kostenlosen Bereich der großzügigere der beiden: Kommerzielle Nutzung ist im kostenlosen Basic-Tarif erlaubt, und auf der Preisseite steht keine Pflicht zur Quellenangabe.
+
+**Am besten für:** kommerzielle Krypto-Apps, die einen Gratis-Tarif wollen, mit dem sie tatsächlich live gehen können.
+
+Vorteile:
+
+- **Kommerzielle Nutzung im Gratis-Tarif**, mit 15.000 Credits im Monat.
+- **Fiat-zu-Fiat-Umrechnung funktioniert**: Das Price-Conversion-Tool akzeptiert 93 Fiat-Währungen und 4 Metalle auf beiden Seiten.
+- **Der günstigste bezahlte Krypto-Tarif in diesem Vergleich**: Builder für 29 $ im Monat.
+
+Nachteile:
+
+- **50 Anfragen pro Minute und eine Zielwährung pro Anfrage** im Gratis-Tarif.
+- **Nur serverseitig**: Aufrufe aus dem Browser scheitern an CORS.
+- **OHLCV-Historie gibt es erst ab dem Startup-Tarif für 79 $.**
+
+**Preise:** Basic kostenlos (15.000 Credits/Monat); Builder 29 $/Monat (150.000); Startup 79 $/Monat (450.000); Growth 299 $/Monat; Professional 699 $/Monat.
+
+## Und welche jetzt?
+
+Dahin würde ich verschiedene Projekte schicken:
+
+- **Du brauchst eine tiefe Historie oder 60-Sekunden-Updates und hast ein Budget.** Fixer oder currencyapi. currencyapi ist günstiger und hat Historie im Gratis-Tarif; Fixer ist länger am Markt.
+- **Du willst einen bekannten Anbieter und nur Fiat.** Open Exchange Rates. Zahl für Developer, sobald du kommerziell wirst.
+- **Du willst einfache tägliche oder stündliche Fiat-Kurse.** ExchangeRate-API – oder Frankfurter, wenn dir kostenlos und Open Source wichtiger sind als Support.
+- **Bei dir steht Krypto an erster Stelle und du brauchst jeden Token und jede Börse.** CoinGecko – oder CoinMarketCap, wenn du kommerzielle Nutzung im Gratis-Tarif brauchst.
+- **Du brauchst Fiat und Krypto zusammen, jedes Paar und viele Anfragen für wenig Geld.** Genau dafür haben wir die Xchanger API gebaut. Starte im Gratis-Tarif und schau, ob dir 10-Minuten-Kurse aktuell genug sind.
+
+Der rote Faden bei alldem: Entscheide, wie aktuell deine Kurse wirklich sein müssen, bevor du Preise vergleichst. Der größte Kostenfaktor auf diesen Preisseiten ist das Update-Tempo, und viele Produkte zahlen für 60-Sekunden-Kurse, um sie dann eine Stunde lang zu cachen.
+
+Wenn du die [Xchanger API](/apps/xchanger-api) ausprobierst und dir etwas fehlt, etwa ein historischer Endpunkt, den du brauchst, oder eine Währung, die wir nicht führen, [sag uns Bescheid](/contact). Genau solches Feedback entscheidet, was wir als Nächstes bauen.

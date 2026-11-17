@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { getTranslations } from "next-intl/server";
-import type { Locale } from "@/i18n/config";
+import { type Locale, legalLocale, legalLocales } from "@/i18n/config";
 import { getPathname } from "@/i18n/navigation";
 import { routing } from "@/i18n/routing";
 
@@ -11,6 +11,16 @@ const OG_LOCALES: Record<Locale, string> = {
   en: "en_US",
   es: "es_ES",
   pt: "pt_BR",
+  de: "de_DE",
+  fr: "fr_FR",
+  it: "it_IT",
+  ja: "ja_JP",
+  ko: "ko_KR",
+  "zh-Hans": "zh_CN",
+  "zh-Hant": "zh_TW",
+  id: "id_ID",
+  tr: "tr_TR",
+  hi: "hi_IN",
 };
 
 export const ogLocale = (locale: Locale) => OG_LOCALES[locale];
@@ -24,17 +34,21 @@ export const absoluteUrl = (locale: Locale, href: string) =>
  * Next resolves them against `metadataBase` (set in the root layout). The
  * `as-needed` prefix strategy means the default locale has no prefix, which
  * `getPathname` handles for us.
+ *
+ * `available` narrows the hreflang set for pages that only exist in some
+ * locales (legal pages); `locale` should then be one of them.
  */
 export function alternates(
   locale: Locale,
   href: string,
+  available: readonly Locale[] = routing.locales,
 ): Metadata["alternates"] {
   const path = (l: Locale) => getPathname({ locale: l, href: href as "/" });
 
   return {
     canonical: path(locale),
     languages: {
-      ...Object.fromEntries(routing.locales.map((l) => [l, path(l)])),
+      ...Object.fromEntries(available.map((l) => [l, path(l)])),
       "x-default": path(routing.defaultLocale),
     },
     // RSS autodiscovery, pointing at the locale's own feed.
@@ -64,6 +78,12 @@ export async function legalMetadata(
 
   return {
     title: `${appName} — ${label}`,
-    alternates: alternates(locale, `/apps/${slug}/${kind}`),
+    // Legal copy is only translated for `legalLocales`; elsewhere the page
+    // shows the English text, so it canonicalizes to the English URL.
+    alternates: alternates(
+      legalLocale(locale),
+      `/apps/${slug}/${kind}`,
+      legalLocales,
+    ),
   };
 }

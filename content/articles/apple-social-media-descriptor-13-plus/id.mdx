@@ -1,0 +1,28 @@
+---
+title: "Pertanyaan baru Apple soal media sosial bisa membuat aplikasi Anda jadi 13+"
+description: "Satu jawaban di App Store Connect menentukan apakah aplikasi Anda diberi label Social Media dan terkena batas waktu dari orang tua. Wajib mulai September."
+date: "2026-07-26"
+thumbnail: "/articles/apple-social-media-descriptor-13-plus.png"
+---
+
+Pada 9 Juli, muncul pertanyaan baru di kuesioner rating usia App Store Connect: apakah aplikasi Anda punya kemampuan media sosial? Jawab ya, dan Anda mendapat rating minimum 13+, deskriptor Social Media di halaman produk, serta tempat di kontrol orang tua yang bisa mematikan aplikasi Anda untuk sisa hari itu. Saat ini masih opsional. [Kata Apple](https://developer.apple.com/news/?id=tlur8uvi), pertanyaan ini menjadi wajib pada bulan September.
+
+## Definisinya lebih luas daripada kategori Anda
+
+Rumusan Apple adalah “kemampuan untuk mendistribusikan ulang, memperkuat, atau berinteraksi dengan konten buatan pengguna melalui feed sosial atau metode penemuan serupa.” Ini berlaku apa pun kategori yang Anda pilih di App Store Connect, jadi aplikasi Utilities pun bisa berakhir dengan label Social Media.
+
+Dan itu menjaring jauh lebih banyak daripada yang sudah jelas:
+
+- **Aplikasi resep** dengan komentar publik di bawah setiap hidangan.
+- **Aplikasi kebugaran** dengan papan peringkat dan tombol reaksi.
+- **Marketplace** yang menampilkan ulasan satu pembeli kepada calon pembeli berikutnya.
+
+Ujungnya adalah [Time Allowances](https://developer.apple.com/news/?id=0d2gpmml), kontrol orang tua yang hadir di iOS 27, iPadOS 27, dan macOS 27. Orang tua mendapat titik awal berdasarkan usia untuk waktu harian dalam tiga kelompok: Entertainment, Games, dan Social Media. Dua yang pertama diambil dari kategori App Store Anda. Yang ketiga ditentukan oleh satu jawaban ini.
+
+## Jalan keluarnya harus dibayar dengan satu API
+
+Ada pengecualian, tetapi tidak gratis. Matikan fitur sosial untuk siapa pun yang berusia di bawah 13 tahun, dan implementasikan Declared Age Range API supaya Anda benar-benar tahu siapa mereka. API ini mengembalikan rentang usia, bukan tanggal lahir, beserta sinyal tentang cara usia tersebut diverifikasi, dan tidak menyerahkan data pribadi mentah ke aplikasi Anda. Lakukan itu, dan pengguna yang lebih muda tetap bisa melihat rating yang lebih rendah.
+
+Rating ini juga bertumpuk per wilayah — Australia membaca kemampuan sosial sebagai 16+, Korea Selatan sebagai 15+, Brasil sebagai A16 — jadi labelnya menjangkau lebih jauh daripada halaman toko AS.
+
+Baik [Xchanger](/apps/xchanger) maupun [Sunrouter](/apps/sunrouter) tidak punya feed, jadi jawaban kami jelas tidak. Kami tetap mengisinya sekarang. Mulai September, kuesioner ini akan memblokir pengajuan, pembaruan, dan notarisasi untuk marketplace alternatif sampai diisi, dan sepuluh menit hari ini lebih baik daripada build yang ditolak di tengah hotfix.

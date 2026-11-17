@@ -1,0 +1,260 @@
+---
+title: "API kurs mata uang dan kripto terbaik di 2026"
+description: "Sembilan API kurs dibandingkan dari harga per request, kecepatan update, cakupan kripto, dan isi paket gratisnya, plus pilihan untuk tiap jenis proyek."
+date: "2026-11-03"
+thumbnail: "/articles/best-currency-and-crypto-exchange-rate-apis.jpg"
+---
+
+Cepat atau lambat, hampir setiap produk perlu mengubah satu mata uang ke mata uang lain. Checkout yang menampilkan harga lokal, invoice dalam euro, layar portofolio yang mencampur bitcoin dan dolar. Dan begitu Anda mulai mencari API kurs, Anda menemukan dua dunia yang nyaris tidak saling bicara: API forex yang menganggap kripto sebagai tempelan, dan API kripto yang menganggap fiat sekadar daftar mata uang kuotasi.
+
+Kami sendiri mengalaminya saat membuat [Xchanger](/apps/xchanger), aplikasi konverter mata uang kami, yang membutuhkan keduanya dalam satu kolom input. Jadi saya menelusuri API yang paling sering muncul, membaca halaman harga dan dokumentasinya, dan mencoba beberapa panggilan ke masing-masing. Pengakuan yang sama seperti sebelumnya: salah satunya buatan kami, [Xchanger API](/apps/xchanger-api), jadi saya tidak netral. Saya berusaha menjaga faktanya tetap bisa diperiksa dan opininya diberi label, dan saya mencantumkan hal-hal yang mungkin membuat API kami sendiri tidak cocok untuk Anda.
+
+Harga dan batasan di bawah ini diperiksa pada November 2026. Angkanya bisa berubah, jadi cek halaman vendor sebelum Anda memutuskan.
+
+## Apa yang saya perhatikan
+
+Semua API ini mengembalikan angka untuk USD ke EUR. Perbedaannya ada di segala hal di sekitar angka itu:
+
+- **Fiat, kripto, atau keduanya.** Kalau pengguna Anda memegang BTC dan dibayar dalam BRL, pilihannya mencari satu API yang mencakup keduanya, atau menyambung dua API dan mengurus dua set key, limit, dan gangguan layanan.
+- **Harga per request.** Paket dijual sebagai kuota bulanan, jadi perbandingan yang berguna adalah berapa biaya sejuta panggilan, bukan harga yang tertera.
+- **Seberapa baru kursnya.** Harian, per jam, setiap 10 menit, setiap 60 detik. Aplikasi travel cukup dengan per jam. Alur pembayaran mungkin tidak.
+- **Apa yang sebenarnya diizinkan paket gratis.** Mata uang dasar dikunci ke USD atau EUR, tidak boleh untuk penggunaan komersial, wajib mencantumkan atribusi. Hal-hal ini lebih penting daripada angka kuotanya.
+- **Riwayat.** Kalau Anda butuh grafik atau invoice lama, endpoint historis dan time-series menjadi faktor penentu, dan biasanya hanya ada di paket berbayar.
+
+Baiklah, ini dia daftarnya.
+
+## Xchanger API
+
+![Halaman utama Xchanger API, Real-time exchange-rate data, one API call away, dengan tombol untuk mencobanya gratis dan membaca dokumentasi](/articles/best-currency-and-crypto-exchange-rate-apis/xchanger-api.webp)
+
+Yang ini buatan kami, jadi bacalah dengan catatan itu. [Xchanger API](/apps/xchanger-api) adalah layanan yang menggerakkan aplikasi Xchanger, dibuka untuk produk orang lain. Idenya sengaja dibuat sempit: kurs fiat dan kripto di balik satu key, pasangan apa pun yang Anda mau, dengan harga yang tidak menghukum Anda karena berkembang.
+
+Satu panggilan terlihat seperti ini:
+
+```bash
+curl "https://backend-ejsq.onrender.com/api/currency/exchange-rate?from=USD&to=EUR" \
+  -H "x-api-key: YOUR_API_KEY"
+```
+
+```json
+{
+  "data": {
+    "from": "USD",
+    "to": "EUR",
+    "rate": 0.92,
+    "updated": "2026-06-09T12:00:00.000Z"
+  }
+}
+```
+
+Ada endpoint `/convert` sejenis yang menerima `amount`, plus satu endpoint umum yang mengonversi antara mata uang fiat dan aset kripto dalam satu panggilan, jadi BTC ke BRL tidak memerlukan dua request dan sedikit hitung-hitungan di sisi Anda.
+
+**Paling cocok untuk:** aplikasi dan proyek sampingan yang butuh fiat sekaligus kripto, ingin pasangan apa pun di paket gratis, dan lebih peduli pada biaya per panggilan daripada kebaruan detik demi detik.
+
+Kelebihan:
+
+- **Fiat dan kripto dalam satu API**: 172 mata uang fiat dan 514 mata uang kripto, serta pasangan apa pun di antaranya, termasuk fiat ke kripto.
+- **Tanpa kunci mata uang dasar**: setiap panggilan menerima `from` dan `to`, di semua paket, termasuk yang gratis.
+- **Murah untuk volume besar**: Pro memberi Anda sejuta request per bulan seharga $10. Di antara paket dengan kuota tetap, tidak ada yang mendekati harga per panggilannya di daftar ini.
+- **Semua endpoint tersedia di paket gratis**, tanpa kartu, sudah termasuk API key, log request, dan dasbor penggunaan.
+- **JSON polos dan error yang jelas**: setiap respons membawa timestamp `updated`, dan error dikembalikan dengan kode seperti `UNKNOWN_ASSET`, bukan sekadar 400.
+
+Kekurangan:
+
+- **Kurs diperbarui setiap 10 menit**, di semua paket. Kalau Anda butuh update 60 detik, saat ini belum ada paket yang menyediakannya.
+- **Belum ada endpoint historis atau time-series.** Kalau Anda butuh grafik atau kurs lampau, lihat lebih ke bawah.
+- **Satu pasangan per panggilan.** Tidak ada endpoint “berikan semua kurs terhadap USD”, jadi tabel kurs lengkap berarti satu request per mata uang.
+- **Masih baru.** Baru diluncurkan tahun ini, belum ada SDK resmi (klien HTTP apa pun bisa dipakai), dan tidak ada SLA uptime.
+- **Tidak ada logam mulia**, selain token berbasis emas seperti PAXG dan XAUT.
+
+**Harga:** Gratis dengan 1.000 request/bulan; Pro $10/bulan (sekitar $100/tahun dengan penagihan tahunan) dengan 1.000.000 request/bulan; Enterprise sesuai permintaan. Harga ditampilkan dalam mata uang lokal di beberapa negara, dan pembayaran pertama dilindungi garansi uang kembali 30 hari.
+
+## Open Exchange Rates
+
+![Halaman utama Open Exchange Rates, Our currency data API powers the Internet's most dynamic startups, brands and organisations, dengan contoh Shopify](/articles/best-currency-and-crypto-exchange-rate-apis/open-exchange-rates.webp)
+
+[Open Exchange Rates](https://openexchangerates.org/) sudah ada sejak 2011 dan mungkin merupakan nama yang paling dikenal para developer. Layanan ini berada di balik banyak plugin e-commerce, dan kematangannya terlihat dari dokumentasi dan library kliennya.
+
+**Paling cocok untuk:** produk mapan yang menginginkan vendor berumur panjang, dan tidak keberatan membayar untuk siklus update yang lebih cepat.
+
+Kelebihan:
+
+- **Matang dan terintegrasi luas**, dengan banyak library dan contoh dari komunitas.
+- **Termasuk logam mulia** (emas, perak, platinum, paladium).
+- **Jalur upgrade yang jelas**: update berubah dari per jam ke setiap 30 menit lalu setiap 5 menit seiring Anda naik paket, dan tier VIP menambahkan bid/ask, OHLC, dan SLA.
+
+Kekurangan:
+
+- **Paket gratis hanya berbasis USD** dan ditujukan untuk penggunaan pribadi, skala kecil, atau open source. Aplikasi komersial diminta membayar.
+- **Kriptonya praktis hanya Bitcoin.**
+- **Time-series dan convert ada di tier atas** ($47 dan $97 per bulan).
+
+**Harga:** gratis (1.000 request/bulan, per jam); Developer $12/bulan (10.000); Enterprise $47/bulan (100.000); Unlimited $97/bulan; VIP sesuai permintaan.
+
+## Fixer
+
+![Halaman utama Fixer, Foreign exchange rates and currency conversion JSON API, dengan contoh respons JSON](/articles/best-currency-and-crypto-exchange-rate-apis/fixer.webp)
+
+[Fixer](https://fixer.io/) adalah bagian dari keluarga API milik APILayer dan punya salah satu catatan historis terpanjang di sini, sejak 1999. Ini API forex yang solid dan membosankan, dan itu sebuah pujian.
+
+**Paling cocok untuk:** alat keuangan dan akuntansi yang butuh riwayat panjang dan update cepat, serta punya anggaran untuk tier atas.
+
+Kelebihan:
+
+- **Riwayat sejak Januari 1999**, bersumber dari lebih dari 15 penyedia termasuk Bank Sentral Eropa.
+- **Update 60 detik** di Professional Plus dan Enterprise, plus endpoint fluktuasi dan bid/ask.
+- **HTTPS di semua paket**, termasuk yang gratis (ulasan lama masih mengatakan sebaliknya).
+
+Kekurangan:
+
+- **Paket gratisnya sangat kecil**: 100 panggilan per bulan, nonkomersial, tanpa ganti mata uang dasar.
+- **Fiturnya dibagi tier dengan ketat**: convert mulai dari Basic, time-series dari Professional, fluktuasi dari Professional Plus.
+- **Mahal untuk volume besar**: 500.000 panggilan seharga $99,99 per bulan.
+
+**Harga:** gratis (100 panggilan); Basic $14,99/bulan (10.000); Professional $59,99/bulan (100.000); Professional Plus $99,99/bulan (500.000), sedikit lebih murah dengan penagihan tahunan.
+
+## ExchangeRate-API
+
+![Halaman utama ExchangeRate-API, The Accurate and Reliable Exchange Rate API, dengan ilustrasi developer yang bersantai di mejanya](/articles/best-currency-and-crypto-exchange-rate-apis/exchangerate-api.webp)
+
+[ExchangeRate-API](https://www.exchangerate-api.com/) adalah yang paling ramah. Harga sederhana, mata uang dasar apa pun di semua paket, dan endpoint tanpa key yang bisa Anda panggil sekarang juga tanpa mendaftar.
+
+**Paling cocok untuk:** aplikasi kecil dan dasbor yang cukup dengan kurs harian atau per jam, dan mengutamakan kesederhanaan.
+
+Kelebihan:
+
+- **Endpoint terbuka tanpa key** dengan kurs harian, boleh dipakai secara komersial selama Anda menampilkan atribusinya.
+- **Mata uang dasar apa pun di semua paket**, dan penegakan kuotanya disebut longgar.
+- **Harga yang mudah diprediksi**, dengan penagihan tahunan sebesar sepuluh kali harga bulanan.
+
+Kekurangan:
+
+- **Tanpa kripto, tanpa logam.** 165 mata uang fiat, dan hanya itu.
+- **Paket gratis diperbarui sekali sehari.** Per jam mulai dari Pro, 5 menit dari Business.
+- **Riwayat hanya untuk paket berbayar**, dan set mata uang lengkapnya baru tersedia sejak 2021.
+
+**Harga:** gratis (1.500 request/bulan, harian); Pro $10/bulan (30.000, per jam); Business $30/bulan (125.000, setiap 5 menit).
+
+## currencyapi
+
+![Halaman utama currencyapi, Currency API for live and historical exchange rates, dengan demo langsung kurs terhadap USD](/articles/best-currency-and-crypto-exchange-rate-apis/currencyapi.webp)
+
+[currencyapi](https://currencyapi.com/) adalah layanan asal Austria dengan set fitur yang seimbang: 171 mata uang fiat, segelintir kripto, dan keempat logam mulia, dengan riwayat harian sejak 1999 bahkan di paket gratis.
+
+**Paling cocok untuk:** produk yang butuh update cepat dan sedikit riwayat dengan harga kelas menengah.
+
+Kelebihan:
+
+- **Update 60 detik** mulai dari paket Medium ke atas.
+- **Data historis di semua paket**, termasuk yang gratis, sejak 1999.
+- **Mata uang dasar apa pun**, termasuk logam, serta endpoint fluktuasi dan rata-rata yang baru.
+
+Kekurangan:
+
+- **Paket gratis hanya 300 request per bulan**, update harian, khusus penggunaan pribadi.
+- **Kriptonya terbatas** pada 16 aset.
+- **Endpoint convert dan range berbayar**, masing-masing mulai dari Small dan Medium.
+
+**Harga:** gratis (300 request/bulan); Small $9,99/bulan (15.000); Medium $39,99/bulan (600.000); Large $79,99/bulan (1.700.000), belum termasuk PPN.
+
+## CurrencyFreaks
+
+![Halaman utama CurrencyFreaks, Free Currency API, Real-Time Exchange Rates and Currency Conversion for 1000+ Currencies, dengan contoh respons](/articles/best-currency-and-crypto-exchange-rate-apis/currencyfreaks.webp)
+
+[CurrencyFreaks](https://currencyfreaks.com/) adalah yang paling mendekati “fiat dan kripto di satu tempat” dari sisi forex. Layanan ini mencantumkan 166 mata uang fiat, 876 mata uang kripto, dan empat logam, dan bisa menjawab dalam XML kalau Anda masih membutuhkannya.
+
+**Paling cocok untuk:** proyek yang menginginkan cakupan kripto luas dari API bergaya forex dan bisa menerima kurs harian di paket gratis.
+
+Kelebihan:
+
+- **Daftar kripto terluas di antara API forex** di sini, plus logam.
+- **Riwayat panjang**, dengan kurs akhir hari sejak 1984 di paket berbayar.
+- **Tanpa pembatasan per jam atau per hari**, hanya kuota bulanan, dan SSL di paket gratis.
+
+Kekurangan:
+
+- **Paket gratis hanya berbasis USD** dan diperbarui setiap 24 jam.
+- **Data historis, konversi, dan mata uang dasar lain berbayar.** Time-series dan fluktuasi memerlukan paket $99,99.
+- **Update 60 detik itu mahal**, di paket tertinggi yang sama.
+
+**Harga:** gratis (1.000 panggilan/bulan); Starter $9,99/bulan (15.000, per jam); Growth $49,99/bulan (150.000, setiap 10 menit); Professional $99,99/bulan (550.000, setiap 60 detik).
+
+## Frankfurter
+
+![Halaman utama Frankfurter, Exchange rate and currency data API, dengan contoh respons untuk kurs terbaru](/articles/best-currency-and-crypto-exchange-rate-apis/frankfurter.webp)
+
+[Frankfurter](https://frankfurter.dev/) gratis dan open source, dan sudah berkembang pesat. Awalnya hanya pembungkus tipis untuk kurs harian Bank Sentral Eropa; API v2 yang baru menarik data dari 106 bank sentral dan sumber resmi serta mencakup 228 mata uang, dengan riwayat sejak 1948.
+
+**Paling cocok untuk:** proyek open source, alat internal, dan apa pun yang memang hanya memerlukan kurs resmi harian.
+
+Kelebihan:
+
+- **Gratis, tanpa API key, tanpa kuota**, hanya perlindungan dari penyalahgunaan.
+- **Sumber resmi**, dan Anda bisa memfilter berdasarkan penyedia kalau butuh, misalnya, kurs ECB secara khusus.
+- **Bisa di-hosting sendiri** dengan Docker, kalau Anda tidak ingin bergantung pada server orang lain.
+
+Kekurangan:
+
+- **Hanya update harian.** Cukup untuk invoice, tidak untuk harga langsung.
+- **Hampir tanpa kripto**: lima koin, dari satu sumber.
+- **Tanpa endpoint convert, tanpa SLA, tanpa dukungan.** Anda mengalikan kursnya sendiri, dan kalau rusak, itu jadi issue di GitHub.
+
+**Harga:** gratis.
+
+## CoinGecko API
+
+![Halaman CoinGecko API, Build, Analyze, and Scale with Crypto's Most Trusted Data API, dengan demo API langsung](/articles/best-currency-and-crypto-exchange-rate-apis/coingecko.webp)
+
+Beralih ke sisi kripto. [CoinGecko](https://www.coingecko.com/en/api) adalah jawaban default untuk harga kripto, dan paket Demo gratisnya makin royal tahun ini, dengan 10.000 panggilan per bulan dan batas per menit yang dinaikkan dari 30 menjadi 100.
+
+**Paling cocok untuk:** produk yang mengutamakan kripto dan membutuhkan long tail token, exchange, dan data onchain.
+
+Kelebihan:
+
+- **Cakupan sangat besar**: puluhan ribu koin, 2.000+ exchange, dan token onchain di ratusan jaringan.
+- **Paket gratis yang royal**, dan Anda bahkan bisa melakukan beberapa panggilan tanpa key.
+- **Banyak fitur tambahan**: WebSocket dan webhook di paket berbayar, plus endpoint pasar, exchange, dan RWA.
+
+Kekurangan:
+
+- **Tidak ada fiat-ke-fiat.** Fiat adalah mata uang kuotasi untuk harga kripto; USD ke EUR berarti Anda sendiri yang harus menghitungnya lewat kurs BTC.
+- **Atribusi wajib**, juga di paket berbayar, dan penggunaan komersial tidak diizinkan secara jelas di Demo.
+- **Paket gratis hanya menjangkau 365 hari ke belakang**, dan lonjakan harga setelah Basic cukup curam ($35 ke $129).
+
+**Harga:** Demo gratis (10.000 panggilan/bulan); Basic $35/bulan (100.000); Analyst $129/bulan (500.000); Lite $499/bulan; Pro $999/bulan, sekitar 20% lebih murah dengan penagihan tahunan.
+
+## CoinMarketCap API
+
+![Halaman CoinMarketCap API, The Ultimate Cryptocurrency API from the Industry Authority, dengan data historis 16 tahun dan 941+ exchange yang dipantau](/articles/best-currency-and-crypto-exchange-rate-apis/coinmarketcap.webp)
+
+[CoinMarketCap](https://coinmarketcap.com/api/) adalah pesaing besar CoinGecko, dan di sisi gratis ia yang lebih longgar di antara keduanya: penggunaan komersial diizinkan di paket Basic gratis dan tidak ada syarat atribusi di halaman harganya.
+
+**Paling cocok untuk:** aplikasi kripto komersial yang menginginkan tier gratis yang benar-benar bisa dipakai untuk rilis.
+
+Kelebihan:
+
+- **Penggunaan komersial di paket gratis**, dengan 15.000 kredit per bulan.
+- **Konversi fiat-ke-fiat bisa dilakukan**: alat konversi harganya menerima 93 mata uang fiat dan 4 logam di kedua sisi.
+- **Paket kripto berbayar termurah di sini**: Builder seharga $29 per bulan.
+
+Kekurangan:
+
+- **50 panggilan per menit dan satu mata uang konversi per panggilan** di paket gratis.
+- **Hanya di sisi server**: panggilan dari browser gagal karena CORS.
+- **Riwayat OHLCV mulai dari paket Startup seharga $79.**
+
+**Harga:** Basic gratis (15.000 kredit/bulan); Builder $29/bulan (150.000); Startup $79/bulan (450.000); Growth $299/bulan; Professional $699/bulan.
+
+## Jadi, yang mana?
+
+Ini arahan saya untuk berbagai jenis proyek:
+
+- **Anda butuh riwayat panjang atau update 60 detik, dan punya anggaran.** Fixer atau currencyapi. currencyapi lebih murah dan punya riwayat di paket gratis; Fixer punya rekam jejak yang lebih panjang.
+- **Anda ingin vendor ternama dan hanya butuh fiat.** Open Exchange Rates. Bayar paket Developer begitu produk Anda komersial.
+- **Anda ingin kurs fiat harian atau per jam yang sederhana.** ExchangeRate-API, atau Frankfurter kalau gratis dan open source lebih penting daripada dukungan.
+- **Anda mengutamakan kripto dan butuh semua token dan exchange.** CoinGecko, atau CoinMarketCap kalau Anda butuh penggunaan komersial di paket gratis.
+- **Anda butuh fiat dan kripto sekaligus, pasangan apa pun, dan banyak request dengan biaya kecil.** Untuk itulah kami membuat Xchanger API. Mulai dari paket gratis dan lihat apakah kurs 10 menit sudah cukup baru bagi Anda.
+
+Benang merah dari semua ini: tentukan dulu seberapa baru kurs yang benar-benar Anda butuhkan sebelum membandingkan harga. Sebagian besar biaya di halaman harga ini adalah kecepatan update, dan banyak produk membayar untuk kurs 60 detik lalu menyimpannya di cache selama satu jam.
+
+Kalau Anda mencoba [Xchanger API](/apps/xchanger-api) dan ada yang kurang, misalnya endpoint historis yang Anda butuhkan atau mata uang yang belum kami sediakan, [beri tahu kami](/contact). Masukan seperti itulah yang menentukan apa yang kami kerjakan berikutnya.

@@ -1,0 +1,447 @@
+{
+  "header": {
+    "home": "首頁",
+    "apps": "應用程式",
+    "articles": "文章",
+    "contact": "聯絡我們",
+    "localeSwitcher": {
+      "label": "切換語言"
+    }
+  },
+  "layout": {
+    "title": "Mango Labs",
+    "description": "Mango Labs 打造貼近日常生活的行動應用程式與數位服務——在巴西用心製作。"
+  },
+  "home": {
+    "hero": {
+      "badge": "獨立 App 工作室",
+      "title": "為日常生活而生的 App，由真人用心打造。",
+      "subtitle": "Mango Labs 開發行動應用程式與數位服務，把生活中的大小需求變成簡單又可靠的產品——從匯率換算、路線規劃到分帳，通通包辦。",
+      "ctaApps": "探索我們的 App",
+      "ctaContact": "與我們聯絡"
+    },
+    "metrics": {
+      "title": "讓數字說話",
+      "subtitle": "我們的產品，是大家每天真的在用的產品。",
+      "items": {
+        "downloads": "下載次數，持續增加中",
+        "rating": "商店平均評分",
+        "activeUsers": "每月活躍使用者",
+        "apps": "App 與服務"
+      }
+    },
+    "showcase": {
+      "title": "我們的 App 與服務",
+      "subtitle": "專注把一件事做到最好的工具。",
+      "viewAll": "查看所有 App"
+    },
+    "services": {
+      "title": "我們的工作方式",
+      "items": {
+        "craft": {
+          "title": "用心設計",
+          "description": "簡潔直覺的介面，讓日常瑣事變得毫不費力。每個細節都經過仔細推敲。"
+        },
+        "speed": {
+          "title": "快速上線，全平台支援",
+          "description": "透過跨平台開發，把精心打磨的產品迅速帶到 iOS、Android 與網頁。"
+        },
+        "trust": {
+          "title": "重視隱私，穩定可靠",
+          "description": "我們的產品尊重你的資料，在你需要的時候正常運作——不會有意外。"
+        }
+      }
+    },
+    "techStack": {
+      "title": "我們使用的技術"
+    },
+    "cta": {
+      "title": "心裡有個專案想做嗎？",
+      "subtitle": "我們承接開發合作——從行動應用程式到全端網頁產品都可以。一起打造點什麼吧。",
+      "button": "聯絡我們"
+    }
+  },
+  "contact": {
+    "title": "留言給我們吧！",
+    "name": "姓名",
+    "email": "電子郵件",
+    "message": "訊息",
+    "send": "送出",
+    "emailPlaceholder": "我們該怎麼回覆你？",
+    "messagePlaceholder": "請盡量描述得詳細一點。",
+    "nameRequired": "請填寫姓名",
+    "emailRequired": "請填寫電子郵件",
+    "emailInvalid": "格式不正確",
+    "messageRequired": "請填寫訊息內容",
+    "subtitle": "有問題、想談專案，或是想對我們的 App 提出意見？我們通常會在一個工作天內回覆。",
+    "meta": {
+      "title": "聯絡我們",
+      "description": "與 Mango Labs 聯絡——無論是提問、專案合作，還是 App 的意見回饋，都歡迎來信。"
+    },
+    "success": "訊息已送出！我們會盡快回覆你。",
+    "error": "發生了一點問題，請再試一次。"
+  },
+  "articles": {
+    "meta": {
+      "title": "文章",
+      "description": "Mango Labs 團隊分享的文章，聊 App 開發、設計與獨立軟體。"
+    },
+    "title": "文章",
+    "empty": "目前還沒有文章，敬請期待。",
+    "readMore": "閱讀文章",
+    "backToList": "返回文章列表",
+    "pagination": {
+      "label": "文章分頁",
+      "previous": "上一頁",
+      "next": "下一頁",
+      "pageOf": "第 {page} 頁，共 {total} 頁",
+      "showing": "顯示 {shown} 篇，共 {total} 篇文章"
+    }
+  },
+  "notFound": {
+    "title": "找不到頁面",
+    "description": "你要找的頁面不存在，或已經被移到別處。",
+    "backHome": "返回首頁"
+  },
+  "footer": {
+    "tagline": "為日常生活而生的 App，用 🥭 打造。",
+    "copyright": "© {year} Mango Labs。保留一切權利。",
+    "sections": {
+      "apps": "應用程式",
+      "company": "公司",
+      "latestArticles": "最新文章"
+    },
+    "articles": "文章",
+    "contact": "聯絡我們"
+  },
+  "appsPage": {
+    "title": "我們的 App 與服務",
+    "subtitle": "我們至今推出的所有產品——貼近日常生活的行動應用程式，以及在背後支撐它們的開發者服務。",
+    "learnMore": "了解更多",
+    "meta": {
+      "title": "應用程式",
+      "description": "探索 Mango Labs 的 App 與服務：Xchanger、SunRouter、Splitte、Menoodo，以及 Xchanger API。"
+    }
+  },
+  "appDetail": {
+    "backToApps": "所有 App",
+    "aboutTitle": "簡介",
+    "featuresTitle": "功能特色",
+    "legalTitle": "法律資訊",
+    "privacyPolicy": "隱私權政策",
+    "termsOfUse": "使用條款",
+    "appStore": {
+      "top": "下載於",
+      "bottom": "App Store"
+    },
+    "playStore": {
+      "top": "立即下載",
+      "bottom": "Google Play"
+    },
+    "visitWebsite": "前往網站",
+    "platform": {
+      "ios": "iOS",
+      "android": "Android",
+      "web": "網頁"
+    }
+  },
+  "catalog": {
+    "xchanger": {
+      "name": "Xchanger",
+      "tagline": "提供即時匯率的貨幣與加密貨幣換算工具。",
+      "description": "Xchanger 是一款為旅人、交易者與商務人士設計的匯率換算 App。支援 100 多種世界貨幣與 200 多種加密貨幣，提供即時匯率、聰明的匯率提醒，以及簡潔專注、不打擾你的介面。",
+      "features": {
+        "0": {
+          "title": "100 多種貨幣、200 多種加密貨幣",
+          "description": "涵蓋全球主要與區域性貨幣，再加上 200 多種加密貨幣，換算又快又準。"
+        },
+        "1": {
+          "title": "即時匯率",
+          "description": "輸入的同時就顯示最新匯率，進階版每 10 分鐘更新一次。"
+        },
+        "2": {
+          "title": "匯率提醒",
+          "description": "為任何貨幣或加密貨幣組合設定提醒，一達到目標匯率就立刻通知你。"
+        },
+        "3": {
+          "title": "簡潔專注的設計",
+          "description": "美觀又不受干擾的版面，讓換算金額彷彿瞬間完成。"
+        }
+      },
+      "meta": {
+        "title": "Xchanger — 匯率換算",
+        "description": "以即時匯率與提醒功能，換算 100 多種貨幣與 200 多種加密貨幣。支援 iOS 與 Android。"
+      }
+    },
+    "sunrouter": {
+      "name": "SunRouter",
+      "tagline": "行程滿檔、多點停靠時的聰明路線規劃工具。",
+      "description": "SunRouter 是為外送員、外勤人員，以及任何一天要跑很多地方的人設計的路線規劃 App。輕鬆規劃、最佳化並導航你的路線——每天都替你省下時間、油錢和力氣。",
+      "features": {
+        "0": {
+          "title": "路線最佳化",
+          "description": "自動重新排序最多 25 個停靠點，找出最短、最快的路線。"
+        },
+        "1": {
+          "title": "多種交通工具",
+          "description": "為汽車、機車等不同交通工具提供專屬的路線指引。"
+        },
+        "2": {
+          "title": "路線迴避設定",
+          "description": "依照你的偏好避開收費道路、高速公路或渡輪。"
+        },
+        "3": {
+          "title": "儲存常用地點",
+          "description": "把常去的地址加入書籤，幾秒內就能重新排好路線。"
+        }
+      },
+      "meta": {
+        "title": "SunRouter — 路線規劃",
+        "description": "規劃並最佳化最多 25 個停靠點的多點路線。支援 iOS 與 Android。"
+      }
+    },
+    "splitte": {
+      "name": "Splitte",
+      "tagline": "逐項分帳，每筆帳都公平。",
+      "description": "Splitte 是和朋友、家人或同事分帳最簡單的方式。新增品項、指定給對應的人，Splitte 就會精準算出每個人該付多少——稅金和小費也一併算進去。不必再尷尬地算來算去，也不會再有人多付。",
+      "features": {
+        "0": {
+          "title": "逐項分帳",
+          "description": "把每個品項指定給點它的人，每個人只需要付自己吃的那一份。"
+        },
+        "1": {
+          "title": "AI 掃描收據",
+          "description": "拍一張收據的照片，Splitte 就會自動讀出所有品項與價格。"
+        },
+        "2": {
+          "title": "即時帳單摘要",
+          "description": "清楚列出每個人該付的金額，稅金和小費都已算入。"
+        },
+        "3": {
+          "title": "儲存常用成員",
+          "description": "把常一起吃飯的群組存起來，下次幾秒內就能分好帳。"
+        }
+      },
+      "meta": {
+        "title": "Splitte — 分帳工具",
+        "description": "逐項分帳，搭配 AI 收據掃描與即時摘要。支援 iOS 與 Android。"
+      }
+    },
+    "menoodo": {
+      "name": "Menoodo",
+      "tagline": "讓餐廳樂於分享的數位菜單。",
+      "description": "Menoodo 把餐廳的菜單變成一個快速、以手機為優先的頁面，客人掃描 QR Code 就能打開——不必安裝任何 App。店家可以用 AI 匯入現有菜單，套用自己的顏色與字型，翻譯成客人使用的語言，並在幾秒內更新價格或標示售完的餐點。評論與菜單分析數據則會私下回到後台。",
+      "features": {
+        "0": {
+          "title": "用 AI 匯入",
+          "description": "交出一份 PDF、一張試算表或你的舊網站，就能拿回一份可以編輯的菜單——餐點、價格與分類都已就定位。"
+        },
+        "1": {
+          "title": "客人說的每一種語言",
+          "description": "自動翻譯會依你啟用的語言擬好菜單草稿，上線之前每個字都由你確認。"
+        },
+        "2": {
+          "title": "QR Code，隨時可以上桌",
+          "description": "用你的品牌色產生 QR Code，把標誌放在正中央，然後匯出送印。"
+        },
+        "3": {
+          "title": "是你的品牌，不是我們的",
+          "description": "從預設樣式開始，再換上你自己的顏色、字型和照片——桌上的菜單看起來就是你的餐廳。"
+        }
+      },
+      "meta": {
+        "title": "Menoodo — 餐廳數位菜單",
+        "description": "菜單只要建立一次，就能用 QR Code 分享——多語言、隨時保持最新，而且完全是你的品牌風格。"
+      }
+    },
+    "sudoku": {
+      "name": "Sudoku",
+      "tagline": "經典數獨，簡單得很美。",
+      "description": "Sudoku 是經典的數字謎題，做得沉靜、乾淨又簡單。從四種難度中選一種，填滿盤面，隨時隨地鍛鍊腦力——沒有網路也能玩。每一道題目都在你的裝置上產生，而且只有唯一解，筆記、提示、智慧標示與最佳成績一應俱全。不必註冊帳號、沒有多餘的東西：打開 App 就能玩，支援淺色與深色模式，並提供 19 種語言。",
+      "features": {
+        "0": {
+          "title": "無窮無盡的題目",
+          "description": "每一局都會在你的裝置上產生新題目，而且每一題都只有一個解。"
+        },
+        "1": {
+          "title": "四種難度",
+          "description": "簡單、中等、困難與專家，只要在前一個難度贏得幾局就能解鎖下一個。"
+        },
+        "2": {
+          "title": "筆記、提示與標示",
+          "description": "用鉛筆記下候選數字，每局最多可使用三次提示，選取格子時還會標示出所有相同的數字。"
+        },
+        "3": {
+          "title": "完全離線",
+          "description": "進行中的遊戲、最佳成績與設定都存在你的裝置上。搭飛機、通勤，或任何沒有 Wi-Fi 的地方都能玩。"
+        }
+      },
+      "meta": {
+        "title": "Sudoku — 可離線玩的經典數字謎題",
+        "description": "沉靜、乾淨的數獨，有四種難度、筆記、提示與最佳成績。完全離線可玩，提供 19 種語言。支援 iOS 與 Android。"
+      }
+    },
+    "mathdoku": {
+      "name": "Mathdoku",
+      "tagline": "當數獨遇上數學。",
+      "description": "Mathdoku 是一款數字邏輯謎題，適合喜歡數獨、又想加點算術的人。在每一列和每一行填入 1 到 N 的數字，不能重複，接著還要滿足每個框格的條件：粗框圍起的每一組數字，經過加、減、乘或除之後必須等於目標數字。336 道精選題目帶你從 3×3 一路玩到 9×9，每一題都能靠邏輯推理解到最後——不必用猜的。沒有廣告、不必註冊帳號、完全離線，支援淺色與深色模式，並提供 19 種語言。",
+      "features": {
+        "0": {
+          "title": "336 道題目，七種盤面大小",
+          "description": "從 3×3 開始，一路挑戰到 9×9。每種大小各有 48 關，由易到難排列。"
+        },
+        "1": {
+          "title": "四則運算，一次學一種",
+          "description": "最初的關卡只用加法，之後減法、乘法和除法才陸續加入，難度會照著你的步調慢慢提高。"
+        },
+        "2": {
+          "title": "筆記、提示與復原",
+          "description": "用鉛筆記下候選數字，每關有三次提示，可以隨意復原與擦除，填錯的當下就會以紅色標示。"
+        },
+        "3": {
+          "title": "沒有廣告，完全離線",
+          "description": "不必註冊帳號，也不需要網路。進度會自動儲存在你的裝置上，隨時可以從上次的地方繼續。"
+        }
+      },
+      "meta": {
+        "title": "Mathdoku — 數獨遇上數學的邏輯謎題",
+        "description": "336 道精選的框格謎題，從 3×3 到 9×9，附筆記、提示與最佳成績。沒有廣告、完全離線，提供 19 種語言。支援 iOS 與 Android。"
+      }
+    },
+    "words-infinity": {
+      "name": "Words Infinity",
+      "tagline": "永遠玩不完的猜字遊戲。",
+      "description": "Words Infinity 是一款永遠玩不完的猜字遊戲。在六次機會內找出隱藏的單字，然後不必等到明天，直接進入下一關——新的單字、全新的盤面。綠色代表字母位置正確，黃色代表字母在別的位置，灰色代表單字裡沒有這個字母。只要不猜錯，這一輪就會一直延續下去——你能走多遠？有三種難度可選，還能挑戰不斷成長的分數倍率，提供 13 種語言，完全離線、不必註冊帳號。",
+      "features": {
+        "0": {
+          "title": "無窮無盡的關卡",
+          "description": "解開一個單字，下一個已經在等你。沒有每日次數限制：只要一直猜對，這一輪就能一直玩下去。"
+        },
+        "1": {
+          "title": "三種難度，倍率持續成長",
+          "description": "簡單（4 個字母）、中等（5 個）與困難（6 個），各有自己的最佳成績。倍率每過一關就會提高，最高可達 3x。"
+        },
+        "2": {
+          "title": "13 種語言",
+          "description": "收錄 13 種語言的真實字典。單字語言可以和 App 介面語言不同，正好拿來練習你在學的語言。"
+        },
+        "3": {
+          "title": "離線也能玩，到哪都能玩",
+          "description": "不必註冊帳號。你的遊戲進度、最佳成績與設定都儲存在裝置上。排行榜可自由選擇是否使用。"
+        }
+      },
+      "meta": {
+        "title": "Words Infinity — 無盡猜字遊戲",
+        "description": "六次機會猜出單字，然後一路玩下去：無盡關卡、三種難度，分數倍率最高 3x。可離線遊玩，提供 13 種語言。支援 iOS 與 Android。"
+      }
+    },
+    "word-search-infinity": {
+      "name": "Word Search Infinity",
+      "tagline": "經典的單字搜尋遊戲，從此玩不完。",
+      "description": "Word Search Infinity 是經典的單字搜尋遊戲，做得沉靜、乾淨，而且沒有盡頭。每一關都會在全新的字母盤面中藏著同一主題的六個單字——橫的、直的或斜的，正著或倒著排。全部找到之後，下一關已經在等你。沒有計時、沒有 Game Over，每次都是在你的裝置上產生的新盤面。從 23 個主題中蒐集單字，一個主題一個主題地填滿你的圖鑑，而當找過的單字以遮住部分字母的樣子再次出現時，遊戲也會越來越有挑戰性。完全離線、不必註冊帳號，支援淺色與深色模式，並提供 13 種語言。",
+      "features": {
+        "0": {
+          "title": "無窮無盡的關卡",
+          "description": "每個盤面都在你的裝置上產生，所以永遠有新的盤面等著你，沒有兩關是一樣的。沒有計時，也沒有 Game Over。"
+        },
+        "1": {
+          "title": "23 個主題，各種方向",
+          "description": "動物、食物、太空、電視節目等主題，單字可能橫著、直著、斜著，甚至倒著藏。"
+        },
+        "2": {
+          "title": "提示與單字圖鑑",
+          "description": "每關有三次提示，會圈出一個尚未找到的單字的第一個字母。你找到的每個單字都會依主題收藏起來。"
+        },
+        "3": {
+          "title": "可離線遊玩，提供 13 種語言",
+          "description": "不必註冊帳號，也不需要網路。單字表是為每種語言各自編寫的，關卡進度也會自動儲存。"
+        }
+      },
+      "meta": {
+        "title": "Word Search Infinity — 無盡單字搜尋謎題",
+        "description": "經典的單字搜尋遊戲，有無盡關卡、23 個主題、提示，以及等你蒐集完成的單字圖鑑。沒有計時、完全離線，提供 13 種語言。支援 iOS 與 Android。"
+      }
+    },
+    "sudoku-colors": {
+      "name": "Sudoku Colors",
+      "tagline": "經典數獨，用顏色來解。",
+      "description": "Sudoku Colors 保留了經典謎題的玩法，只是把數字換成顏色。填滿盤面，讓每一列、每一行和每個 3×3 宮格裡，九種顏色都恰好各出現一次——規則一樣、邏輯一樣，只是盤面會隨著你的解題一格一格染上色彩。從四種難度中選一種，需要時可以使用筆記、復原和提示，並挑戰新的最佳成績。遊戲會自動儲存，色彩輔助模式讓色覺辨認障礙者也能清楚分辨配色，同時支援淺色與深色模式，並提供 19 種語言。",
+      "features": {
+        "0": {
+          "title": "用顏色取代數字",
+          "description": "每一列、每一行和每個 3×3 宮格裡，九種顏色都恰好各出現一次。同樣的數獨邏輯，全新的觀看方式。"
+        },
+        "1": {
+          "title": "四種難度",
+          "description": "簡單、中等、困難與專家。每一道題目都是全新產生的，而且只有一個解。"
+        },
+        "2": {
+          "title": "筆記、復原與提示",
+          "description": "標記候選顏色，復原或擦除任何一步，卡關時每局最多可使用三次提示。"
+        },
+        "3": {
+          "title": "色彩輔助模式",
+          "description": "特別挑選的配色，讓紅色盲、綠色盲與藍色盲使用者也能清楚分辨，還可以選擇在每種顏色上顯示符號。"
+        }
+      },
+      "meta": {
+        "title": "Sudoku Colors — 色彩邏輯謎題",
+        "description": "用顏色取代數字的經典數獨。四種難度、筆記、提示、最佳成績與色彩輔助模式，提供 19 種語言。支援 iOS 與 Android。"
+      }
+    },
+    "proportion": {
+      "name": "Proportion",
+      "tagline": "幾秒內解出任何比例題。",
+      "description": "Proportion 是一款專注於正比與反比問題的計算機——也就是經典的「三率法」。輸入三個數值，第四個立刻出現，沒有廣告、不必註冊，也沒有任何多餘的東西。調整食譜份量、換算單位、計算折扣：只要點一下，答案就進了你的剪貼簿。",
+      "features": {
+        "0": {
+          "title": "正比",
+          "description": "輸入 a : b = c : x，缺少的數值會在你輸入的同時算出來。"
+        },
+        "1": {
+          "title": "反比",
+          "description": "遇到一個數值變大、另一個就變小的問題時，切換到反比模式即可。"
+        },
+        "2": {
+          "title": "點一下就複製",
+          "description": "點一下結果，就能直接複製到剪貼簿。"
+        },
+        "3": {
+          "title": "20 種語言",
+          "description": "Proportion 會跟隨你手機的語言設定，從英文、葡萄牙文到日文、阿拉伯文都支援。"
+        }
+      },
+      "meta": {
+        "title": "Proportion — 比例計算機",
+        "description": "快速、無廣告的正比與反比計算機。支援 Android。"
+      }
+    },
+    "xchanger-api": {
+      "name": "Xchanger API",
+      "tagline": "透過簡單的 REST API 取得即時貨幣與加密貨幣匯率。",
+      "description": "Xchanger API 是 Xchanger 背後的服務，現在也開放給你自己的產品使用。透過簡單、文件完整的 REST 端點取得即時的貨幣與加密貨幣匯率——專為需要可靠資料、又不想處理複雜細節的開發者而打造。",
+      "features": {
+        "0": {
+          "title": "即時匯率",
+          "description": "法定貨幣與加密貨幣的即時匯率，持續更新。"
+        },
+        "1": {
+          "title": "涵蓋範圍廣",
+          "description": "一個 API 就涵蓋 100 多種世界貨幣與 200 多種加密貨幣。"
+        },
+        "2": {
+          "title": "簡單的 REST 端點",
+          "description": "乾淨的 JSON 回應與一致好懂的端點，幾分鐘就能整合完成。"
+        },
+        "3": {
+          "title": "申請使用很簡單",
+          "description": "API 金鑰加上清楚明瞭的方案——從免費方案開始，隨著成長再升級。"
+        }
+      },
+      "meta": {
+        "title": "Xchanger API — 匯率 API",
+        "description": "透過簡單的 REST API 取得即時的貨幣與加密貨幣匯率。"
+      }
+    }
+  }
+}

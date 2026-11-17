@@ -1,0 +1,28 @@
+---
+title: "La nuova domanda di Apple sui social può portare la tua app a 13+"
+description: "Una sola risposta in App Store Connect decide se la tua app avrà l'etichetta Social Media e finirà dentro un limite di tempo dei genitori. Obbligatoria da settembre."
+date: "2026-07-26"
+thumbnail: "/articles/apple-social-media-descriptor-13-plus.png"
+---
+
+Il 9 luglio nel questionario sulla classificazione per età di App Store Connect è comparsa una nuova domanda: la tua app ha funzionalità da social media? Se rispondi sì ottieni una classificazione minima 13+, un descrittore Social Media sulla pagina del prodotto e un posto in un controllo parentale che può spegnere la tua app per il resto della giornata. Per ora è facoltativa. [Apple dice](https://developer.apple.com/news/?id=tlur8uvi) che diventerà obbligatoria a settembre.
+
+## La definizione è più ampia della tua categoria
+
+La formulazione di Apple è «la capacità di ridistribuire, amplificare o interagire con contenuti generati dagli utenti tramite un feed social o un metodo di scoperta analogo». Vale a prescindere dalla categoria che hai scelto in App Store Connect, quindi anche un'app di Utility può ritrovarsi con addosso l'etichetta Social Media.
+
+E questo tira dentro molto più dei casi ovvi:
+
+- **Un'app di ricette** con commenti pubblici sotto ogni piatto.
+- **Un'app di fitness** con una classifica e i pulsanti per le reazioni.
+- **Un marketplace** che mostra la recensione di un acquirente al cliente successivo.
+
+Dove vai a finire è [Time Allowances](https://developer.apple.com/news/?id=0d2gpmml), un controllo parentale in arrivo con iOS 27, iPadOS 27 e macOS 27. I genitori ricevono un punto di partenza, basato sull'età, per il tempo giornaliero in tre gruppi: Intrattenimento, Giochi e Social Media. I primi due derivano dalla tua categoria sull'App Store. Il terzo deriva da questa unica risposta.
+
+## La via d'uscita costa un'API
+
+Un'esenzione c'è, ma non è gratis. Disattiva le funzionalità social per chiunque abbia meno di 13 anni e implementa la Declared Age Range API, così sai davvero di chi si tratta. Restituisce una fascia d'età anziché una data di nascita, insieme a un'indicazione di come l'età è stata verificata, e non consegna alla tua app dati personali grezzi. Fatto questo, gli utenti più giovani possono continuare a vedere una classificazione più bassa.
+
+La classificazione poi si somma a quelle regionali — l'Australia interpreta le funzionalità social come 16+, la Corea del Sud come 15+, il Brasile come A16 — quindi l'etichetta arriva ben oltre la pagina dello store statunitense.
+
+Né [Xchanger](/apps/xchanger) né [Sunrouter](/apps/sunrouter) hanno un feed, quindi la nostra risposta è un semplice no. La impostiamo adesso comunque. Da settembre il questionario blocca invii, aggiornamenti e notarizzazione per i marketplace alternativi finché non viene compilato, e dieci minuti oggi sono meglio di una build rifiutata nel bel mezzo di un hotfix.

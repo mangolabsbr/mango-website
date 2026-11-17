@@ -1,0 +1,447 @@
+{
+  "header": {
+    "home": "Beranda",
+    "apps": "Aplikasi",
+    "articles": "Artikel",
+    "contact": "Kontak",
+    "localeSwitcher": {
+      "label": "Ganti bahasa"
+    }
+  },
+  "layout": {
+    "title": "Mango Labs",
+    "description": "Mango Labs membuat aplikasi seluler dan layanan digital untuk keseharian — digarap dengan sepenuh hati di Brasil."
+  },
+  "home": {
+    "hero": {
+      "badge": "Studio aplikasi independen",
+      "title": "Aplikasi untuk keseharian. Buatan manusia.",
+      "subtitle": "Mango Labs membuat aplikasi seluler dan layanan digital yang mengubah kebutuhan sehari-hari menjadi produk yang sederhana dan andal — dari konversi mata uang hingga perencanaan rute dan patungan tagihan.",
+      "ctaApps": "Jelajahi aplikasi kami",
+      "ctaContact": "Hubungi kami"
+    },
+    "metrics": {
+      "title": "Angka kami yang berbicara",
+      "subtitle": "Studio dengan produk yang benar-benar dipakai orang, setiap hari.",
+      "items": {
+        "downloads": "Unduhan dan terus bertambah",
+        "rating": "Rating rata-rata di toko aplikasi",
+        "activeUsers": "Pengguna aktif bulanan",
+        "apps": "Aplikasi & layanan"
+      }
+    },
+    "showcase": {
+      "title": "Aplikasi & layanan kami",
+      "subtitle": "Alat yang fokus mengerjakan satu hal dengan sangat baik.",
+      "viewAll": "Lihat semua aplikasi"
+    },
+    "services": {
+      "title": "Cara kami bekerja",
+      "items": {
+        "craft": {
+          "title": "Desain yang digarap serius",
+          "description": "Antarmuka yang bersih dan intuitif, sehingga urusan sehari-hari terasa ringan. Setiap detail dipikirkan."
+        },
+        "speed": {
+          "title": "Rilis cepat, di mana saja",
+          "description": "Pengembangan lintas platform yang menghadirkan produk matang ke iOS, Android, dan web dengan cepat."
+        },
+        "trust": {
+          "title": "Privat & andal",
+          "description": "Produk yang dibuat untuk menghormati data Anda dan tetap berfungsi saat Anda membutuhkannya — tanpa kejutan."
+        }
+      }
+    },
+    "techStack": {
+      "title": "Teknologi yang kami gunakan"
+    },
+    "cta": {
+      "title": "Punya proyek yang ingin diwujudkan?",
+      "subtitle": "Kami terbuka untuk pekerjaan pengembangan — dari aplikasi seluler hingga produk web full-stack. Mari bangun sesuatu bersama.",
+      "button": "Hubungi kami"
+    }
+  },
+  "contact": {
+    "title": "Kirimi kami pesan!",
+    "name": "Nama",
+    "email": "Email",
+    "message": "Pesan",
+    "send": "Kirim",
+    "emailPlaceholder": "Ke mana kami bisa membalas Anda?",
+    "messagePlaceholder": "Ceritakan sedetail mungkin.",
+    "nameRequired": "Nama wajib diisi",
+    "emailRequired": "Email wajib diisi",
+    "emailInvalid": "Format tidak valid",
+    "messageRequired": "Isi pesan wajib diisi",
+    "subtitle": "Punya pertanyaan, proyek, atau masukan tentang salah satu aplikasi kami? Biasanya kami membalas dalam satu hari kerja.",
+    "meta": {
+      "title": "Kontak",
+      "description": "Hubungi Mango Labs — pertanyaan, proyek, dan masukan tentang aplikasi."
+    },
+    "success": "Pesan terkirim! Kami akan segera membalas Anda.",
+    "error": "Terjadi kesalahan. Silakan coba lagi."
+  },
+  "articles": {
+    "meta": {
+      "title": "Artikel",
+      "description": "Artikel dari tim Mango Labs tentang membuat aplikasi, desain, dan perangkat lunak independen."
+    },
+    "title": "Artikel",
+    "empty": "Belum ada artikel yang terbit — silakan cek lagi nanti.",
+    "readMore": "Baca artikel",
+    "backToList": "Kembali ke daftar artikel",
+    "pagination": {
+      "label": "Navigasi halaman artikel",
+      "previous": "Sebelumnya",
+      "next": "Berikutnya",
+      "pageOf": "Halaman {page} dari {total}",
+      "showing": "Menampilkan {shown} dari {total} artikel"
+    }
+  },
+  "notFound": {
+    "title": "Halaman tidak ditemukan",
+    "description": "Halaman yang Anda cari tidak ada atau sudah dipindahkan.",
+    "backHome": "Kembali ke beranda"
+  },
+  "footer": {
+    "tagline": "Aplikasi untuk keseharian, dibuat dengan 🥭.",
+    "copyright": "© {year} Mango Labs. Hak cipta dilindungi undang-undang.",
+    "sections": {
+      "apps": "Aplikasi",
+      "company": "Perusahaan",
+      "latestArticles": "Artikel terbaru"
+    },
+    "articles": "Artikel",
+    "contact": "Kontak"
+  },
+  "appsPage": {
+    "title": "Aplikasi & layanan kami",
+    "subtitle": "Semua yang sudah kami rilis sejauh ini — aplikasi seluler untuk keseharian dan layanan developer yang menopangnya.",
+    "learnMore": "Selengkapnya",
+    "meta": {
+      "title": "Aplikasi",
+      "description": "Jelajahi aplikasi dan layanan Mango Labs: Xchanger, SunRouter, Splitte, Menoodo, dan Xchanger API."
+    }
+  },
+  "appDetail": {
+    "backToApps": "Semua aplikasi",
+    "aboutTitle": "Tentang",
+    "featuresTitle": "Fitur",
+    "legalTitle": "Legal",
+    "privacyPolicy": "Kebijakan Privasi",
+    "termsOfUse": "Ketentuan Penggunaan",
+    "appStore": {
+      "top": "Download di",
+      "bottom": "App Store"
+    },
+    "playStore": {
+      "top": "Temukan di",
+      "bottom": "Google Play"
+    },
+    "visitWebsite": "Kunjungi situs web",
+    "platform": {
+      "ios": "iOS",
+      "android": "Android",
+      "web": "Web"
+    }
+  },
+  "catalog": {
+    "xchanger": {
+      "name": "Xchanger",
+      "tagline": "Konverter mata uang & kripto dengan kurs real-time.",
+      "description": "Xchanger adalah konverter mata uang untuk traveler, trader, dan profesional bisnis. Konversikan 100+ mata uang dunia dan 200+ mata uang kripto dengan kurs real-time, notifikasi kurs yang cerdas, serta antarmuka yang bersih, fokus, dan tidak merepotkan.",
+      "features": {
+        "0": {
+          "title": "100+ mata uang, 200+ kripto",
+          "description": "Mata uang utama dan regional dari seluruh dunia, plus 200+ mata uang kripto untuk konversi yang cepat dan akurat."
+        },
+        "1": {
+          "title": "Kurs real-time",
+          "description": "Kurs langsung muncul saat Anda mengetik, dengan pembaruan premium setiap 10 menit."
+        },
+        "2": {
+          "title": "Notifikasi kurs",
+          "description": "Pasang notifikasi untuk pasangan mata uang atau kripto apa pun dan dapatkan kabar begitu kurs target Anda tercapai."
+        },
+        "3": {
+          "title": "Desain sederhana dan fokus",
+          "description": "Tampilan yang cantik dan bebas distraksi, membuat konversi uang terasa instan."
+        }
+      },
+      "meta": {
+        "title": "Xchanger — Konverter Mata Uang",
+        "description": "Konversikan 100+ mata uang dan 200+ kripto dengan kurs real-time dan notifikasi. Tersedia untuk iOS dan Android."
+      }
+    },
+    "sunrouter": {
+      "name": "SunRouter",
+      "tagline": "Perencana rute cerdas untuk hari dengan banyak tujuan.",
+      "description": "SunRouter adalah perencana rute untuk kurir, petugas lapangan, dan siapa pun yang harus mampir ke banyak tempat. Rencanakan, optimalkan, dan navigasikan rute Anda dengan mudah — hemat waktu, bahan bakar, dan tenaga setiap hari.",
+      "features": {
+        "0": {
+          "title": "Optimasi rute",
+          "description": "Urutkan ulang hingga 25 titik pemberhentian secara otomatis untuk menemukan rute terpendek dan tercepat."
+        },
+        "1": {
+          "title": "Beragam jenis kendaraan",
+          "description": "Petunjuk arah yang disesuaikan untuk mobil, sepeda motor, dan lainnya."
+        },
+        "2": {
+          "title": "Hindari jalur tertentu",
+          "description": "Lewati jalan tol, jalan raya, atau feri sesuai preferensi Anda."
+        },
+        "3": {
+          "title": "Simpan tempat Anda",
+          "description": "Tandai alamat yang sering dikunjungi dan susun ulang rute dalam hitungan detik."
+        }
+      },
+      "meta": {
+        "title": "SunRouter — Perencana Rute",
+        "description": "Rencanakan dan optimalkan rute hingga 25 titik pemberhentian. Tersedia untuk iOS dan Android."
+      }
+    },
+    "splitte": {
+      "name": "Splitte",
+      "tagline": "Bagi tagihan apa pun secara adil, item demi item.",
+      "description": "Splitte adalah cara termudah untuk patungan tagihan bersama teman, keluarga, atau rekan kerja. Tambahkan item, tetapkan ke orang yang tepat, lalu biarkan Splitte menghitung persis berapa yang harus dibayar tiap orang — termasuk pajak dan tip. Tak ada lagi hitung-hitungan yang canggung, tak ada lagi yang bayar kelebihan.",
+      "features": {
+        "0": {
+          "title": "Bagi per item",
+          "description": "Tetapkan setiap item ke orang yang memesannya, sehingga semua orang hanya membayar apa yang mereka nikmati."
+        },
+        "1": {
+          "title": "Pindai struk dengan AI",
+          "description": "Foto struk apa pun dan Splitte membaca semua item dan harganya secara otomatis."
+        },
+        "2": {
+          "title": "Ringkasan tagihan instan",
+          "description": "Rincian yang jelas tentang bagian tiap orang, sudah termasuk pajak dan tip."
+        },
+        "3": {
+          "title": "Peserta tersimpan",
+          "description": "Simpan grup yang sering patungan dengan Anda dan bagi tagihan berikutnya dalam hitungan detik."
+        }
+      },
+      "meta": {
+        "title": "Splitte — Pembagi Tagihan",
+        "description": "Bagi tagihan item demi item dengan pemindaian struk AI dan ringkasan instan. Tersedia untuk iOS dan Android."
+      }
+    },
+    "menoodo": {
+      "name": "Menoodo",
+      "tagline": "Menu digital yang bangga dibagikan restoran.",
+      "description": "Menoodo mengubah menu restoran menjadi halaman yang cepat dan mengutamakan tampilan ponsel, yang dibuka tamu dengan memindai kode QR — tanpa perlu memasang aplikasi. Pemilik mengimpor menu yang sudah ada dengan AI, menatanya dengan warna dan font sendiri, menerjemahkannya ke bahasa yang dipakai tamu, dan memperbarui harga atau hidangan yang habis dalam hitungan detik. Ulasan dan analitik menu masuk ke dasbor, secara privat.",
+      "features": {
+        "0": {
+          "title": "Impor dengan AI",
+          "description": "Serahkan PDF, spreadsheet, atau situs web lama Anda dan dapatkan menu yang bisa diedit — hidangan, harga, dan kategori sudah tertata."
+        },
+        "1": {
+          "title": "Semua bahasa yang dipakai tamu Anda",
+          "description": "Terjemahan otomatis menyiapkan draf menu dalam bahasa yang Anda aktifkan, dan Anda menyetujui setiap kata sebelum terbit."
+        },
+        "2": {
+          "title": "Kode QR, siap di meja",
+          "description": "Buat kode QR dengan warna Anda dan logo Anda di tengahnya, lalu ekspor untuk dicetak."
+        },
+        "3": {
+          "title": "Merek Anda, bukan merek kami",
+          "description": "Mulai dari preset, lalu atur warna, font, dan foto Anda sendiri — menu di meja tampil seperti restoran Anda."
+        }
+      },
+      "meta": {
+        "title": "Menoodo — Menu Digital untuk Restoran",
+        "description": "Susun menu restoran Anda sekali dan bagikan sebagai kode QR — multibahasa, selalu terbaru, dengan identitas merek Anda sendiri."
+      }
+    },
+    "sudoku": {
+      "name": "Sudoku",
+      "tagline": "Sudoku klasik, sederhana dan indah.",
+      "description": "Sudoku adalah teka-teki angka klasik yang dibuat tenang, bersih, dan sederhana. Pilih salah satu dari empat level, isi kisinya, dan latih otak Anda di mana saja — bahkan tanpa koneksi internet. Setiap teka-teki dibuat di perangkat Anda dengan satu solusi saja, lengkap dengan catatan, petunjuk, sorotan pintar, dan skor terbaik. Tanpa akun, tanpa daftar, tanpa hal yang mengganggu: cukup buka aplikasinya dan mainkan, dalam mode terang atau gelap dan dalam 19 bahasa.",
+      "features": {
+        "0": {
+          "title": "Teka-teki tanpa batas",
+          "description": "Teka-teki baru dibuat di perangkat Anda di setiap permainan, dan masing-masing hanya punya tepat satu solusi."
+        },
+        "1": {
+          "title": "Empat tingkat kesulitan",
+          "description": "Mudah, Sedang, Sulit, dan Pakar, masing-masing terbuka setelah Anda memenangkan permainan di level sebelumnya."
+        },
+        "2": {
+          "title": "Catatan, petunjuk, dan sorotan",
+          "description": "Catat kandidat angka, dapatkan hingga tiga petunjuk per permainan, dan lihat semua angka yang sama saat Anda memilih sebuah sel."
+        },
+        "3": {
+          "title": "Sepenuhnya offline",
+          "description": "Permainan yang sedang berjalan, skor terbaik, dan pengaturan tersimpan di perangkat Anda. Mainkan di pesawat, di perjalanan, dan di mana pun tanpa Wi-Fi."
+        }
+      },
+      "meta": {
+        "title": "Sudoku — Teka-teki Angka Klasik Offline",
+        "description": "Sudoku yang tenang dan bersih dengan empat level, catatan, petunjuk, dan skor terbaik. Sepenuhnya offline dalam 19 bahasa. Tersedia untuk iOS dan Android."
+      }
+    },
+    "mathdoku": {
+      "name": "Mathdoku",
+      "tagline": "Sudoku bertemu matematika.",
+      "description": "Mathdoku adalah teka-teki logika angka untuk Anda yang suka Sudoku tetapi ingin sedikit berhitung. Isi setiap baris dan kolom dengan angka 1 sampai N tanpa pengulangan, lalu selesaikan setiap kandang: angka di dalam tiap kelompok bergaris tebal harus dijumlahkan, dikurangkan, dikalikan, atau dibagi hingga mencapai targetnya. 336 teka-teki pilihan membawa Anda dari 3×3 hingga 9×9, dan semuanya bisa diselesaikan dengan logika — tanpa perlu menebak. Tanpa iklan, tanpa akun, sepenuhnya offline, dalam mode terang atau gelap dan dalam 19 bahasa.",
+      "features": {
+        "0": {
+          "title": "336 teka-teki, tujuh ukuran kisi",
+          "description": "Mulai dari 3×3 dan naik hingga 9×9. Setiap ukuran punya 48 level yang diurutkan dari mudah ke sulit."
+        },
+        "1": {
+          "title": "Empat operasi, satu per satu",
+          "description": "Level awal hanya memakai penjumlahan, lalu pengurangan, perkalian, dan pembagian menyusul, sehingga kesulitannya naik mengikuti ritme Anda."
+        },
+        "2": {
+          "title": "Catatan, petunjuk, dan urungkan",
+          "description": "Catat kandidat angka, dapatkan tiga petunjuk per level, urungkan dan hapus sesuka hati, dan lihat kesalahan berwarna merah begitu terjadi."
+        },
+        "3": {
+          "title": "Tanpa iklan, sepenuhnya offline",
+          "description": "Tanpa akun dan tanpa internet. Progres Anda tersimpan otomatis di perangkat, jadi Anda bisa melanjutkan dari titik terakhir."
+        }
+      },
+      "meta": {
+        "title": "Mathdoku — Teka-teki Logika Sudoku dan Matematika",
+        "description": "336 teka-teki kandang pilihan dari 3×3 hingga 9×9 dengan catatan, petunjuk, dan skor terbaik. Tanpa iklan, sepenuhnya offline, dalam 19 bahasa. Tersedia untuk iOS dan Android."
+      }
+    },
+    "words-infinity": {
+      "name": "Words Infinity",
+      "tagline": "Game tebak kata yang tak pernah berakhir.",
+      "description": "Words Infinity adalah game tebak kata yang tak pernah berakhir. Temukan kata tersembunyi dalam enam percobaan dan, alih-alih menunggu sampai besok, langsung lanjut ke level berikutnya dengan kata baru dan papan yang bersih. Hijau berarti hurufnya ada di posisi yang tepat, kuning berarti hurufnya ada di posisi lain, abu-abu berarti hurufnya tidak ada dalam kata. Permainan terus berjalan sampai Anda gagal menebak — seberapa jauh Anda bisa bertahan? Pilih dari tiga tingkat kesulitan, kejar pengali skor yang terus naik, dan mainkan dalam 13 bahasa, sepenuhnya offline dan tanpa akun.",
+      "features": {
+        "0": {
+          "title": "Level tanpa batas",
+          "description": "Pecahkan satu kata dan kata berikutnya sudah menunggu. Tanpa batas harian: satu sesi berlangsung selama Anda terus menebak dengan benar."
+        },
+        "1": {
+          "title": "Tiga tingkat kesulitan, pengali yang terus naik",
+          "description": "Mudah (4 huruf), Sedang (5), dan Sulit (6), masing-masing dengan skor terbaiknya sendiri. Pengali naik di setiap level, hingga 3x."
+        },
+        "2": {
+          "title": "13 bahasa",
+          "description": "Kamus asli dalam 13 bahasa. Bahasa kata bisa berbeda dari bahasa aplikasi, jadi Anda bisa melatih bahasa yang sedang dipelajari."
+        },
+        "3": {
+          "title": "Main offline, di mana saja",
+          "description": "Tanpa akun dan tanpa daftar. Sesi permainan, skor terbaik, dan pengaturan Anda tersimpan di perangkat. Papan peringkat bersifat opsional."
+        }
+      },
+      "meta": {
+        "title": "Words Infinity — Game Tebak Kata Tanpa Batas",
+        "description": "Tebak kata dalam enam percobaan dan terus lanjut: level tanpa batas, tiga tingkat kesulitan, dan pengali skor hingga 3x. Offline, dalam 13 bahasa. Tersedia untuk iOS dan Android."
+      }
+    },
+    "word-search-infinity": {
+      "name": "Word Search Infinity",
+      "tagline": "Cari kata klasik, kini tanpa batas.",
+      "description": "Word Search Infinity adalah permainan cari kata klasik yang dibuat tenang, bersih, dan tanpa batas. Setiap level menyembunyikan enam kata dari satu tema dalam kisi huruf yang baru — mendatar, menurun, atau diagonal, maju atau mundur. Temukan semuanya dan level berikutnya sudah menunggu. Tanpa timer dan tanpa game over, hanya papan baru setiap kali, dibuat di perangkat Anda. Kumpulkan kata dari 23 tema, isi katalog Anda tema demi tema, dan rasakan permainan makin menantang saat kata yang sudah Anda temukan muncul kembali dalam bentuk tersamar. Sepenuhnya offline, tanpa akun, dalam mode terang atau gelap dan dalam 13 bahasa.",
+      "features": {
+        "0": {
+          "title": "Level tanpa batas",
+          "description": "Setiap papan dibuat di perangkat Anda, jadi selalu ada kisi baru yang menunggu dan tidak ada dua level yang sama. Tanpa timer, tanpa game over."
+        },
+        "1": {
+          "title": "23 tema, segala arah",
+          "description": "Hewan, makanan, luar angkasa, acara TV, dan lainnya, dengan kata yang tersembunyi mendatar, menurun, diagonal, bahkan terbalik."
+        },
+        "2": {
+          "title": "Petunjuk dan katalog kata",
+          "description": "Tiga petunjuk per level melingkari huruf pertama dari kata yang belum ditemukan. Setiap kata yang Anda temukan dikumpulkan per tema."
+        },
+        "3": {
+          "title": "Offline, dalam 13 bahasa",
+          "description": "Tanpa akun dan tanpa internet. Daftar kata ditulis khusus untuk tiap bahasa, dan level Anda tersimpan otomatis."
+        }
+      },
+      "meta": {
+        "title": "Word Search Infinity — Teka-teki Cari Kata Tanpa Batas",
+        "description": "Cari kata klasik dengan level tanpa batas, 23 tema, petunjuk, dan katalog kata untuk dilengkapi. Tanpa timer, sepenuhnya offline, dalam 13 bahasa. Tersedia untuk iOS dan Android."
+      }
+    },
+    "sudoku-colors": {
+      "name": "Sudoku Colors",
+      "tagline": "Sudoku klasik, diselesaikan dengan warna.",
+      "description": "Sudoku Colors mempertahankan teka-teki klasiknya dan mengganti angka dengan warna. Isi kisi sehingga setiap baris, kolom, dan kotak 3×3 memuat masing-masing dari sembilan warna tepat satu kali — aturan yang sama, logika yang sama, tetapi papannya terisi warna seiring Anda menyelesaikannya. Pilih salah satu dari empat level, gunakan catatan, urungkan, dan petunjuk saat dibutuhkan, lalu kejar skor terbaik baru. Permainan tersimpan otomatis, mode bantuan warna menjaga palet tetap mudah dibedakan bagi penyandang buta warna, dan semuanya hadir dalam mode terang atau gelap dan dalam 19 bahasa.",
+      "features": {
+        "0": {
+          "title": "Warna, bukan angka",
+          "description": "Setiap baris, kolom, dan kotak 3×3 memuat masing-masing dari sembilan warna tepat satu kali. Logika Sudoku yang sama, cara pandang yang baru."
+        },
+        "1": {
+          "title": "Empat tingkat kesulitan",
+          "description": "Mudah, Sedang, Sulit, dan Pakar. Setiap teka-teki dibuat baru dan hanya punya tepat satu solusi."
+        },
+        "2": {
+          "title": "Catatan, urungkan, dan petunjuk",
+          "description": "Tandai kandidat warna, urungkan atau hapus langkah apa pun, dan dapatkan hingga tiga petunjuk per permainan saat Anda buntu."
+        },
+        "3": {
+          "title": "Mode bantuan warna",
+          "description": "Palet yang dipilih agar tetap mudah dibedakan bagi penyandang protanopia, deuteranopia, dan tritanopia, dengan simbol opsional pada setiap warna."
+        }
+      },
+      "meta": {
+        "title": "Sudoku Colors — Teka-teki Logika Warna",
+        "description": "Sudoku klasik dengan warna sebagai pengganti angka. Empat level, catatan, petunjuk, skor terbaik, dan mode bantuan warna, dalam 19 bahasa. Tersedia untuk iOS dan Android."
+      }
+    },
+    "proportion": {
+      "name": "Proportion",
+      "tagline": "Selesaikan perbandingan apa pun dalam hitungan detik.",
+      "description": "Proportion adalah kalkulator khusus untuk soal perbandingan senilai dan berbalik nilai — aturan tiga yang klasik. Ketik tiga nilai dan nilai keempat langsung muncul, tanpa iklan, tanpa daftar, dan tanpa hal lain yang menghalangi. Menyesuaikan takaran resep, mengonversi satuan, menghitung diskon: jawabannya selalu tinggal satu ketukan dari papan klip Anda.",
+      "features": {
+        "0": {
+          "title": "Perbandingan senilai",
+          "description": "Masukkan a : b = c : x dan nilai yang belum diketahui dihitung saat Anda mengetik."
+        },
+        "1": {
+          "title": "Perbandingan berbalik nilai",
+          "description": "Beralih ke mode berbalik nilai untuk soal ketika satu nilai naik sementara nilai lainnya turun."
+        },
+        "2": {
+          "title": "Salin dengan satu ketukan",
+          "description": "Ketuk hasilnya untuk langsung menyalinnya ke papan klip."
+        },
+        "3": {
+          "title": "20 bahasa",
+          "description": "Proportion mengikuti bahasa ponsel Anda, dari Inggris dan Portugis hingga Jepang dan Arab."
+        }
+      },
+      "meta": {
+        "title": "Proportion — Kalkulator Perbandingan",
+        "description": "Kalkulator cepat tanpa iklan untuk perbandingan senilai dan berbalik nilai. Tersedia untuk Android."
+      }
+    },
+    "xchanger-api": {
+      "name": "Xchanger API",
+      "tagline": "Kurs mata uang & kripto real-time lewat REST API yang sederhana.",
+      "description": "Xchanger API adalah layanan yang menggerakkan Xchanger, kini tersedia untuk produk Anda sendiri. Dapatkan kurs mata uang dan mata uang kripto secara langsung melalui endpoint REST yang sederhana dan terdokumentasi dengan baik — dibuat untuk developer yang butuh data andal tanpa kerumitan.",
+      "features": {
+        "0": {
+          "title": "Kurs real-time",
+          "description": "Kurs langsung untuk fiat dan kripto, diperbarui terus-menerus."
+        },
+        "1": {
+          "title": "Cakupan luas",
+          "description": "100+ mata uang dunia dan 200+ mata uang kripto dalam satu API."
+        },
+        "2": {
+          "title": "Endpoint REST yang sederhana",
+          "description": "Respons JSON yang rapi dan endpoint yang mudah ditebak, bisa Anda integrasikan dalam hitungan menit."
+        },
+        "3": {
+          "title": "Akses tanpa ribet",
+          "description": "API key dan paket yang jelas — mulai gratis dan tingkatkan seiring pertumbuhan Anda."
+        }
+      },
+      "meta": {
+        "title": "Xchanger API — API Kurs Mata Uang",
+        "description": "Kurs mata uang dan kripto real-time lewat REST API yang sederhana."
+      }
+    }
+  }
+}

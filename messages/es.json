@@ -5,12 +5,7 @@
     "articles": "Artículos",
     "contact": "Contacto",
     "localeSwitcher": {
-      "label": "Cambiar idioma",
-      "options": {
-        "en": "🇺🇸 Inglés",
-        "es": "🇪🇸 Español",
-        "pt": "🇧🇷 Portugués"
-      }
+      "label": "Cambiar idioma"
     }
   },
   "layout": {

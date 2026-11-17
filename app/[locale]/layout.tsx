@@ -13,7 +13,9 @@ import PageViewTracker from "@/components/page-view-tracker";
 import "../globals.css";
 import * as Sentry from "@sentry/nextjs";
 import { Analytics } from "@vercel/analytics/next";
+import type { Locale } from "@/i18n/config";
 import { routing } from "@/i18n/routing";
+import { ogLocale } from "@/lib/seo";
 
 const SITE_URL = "https://mangolabs.com.br";
 const SOCIAL_LINKS = [
@@ -23,12 +25,12 @@ const SOCIAL_LINKS = [
 
 const poppins = Poppins({
   weight: ["500", "600", "700"],
-  subsets: ["latin"],
+  subsets: ["latin", "latin-ext"],
   variable: "--font-poppins",
 });
 const mulish = Mulish({
   weight: ["400", "500", "600", "700"],
-  subsets: ["latin"],
+  subsets: ["latin", "latin-ext"],
   variable: "--font-mulish",
 });
 
@@ -58,7 +60,7 @@ export async function generateMetadata({
     openGraph: {
       siteName: t("title"),
       type: "website",
-      locale,
+      locale: ogLocale(locale as Locale),
       title: t("title"),
       description: t("description"),
       url: "/",

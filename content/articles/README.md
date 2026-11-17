@@ -6,15 +6,17 @@ Step-by-step guide and conventions for adding an article to the site.
 
 ```
 content/articles/<slug>/
-├── en.mdx   ← required (also the fallback for missing locales)
-├── es.mdx   ← required
-└── pt.mdx   ← required
+├── en.mdx        ← required (also the fallback for missing locales)
+├── es.mdx        ← required
+├── pt.mdx        ← required
+└── <locale>.mdx  ← one per remaining locale in i18n/config.ts
+                    (de, fr, it, ja, ko, zh-Hans, zh-Hant, id, tr, hi)
 public/articles/<slug>.<jpg|webp|png>   ← thumbnail
 ```
 
 - **Slug**: kebab-case, English, descriptive (`how-xchanger-keeps-exchange-rates-fresh`). The slug is the public URL — never rename it after publishing.
-- The slug is shared by all three locale files; only the file *content* is translated.
-- All three locales are mandatory (site-wide rule: every user-facing string ships in en/es/pt). If a locale file is missing, the English version is served as fallback — treat that as a temporary state, not a pattern.
+- The slug is shared by all locale files; only the file *content* is translated.
+- Every locale is mandatory (site-wide rule: every user-facing string ships in all locales listed in `i18n/config.ts`). If a locale file is missing, the English version is served as fallback — treat that as a temporary state, not a pattern.
 
 ## 2. Frontmatter
 
@@ -33,8 +35,8 @@ Rules:
 
 - **`title`** — translated per locale. Keep it under ~60 characters when possible (it's the SEO `<title>` and the OG headline).
 - **`description`** — translated per locale, ~110–160 characters. It's the meta description, the card excerpt, the RSS item body, and the text under link previews. Write it as a hook, not a summary of headings.
-- **`date`** — **must be quoted** (`"2026-06-28"`). Unquoted, YAML parses it as a Date object and the build fails validation. Same value in all three locale files. Articles are ordered by this field, newest first.
-- **`thumbnail`** — absolute path under `/public`, identical in all three locale files. The build **fails if the file doesn't exist**, so typos surface immediately.
+- **`date`** — **must be quoted** (`"2026-06-28"`). Unquoted, YAML parses it as a Date object and the build fails validation. Same value in every locale file. Articles are ordered by this field, newest first.
+- **`thumbnail`** — absolute path under `/public`, identical in every locale file. The build **fails if the file doesn't exist**, so typos surface immediately.
 
 ## 3. Thumbnail
 
@@ -94,7 +96,7 @@ Everything below derives from the files above at build time:
 
 ## Checklist
 
-- [ ] `content/articles/<slug>/{en,es,pt}.mdx` all created
+- [ ] `content/articles/<slug>/<locale>.mdx` created for every locale in `i18n/config.ts`
 - [ ] Frontmatter: translated `title` + `description`; identical quoted `date` + `thumbnail`
 - [ ] Thumbnail exists in `public/articles/`
 - [ ] Body starts with a paragraph, sections use `##`
