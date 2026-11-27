@@ -63,6 +63,11 @@ export function alternates(
 
 type LegalKind = "privacy" | "terms";
 
+/** App names that title-casing the slug gets wrong. */
+const LEGAL_APP_NAMES: Record<string, string> = {
+  "gta-vi-locations": "GTA VI Locations",
+};
+
 /** Title + alternates for an app's privacy/terms page. */
 export async function legalMetadata(
   locale: Locale,
@@ -70,10 +75,12 @@ export async function legalMetadata(
   kind: LegalKind,
 ): Promise<Metadata> {
   const t = await getTranslations({ locale, namespace: "appDetail" });
-  const appName = slug
-    .split("-")
-    .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
-    .join(" ");
+  const appName =
+    LEGAL_APP_NAMES[slug] ??
+    slug
+      .split("-")
+      .map((word) => word.charAt(0).toUpperCase() + word.slice(1))
+      .join(" ");
   const label = kind === "privacy" ? t("privacyPolicy") : t("termsOfUse");
 
   return {

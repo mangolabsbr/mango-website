@@ -115,6 +115,16 @@ export const appsArticleRichTags = {
       {chunks}
     </Link>
   ),
+  linkMapGenie: (chunks: ReactNode) => (
+    <Link
+      href="https://mapgenie.io"
+      className="text-orange-700 hover:text-orange-900 underline"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      {chunks}
+    </Link>
+  ),
   linkVexo: (chunks: ReactNode) => (
     <Link
       href="https://vexo.co/"

@@ -8,6 +8,7 @@ import { SITE_URL } from "@/lib/seo";
 
 const legalAppSlugs = [
   "blackjack",
+  "gta-vi-locations",
   "mathdoku",
   "proportion",
   "splitte",
