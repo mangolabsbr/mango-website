@@ -15,6 +15,7 @@ import {
   Grid3x3,
   InfinityIcon,
   KeyRound,
+  Landmark,
   Languages,
   Layers,
   LayoutGrid,
@@ -27,6 +28,7 @@ import {
   Route,
   ScanLine,
   Sigma,
+  Spade,
   Sparkles,
   Trophy,
   Users,
@@ -44,6 +46,7 @@ export const showcasedAppSlugs = [
   "mathdoku",
   "words-infinity",
   "word-search-infinity",
+  "blackjack",
   "sudoku-colors",
   "xchanger-api",
   "proportion",
@@ -156,6 +159,18 @@ export const showcasedApps: Record<ShowcasedAppSlug, ShowcasedApp> = {
     appStoreUrl: "https://apps.apple.com/app/id6821736206",
     playStoreUrl:
       "https://play.google.com/store/apps/details?id=com.mangolabs.wordsearchinfinity",
+    hasLegalPages: true,
+  },
+  blackjack: {
+    slug: "blackjack",
+    kind: "mobile",
+    icon: "/apps/blackjack/icon.png",
+    screenshot: "/apps/blackjack/blackjack-screenshot.jpeg",
+    featureIcons: [Spade, Landmark, Coins, WifiOff],
+    appStoreUrl:
+      "https://apps.apple.com/us/app/blackjack-world-offline-21/id6832391949",
+    playStoreUrl:
+      "https://play.google.com/store/apps/details?id=com.mangolabs.blackjack",
     hasLegalPages: true,
   },
   "sudoku-colors": {

@@ -362,6 +362,33 @@
         "description": "Il classico crucipuzzle con livelli infiniti, 23 temi, suggerimenti e un catalogo di parole da completare. Nessun timer, completamente offline, in 13 lingue. Disponibile per iOS e Android."
       }
     },
+    "blackjack": {
+      "name": "Blackjack",
+      "tagline": "Il 21 classico, dal saloon alla sala degli high roller.",
+      "description": "Blackjack è il classico gioco del 21 contro il banco, giocato con fiches virtuali solo per divertimento. Chiedi carta, stai, raddoppia, dividi e prendi l'assicurazione a un tavolo che segue le regole dei veri casinò, con carte distribuite da un sabot mescolato a dovere. Parti con 1.000 fiches al The Silver Spur e fai crescere la tua pila per aprire dieci casinò, da Las Vegas e Atlantic City a Londra, Monte Carlo e Macao, ognuno con il suo panno, i suoi limiti di puntata e le sue regole della casa. Niente denaro reale, niente acquisti e niente pubblicità. Completamente offline, senza account, in 12 lingue.",
+      "features": {
+        "0": {
+          "title": "Vere regole da tavolo",
+          "description": "Carta, stare, raddoppio, divisione e assicurazione, con il blackjack pagato 3 a 2 o 6 a 5 a seconda del tavolo."
+        },
+        "1": {
+          "title": "Dieci casinò da aprire",
+          "description": "Accumula fiches per sbloccare tavoli con limiti più alti in giro per il mondo, ognuno con il suo panno e le sue regole."
+        },
+        "2": {
+          "title": "Solo fiches, solo per divertimento",
+          "description": "Gioca con fiches virtuali. Niente denaro reale, niente acquisti e niente pubblicità."
+        },
+        "3": {
+          "title": "Offline, in 12 lingue",
+          "description": "Non servono account né internet. Le tue fiches e i tuoi progressi vengono salvati automaticamente."
+        }
+      },
+      "meta": {
+        "title": "Blackjack — Il classico gioco di carte del 21, offline",
+        "description": "Il blackjack classico contro il banco con vere regole da tavolo, dieci casinò da sbloccare e solo fiches virtuali. Niente denaro reale, completamente offline, in 12 lingue. Disponibile per iOS e Android."
+      }
+    },
     "sudoku-colors": {
       "name": "Sudoku Colors",
       "tagline": "Il Sudoku classico, risolto a colori.",

@@ -27,6 +27,7 @@ const appCategory: Record<ShowcasedAppSlug, string> = {
   mathdoku: "GameApplication",
   "words-infinity": "GameApplication",
   "word-search-infinity": "GameApplication",
+  blackjack: "GameApplication",
   "sudoku-colors": "GameApplication",
   proportion: "UtilitiesApplication",
   "xchanger-api": "DeveloperApplication",

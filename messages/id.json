@@ -362,6 +362,33 @@
         "description": "Cari kata klasik dengan level tanpa batas, 23 tema, petunjuk, dan katalog kata untuk dilengkapi. Tanpa timer, sepenuhnya offline, dalam 13 bahasa. Tersedia untuk iOS dan Android."
       }
     },
+    "blackjack": {
+      "name": "Blackjack",
+      "tagline": "21 klasik, dari saloon hingga ruang taruhan tinggi.",
+      "description": "Blackjack adalah permainan 21 klasik melawan bandar, dimainkan dengan chip virtual hanya untuk hiburan. Hit, stand, double, split, dan ambil asuransi di meja yang mengikuti aturan kasino sungguhan, dengan kartu yang dibagikan dari shoe yang dikocok dengan benar. Mulai dengan 1.000 chip di The Silver Spur dan kumpulkan chip untuk membuka sepuluh kasino, dari Las Vegas dan Atlantic City hingga London, Monte Carlo, dan Makau, masing-masing dengan meja, batas taruhan, dan aturannya sendiri. Tanpa uang sungguhan, tanpa pembelian, dan tanpa iklan. Sepenuhnya offline, tanpa akun, dalam 12 bahasa.",
+      "features": {
+        "0": {
+          "title": "Aturan meja sungguhan",
+          "description": "Hit, stand, double, split, dan asuransi, dengan blackjack dibayar 3 banding 2 atau 6 banding 5 tergantung mejanya."
+        },
+        "1": {
+          "title": "Sepuluh kasino untuk dibuka",
+          "description": "Kumpulkan chip untuk membuka meja dengan batas lebih tinggi di seluruh dunia, masing-masing dengan meja dan aturannya sendiri."
+        },
+        "2": {
+          "title": "Hanya chip, hanya untuk hiburan",
+          "description": "Bermain dengan chip virtual. Tanpa uang sungguhan, tanpa pembelian, dan tanpa iklan."
+        },
+        "3": {
+          "title": "Offline, dalam 12 bahasa",
+          "description": "Tanpa akun dan tanpa internet. Chip dan progresmu disimpan otomatis."
+        }
+      },
+      "meta": {
+        "title": "Blackjack — Permainan Kartu 21 Klasik, Offline",
+        "description": "Blackjack klasik melawan bandar dengan aturan meja sungguhan, sepuluh kasino untuk dibuka, dan hanya chip virtual. Tanpa uang sungguhan, sepenuhnya offline, dalam 12 bahasa. Tersedia untuk iOS dan Android."
+      }
+    },
     "sudoku-colors": {
       "name": "Sudoku Colors",
       "tagline": "Sudoku klasik, diselesaikan dengan warna.",

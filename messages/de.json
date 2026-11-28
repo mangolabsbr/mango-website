@@ -362,6 +362,33 @@
         "description": "Das klassische Wortsuchrätsel mit endlosen Leveln, 23 Themen, Tipps und einem Wortkatalog zum Vervollständigen. Kein Timer, komplett offline, in 13 Sprachen. Für iOS und Android erhältlich."
       }
     },
+    "blackjack": {
+      "name": "Blackjack",
+      "tagline": "Das klassische 21, vom Saloon bis zum High-Limit-Raum.",
+      "description": "Blackjack ist das klassische 21 gegen den Dealer, gespielt mit virtuellen Chips und nur zum Spaß. Zieh eine Karte, bleib stehen, verdopple, teile und nimm die Versicherung an einem Tisch, der echten Casinoregeln folgt, mit Karten aus einem sauber gemischten Kartenschlitten. Starte mit 1.000 Chips im The Silver Spur und baue deinen Stapel aus, um zehn Casinos zu öffnen, von Las Vegas und Atlantic City bis London, Monte Carlo und Macau, jedes mit eigenem Filz, eigenen Einsatzlimits und Hausregeln. Kein echtes Geld, keine Käufe und keine Werbung. Komplett offline, ohne Konto, in 12 Sprachen.",
+      "features": {
+        "0": {
+          "title": "Echte Tischregeln",
+          "description": "Karte, Stehenbleiben, Verdoppeln, Teilen und Versicherung, und Blackjack zahlt je nach Tisch 3 zu 2 oder 6 zu 5."
+        },
+        "1": {
+          "title": "Zehn Casinos zum Öffnen",
+          "description": "Sammle Chips und schalte Tische mit höheren Limits rund um die Welt frei, jeder mit eigenem Filz und eigenen Regeln."
+        },
+        "2": {
+          "title": "Nur Chips, nur zum Spaß",
+          "description": "Spiele mit virtuellen Chips. Kein echtes Geld, keine Käufe und keine Werbung."
+        },
+        "3": {
+          "title": "Offline, in 12 Sprachen",
+          "description": "Kein Konto und kein Internet nötig. Deine Chips und dein Fortschritt werden automatisch gespeichert."
+        }
+      },
+      "meta": {
+        "title": "Blackjack — Das klassische 21 als Kartenspiel, offline",
+        "description": "Klassisches Blackjack gegen den Dealer mit echten Tischregeln, zehn Casinos zum Freischalten und nur virtuellen Chips. Kein echtes Geld, komplett offline, in 12 Sprachen. Für iOS und Android."
+      }
+    },
     "sudoku-colors": {
       "name": "Sudoku Colors",
       "tagline": "Klassisches Sudoku, in Farbe gelöst.",

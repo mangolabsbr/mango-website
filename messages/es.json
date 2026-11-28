@@ -460,6 +460,33 @@
         "description": "La clásica sopa de letras con niveles infinitos, 23 temas, pistas y un catálogo de palabras por completar. Sin cronómetro, sin conexión y en 13 idiomas. Disponible para iOS y Android."
       }
     },
+    "blackjack": {
+      "name": "Blackjack",
+      "tagline": "El 21 clásico, del saloon a la sala de apuestas altas.",
+      "description": "Blackjack es el clásico juego del 21 contra el crupier, jugado con fichas virtuales solo por diversión. Pide carta, plántate, dobla, divide y toma el seguro en una mesa que sigue las reglas de los casinos reales, con cartas repartidas desde un sabot bien barajado. Empieza con 1.000 fichas en The Silver Spur y haz crecer tu pila para abrir diez casinos, de Las Vegas y Atlantic City a Londres, Montecarlo y Macao, cada uno con su propio tapete, límites de apuesta y reglas de la casa. Sin dinero real, sin compras y sin anuncios. Totalmente sin conexión, sin cuenta, en 12 idiomas.",
+      "features": {
+        "0": {
+          "title": "Reglas de mesa reales",
+          "description": "Pedir, plantarse, doblar, dividir y seguro, con el blackjack pagando 3 a 2 o 6 a 5 según la mesa."
+        },
+        "1": {
+          "title": "Diez casinos por abrir",
+          "description": "Acumula fichas para desbloquear mesas con límites más altos por todo el mundo, cada una con su tapete y sus reglas."
+        },
+        "2": {
+          "title": "Solo fichas, solo por diversión",
+          "description": "Juega con fichas virtuales. Sin dinero real, sin compras y sin anuncios."
+        },
+        "3": {
+          "title": "Sin conexión, en 12 idiomas",
+          "description": "No necesitas cuenta ni internet. Tus fichas y tu progreso se guardan automáticamente."
+        }
+      },
+      "meta": {
+        "title": "Blackjack — El clásico juego del 21, sin conexión",
+        "description": "Blackjack clásico contra el crupier con reglas de mesa reales, diez casinos por desbloquear y solo fichas virtuales. Sin dinero real, totalmente sin conexión, en 12 idiomas. Disponible para iOS y Android."
+      }
+    },
     "sudoku-colors": {
       "name": "Sudoku Colors",
       "tagline": "El Sudoku clásico, resuelto en colores.",

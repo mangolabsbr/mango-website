@@ -460,6 +460,33 @@
         "description": "O clássico caça-palavras com níveis infinitos, 23 temas, dicas e um catálogo de palavras para completar. Sem cronômetro, offline e em 13 idiomas. Disponível para iOS e Android."
       }
     },
+    "blackjack": {
+      "name": "Blackjack",
+      "tagline": "O 21 clássico, do saloon à sala de apostas altas.",
+      "description": "Blackjack é o clássico jogo de 21 contra o dealer, jogado com fichas virtuais apenas por diversão. Peça carta, pare, dobre, divida e faça o seguro em uma mesa que segue as regras dos cassinos de verdade, com cartas distribuídas de um sapato bem embaralhado. Comece com 1.000 fichas no The Silver Spur e aumente sua pilha para abrir dez cassinos, de Las Vegas e Atlantic City a Londres, Monte Carlo e Macau, cada um com seu próprio feltro, limites de aposta e regras da casa. Sem dinheiro real, sem compras e sem anúncios. Totalmente offline, sem conta, em 12 idiomas.",
+      "features": {
+        "0": {
+          "title": "Regras de mesa de verdade",
+          "description": "Pedir, parar, dobrar, dividir e seguro, com o blackjack pagando 3 para 2 ou 6 para 5 conforme a mesa."
+        },
+        "1": {
+          "title": "Dez cassinos para abrir",
+          "description": "Junte fichas para desbloquear mesas com limites mais altos pelo mundo, cada uma com seu feltro e suas regras."
+        },
+        "2": {
+          "title": "Só fichas, só por diversão",
+          "description": "Jogue com fichas virtuais. Sem dinheiro real, sem compras e sem anúncios."
+        },
+        "3": {
+          "title": "Offline, em 12 idiomas",
+          "description": "Sem conta e sem internet. Suas fichas e seu progresso são salvos automaticamente."
+        }
+      },
+      "meta": {
+        "title": "Blackjack — O clássico jogo de 21, offline",
+        "description": "Blackjack clássico contra o dealer com regras de mesa de verdade, dez cassinos para desbloquear e apenas fichas virtuais. Sem dinheiro real, totalmente offline, em 12 idiomas. Disponível para iOS e Android."
+      }
+    },
     "sudoku-colors": {
       "name": "Sudoku Colors",
       "tagline": "O Sudoku clássico, resolvido em cores.",

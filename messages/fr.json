@@ -362,6 +362,33 @@
         "description": "Les mots mêlés classiques avec des niveaux infinis, 23 thèmes, des indices et un catalogue de mots à compléter. Sans chrono, 100 % hors ligne, en 13 langues. Disponible sur iOS et Android."
       }
     },
+    "blackjack": {
+      "name": "Blackjack",
+      "tagline": "Le 21 classique, du saloon au salon des grosses mises.",
+      "description": "Blackjack est le jeu classique du 21 contre le croupier, joué avec des jetons virtuels, juste pour le plaisir. Tirez, restez, doublez, séparez et prenez l'assurance à une table qui suit les règles des vrais casinos, avec des cartes distribuées depuis un sabot correctement mélangé. Commencez avec 1 000 jetons au The Silver Spur et faites grossir votre pile pour ouvrir dix casinos, de Las Vegas et Atlantic City à Londres, Monte-Carlo et Macao, chacun avec son tapis, ses limites de mise et ses règles maison. Pas d'argent réel, pas d'achats et pas de publicité. Entièrement hors ligne, sans compte, en 12 langues.",
+      "features": {
+        "0": {
+          "title": "De vraies règles de table",
+          "description": "Tirer, rester, doubler, séparer et assurance, avec un blackjack payé 3 pour 2 ou 6 pour 5 selon la table."
+        },
+        "1": {
+          "title": "Dix casinos à ouvrir",
+          "description": "Accumulez des jetons pour débloquer des tables aux limites plus élevées à travers le monde, chacune avec son tapis et ses règles."
+        },
+        "2": {
+          "title": "Des jetons, juste pour le plaisir",
+          "description": "Jouez avec des jetons virtuels. Pas d'argent réel, pas d'achats et pas de publicité."
+        },
+        "3": {
+          "title": "Hors ligne, en 12 langues",
+          "description": "Ni compte ni connexion internet. Vos jetons et votre progression sont enregistrés automatiquement."
+        }
+      },
+      "meta": {
+        "title": "Blackjack — Le jeu de cartes classique du 21, hors ligne",
+        "description": "Le blackjack classique contre le croupier avec de vraies règles de table, dix casinos à débloquer et uniquement des jetons virtuels. Pas d'argent réel, entièrement hors ligne, en 12 langues. Disponible sur iOS et Android."
+      }
+    },
     "sudoku-colors": {
       "name": "Sudoku Colors",
       "tagline": "Le Sudoku classique, résolu en couleurs.",

@@ -362,6 +362,33 @@
         "description": "Sonsuz seviye, 23 tema, ipuçları ve tamamlanacak bir kelime kataloğuyla klasik kelime avı. Süre yok, tamamen çevrimdışı, 13 dilde. iOS ve Android için mevcut."
       }
     },
+    "blackjack": {
+      "name": "Blackjack",
+      "tagline": "Klasik 21, salondan yüksek limitli odaya.",
+      "description": "Blackjack, krupiyeye karşı oynanan klasik 21 oyunudur ve sanal fişlerle, yalnızca eğlence için oynanır. Gerçek kumarhane kurallarına uyan bir masada kart çekin, durun, ikiye katlayın, bölün ve sigorta alın; kartlar iyice karıştırılmış bir shoe'dan dağıtılır. The Silver Spur'da 1.000 fişle başlayın ve fişlerinizi artırarak Las Vegas ve Atlantic City'den Londra, Monte Carlo ve Makao'ya uzanan on kumarhaneyi açın; her birinin kendi çuhası, bahis limitleri ve kuralları vardır. Gerçek para yok, satın alma yok, reklam yok. Tamamen çevrimdışı, hesap gerektirmez, 12 dilde.",
+      "features": {
+        "0": {
+          "title": "Gerçek masa kuralları",
+          "description": "Kart çekme, durma, ikiye katlama, bölme ve sigorta; blackjack masaya göre 3'e 2 veya 6'ya 5 öder."
+        },
+        "1": {
+          "title": "Açılacak on kumarhane",
+          "description": "Fiş biriktirerek dünyanın dört bir yanındaki daha yüksek limitli masaların kilidini açın; her birinin kendi çuhası ve kuralları vardır."
+        },
+        "2": {
+          "title": "Yalnızca fiş, yalnızca eğlence",
+          "description": "Sanal fişlerle oynayın. Gerçek para yok, satın alma yok, reklam yok."
+        },
+        "3": {
+          "title": "Çevrimdışı, 12 dilde",
+          "description": "Hesap da internet de gerekmez. Fişleriniz ve ilerlemeniz otomatik olarak kaydedilir."
+        }
+      },
+      "meta": {
+        "title": "Blackjack — Klasik 21 Kart Oyunu, Çevrimdışı",
+        "description": "Gerçek masa kurallarıyla krupiyeye karşı klasik blackjack, açılacak on kumarhane ve yalnızca sanal fişler. Gerçek para yok, tamamen çevrimdışı, 12 dilde. iOS ve Android için."
+      }
+    },
     "sudoku-colors": {
       "name": "Sudoku Colors",
       "tagline": "Klasik Sudoku, renklerle çözülür.",

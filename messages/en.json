@@ -460,6 +460,33 @@
         "description": "The classic word search with endless levels, 23 themes, hints and a word catalog to complete. No timer, fully offline, in 13 languages. Available for iOS and Android."
       }
     },
+    "blackjack": {
+      "name": "Blackjack",
+      "tagline": "Classic 21, from the saloon to the high-limit room.",
+      "description": "Blackjack is the classic game of 21 against the dealer, played with virtual chips just for fun. Hit, stand, double, split and take insurance at a table that follows real casino rules, with cards dealt from a properly shuffled shoe. Start with 1,000 chips at The Silver Spur and build your stack to open ten casinos, from Las Vegas and Atlantic City to London, Monte Carlo and Macau, each with its own felt, bet limits and house rules. No real money, no purchases and no ads. Fully offline, no account, in 12 languages.",
+      "features": {
+        "0": {
+          "title": "Real table rules",
+          "description": "Hit, stand, double, split and insurance, with blackjack paying 3 to 2 or 6 to 5 depending on the table."
+        },
+        "1": {
+          "title": "Ten casinos to open",
+          "description": "Build your chips to unlock higher-limit tables around the world, each with its own felt and house rules."
+        },
+        "2": {
+          "title": "Chips only, just for fun",
+          "description": "Play with virtual chips. No real money, no purchases and no ads."
+        },
+        "3": {
+          "title": "Offline, in 12 languages",
+          "description": "No account and no internet needed. Your chips and progress are saved automatically."
+        }
+      },
+      "meta": {
+        "title": "Blackjack — Classic 21 Card Game, Offline",
+        "description": "Classic blackjack against the dealer with real table rules, ten casinos to unlock and virtual chips only. No real money, fully offline, in 12 languages. Available for iOS and Android."
+      }
+    },
     "sudoku-colors": {
       "name": "Sudoku Colors",
       "tagline": "Classic Sudoku, solved in color.",
